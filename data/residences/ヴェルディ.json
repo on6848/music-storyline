@@ -1,0 +1,132 @@
+{
+ "name": "ヴェルディ",
+ "born": "1813-10-10",
+ "died": "1901-01-27",
+ "stays": [
+  {
+   "city": "ブッセート",
+   "country": "イタリア",
+   "detail": "レ・ロンコレ村（生家）。1823年からブッセートのギムナジウム、1832年からバレッツィ家に住む",
+   "start": "1813-10-10",
+   "end": "1832",
+   "kind": "居住",
+   "url": "https://assets.cambridge.org/97805216/35356/excerpt/9780521635356_excerpt.pdf",
+   "source_title": "Mary Jane Phillips-Matz「Verdi's life: a thematic biography」, Scott L. Balthazar (ed.), The Cambridge Companion to Verdi, Cambridge University Press, 2004（出版社公開の抜粋）",
+   "unverified": false,
+   "note": "生年月日・生地は Treccani（Roncole, Busseto, 10 ottobre 1813）。当時はパルマ公国。"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "ラヴィーニャに私的に師事",
+   "start": "1832",
+   "end": "1835",
+   "kind": "居住",
+   "url": "https://assets.cambridge.org/97805216/35356/excerpt/9780521635356_excerpt.pdf",
+   "source_title": "Mary Jane Phillips-Matz「Verdi's life: a thematic biography」, Scott L. Balthazar (ed.), The Cambridge Companion to Verdi, Cambridge University Press, 2004（出版社公開の抜粋）",
+   "unverified": false,
+   "note": "Cambridge Companion「lived in Milan from 1832 until 1835」。Treccani も1832年ミラノ、1835年までラヴィーニャに師事と書く。当時はオーストリア領ロンバルド＝ヴェネト王国。"
+  },
+  {
+   "city": "ブッセート",
+   "country": "イタリア",
+   "detail": "町の音楽教師。1836年マルゲリータ・バレッツィと結婚",
+   "start": "1835",
+   "end": "1839-02",
+   "kind": "居住",
+   "url": "https://assets.cambridge.org/97805216/35356/excerpt/9780521635356_excerpt.pdf",
+   "source_title": "Mary Jane Phillips-Matz「Verdi's life: a thematic biography」, Scott L. Balthazar (ed.), The Cambridge Companion to Verdi, Cambridge University Press, 2004（出版社公開の抜粋）",
+   "unverified": false,
+   "note": "Cambridge Companion：1839年2月に辞職。"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "",
+   "start": "1839-02",
+   "end": "1847",
+   "kind": "居住",
+   "url": "https://assets.cambridge.org/97805216/35356/excerpt/9780521635356_excerpt.pdf",
+   "source_title": "Mary Jane Phillips-Matz「Verdi's life: a thematic biography」, Scott L. Balthazar (ed.), The Cambridge Companion to Verdi, Cambridge University Press, 2004（出版社公開の抜粋）",
+   "unverified": false,
+   "note": "Cambridge Companion「from 1839 until the spring of 1847」。1840年6月の妻の死の後に一時ブッセートへ戻った記述があるが期間は不明。"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "ストレッポーニと暮らし始める",
+   "start": "1847",
+   "end": "1849",
+   "kind": "居住",
+   "url": "https://assets.cambridge.org/97805216/35356/excerpt/9780521635356_excerpt.pdf",
+   "source_title": "Mary Jane Phillips-Matz「Verdi's life: a thematic biography」, Scott L. Balthazar (ed.), The Cambridge Companion to Verdi, Cambridge University Press, 2004（出版社公開の抜粋）",
+   "unverified": false,
+   "note": "Cambridge Companion「Paris was his home base for nearly two years」。始まりの月は未確認（1847年春以降）。"
+  },
+  {
+   "city": "ブッセート",
+   "country": "イタリア",
+   "detail": "パラッツォ・カヴァッリ（オルランディ）",
+   "start": "1849",
+   "end": "1851",
+   "kind": "居住",
+   "url": "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196995",
+   "source_title": "Regione Emilia-Romagna, Catalogo del patrimonio culturale, scheda 196995「Parco di Villa Verdi」",
+   "unverified": false,
+   "note": "Cambridge Companion：1849年にイタリア定住を決めパラッツォ・カヴァッリへ。エミリア＝ロマーニャ州の目録：1851年までパラッツォ・オルランディに住んだ。"
+  },
+  {
+   "city": "ヴィッラノーヴァ・スッラルダ",
+   "country": "イタリア",
+   "detail": "サンタガタのヴィッラ・ヴェルディ（土地は1848年購入）",
+   "start": "1851",
+   "end": "1901-01-27",
+   "kind": "居住",
+   "url": "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196995",
+   "source_title": "Regione Emilia-Romagna, Catalogo del patrimonio culturale, scheda 196995「Parco di Villa Verdi」",
+   "unverified": false,
+   "note": "州の目録「Nel 1851 ... si trasferì a Sant'Agata」。Treccani は1848年から常の住まいとする（購入年との食い違い）。"
+  },
+  {
+   "city": "ジェノヴァ",
+   "country": "イタリア",
+   "detail": "冬の住まい。初めホテル・クローチェ・ディ・マルタ、1866年からパラッツォ・サウリ・パッラヴィチーニ（カリニャーノ）",
+   "start": "1866",
+   "end": "1874",
+   "kind": "旅行・滞在",
+   "url": "https://carlofelice.it/en/spettacolo-accessibile/il-trovatore/",
+   "source_title": "Teatro Carlo Felice（ジェノヴァ）公式サイト『イル・トロヴァトーレ』解説",
+   "unverified": false,
+   "note": "毎年冬のみの滞在。カルロ・フェリーチェ劇場「約40年ジェノヴァで冬を過ごした」。"
+  },
+  {
+   "city": "ジェノヴァ",
+   "country": "イタリア",
+   "detail": "冬の住まい。パラッツォ・デル・プリンチペ（ドーリア）",
+   "start": "1874",
+   "end": "1901-01-27",
+   "kind": "旅行・滞在",
+   "url": "https://carlofelice.it/en/spettacolo-accessibile/il-trovatore/",
+   "source_title": "Teatro Carlo Felice（ジェノヴァ）公式サイト『イル・トロヴァトーレ』解説",
+   "unverified": false,
+   "note": "「from 1874 until his final days」。毎年冬のみ。終わりは没日を置いた。"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "冬の住まい。グランド・ホテル・エ・デ・ミラン（没地）",
+   "start": "1872",
+   "end": "1901-01-27",
+   "kind": "旅行・滞在",
+   "url": "https://bbcc.regione.emilia-romagna.it/samira/api/print/card/196995",
+   "source_title": "Regione Emilia-Romagna, Catalogo del patrimonio culturale, scheda 196995「Parco di Villa Verdi」",
+   "unverified": false,
+   "note": "州の目録：1872年から常用した部屋で、冬を過ごすために選んだ。没地・没日は Treccani（Milano 27 gennaio 1901）。ジェノヴァの冬の住まいと年が重なる。"
+  }
+ ],
+ "notes": [
+  "1847年ロンドン（『群盗』初演）、1853–55年・1866–67年のパリ長期滞在は出典で期間を確かめられず、行にしない。",
+  "Treccani と州の目録でサンタガタ定住の年が食い違う（1848年／1851年）。",
+  "ジェノヴァとミラノの行は冬季だけの滞在の繰り返しで、サンタガタの居住と重なる。"
+ ]
+}

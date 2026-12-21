@@ -1,0 +1,1553 @@
+{
+ "orgs": [
+  {
+   "org": "ヴァイマル宮廷楽団（現シュターツカペレ・ヴァイマル）",
+   "org_kind": "宮廷",
+   "note": "ザクセン＝ヴァイマル公（のち大公）の宮廷楽団。第一次世界大戦後にヴァイマル国立楽団、1988年にシュターツカペレ・ヴァイマルと改称。",
+   "members": [
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "団員",
+     "from": "1703-01",
+     "to": "1703-08",
+     "url": "https://www.mahlerfoundation.org/?p=5589",
+     "source_title": "Mahler Foundation「Bach in Weimar」",
+     "unverified": false,
+     "note": "ヨハン・エルンスト3世の宮廷礼拝堂の宮廷楽師。1703年8月にアルンシュタットのオルガニストへ移る。 ADB（https://www.deutsche-biographie.de/sfz87056.html）は着任を1703年の復活祭、アルンシュタットのオルガニストへの選出を同年夏と書き、始まりの月が食い違う。"
+    },
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "団員",
+     "from": "1708",
+     "to": "1717-12-02",
+     "url": "https://www.mahlerfoundation.org/?p=5589",
+     "source_title": "Mahler Foundation「Bach in Weimar」",
+     "unverified": false,
+     "note": "ヴィルヘルム・エルンスト公の宮廷楽師・宮廷オルガニスト。1714年から楽師長（コンツェルトマイスター）。1717年11月6日に辞職を強く求めて拘禁され、12月2日に不興のもとで解任（同頁が引く宮廷書記の報告）。"
+    },
+    {
+     "name": "リスト",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1848",
+     "to": "1858",
+     "url": "https://mahlerfoundation.org/?p=5590",
+     "source_title": "Mahler Foundation「Weimar Staatskapelle (SKW)」",
+     "unverified": false,
+     "note": "宮廷楽長（Hofkapellmeister）。1850年にワーグナー『ローエングリン』を初演。"
+    },
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1889-10",
+     "to": "1894",
+     "url": "https://www.richardstrauss.at/biography.html",
+     "source_title": "richardstrauss.at（リヒャルト・シュトラウス公式サイト）「Biography」",
+     "unverified": false,
+     "note": "第2楽長（Zweiter Kapellmeister）。Richard-Strauss-Institut の年表（http://richard-strauss-institut.de/de/rs-leben/）も1889年の就任と1894年のミュンヘン復帰を記す。"
+    }
+   ]
+  },
+  {
+   "org": "マイニンゲン宮廷楽団",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1885-10",
+     "to": "1886-04",
+     "url": "https://www.richardstrauss.at/biography.html",
+     "source_title": "richardstrauss.at（リヒャルト・シュトラウス公式サイト）「Biography」",
+     "unverified": false,
+     "note": "ビューローの推薦で宮廷音楽監督（Richard-Strauss-Institut の年表では「stellvertretender Musikdirektor」）。"
+    }
+   ]
+  },
+  {
+   "org": "ミュンヘン宮廷歌劇場（現バイエルン国立歌劇場）",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1886",
+     "to": "1889",
+     "url": "http://richard-strauss-institut.de/de/rs-leben/",
+     "source_title": "Richard-Strauss-Institut「Leben 1864-1949」",
+     "unverified": false,
+     "note": "第3楽長。"
+    },
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1894",
+     "to": "1898",
+     "url": "http://richard-strauss-institut.de/de/rs-leben/",
+     "source_title": "Richard-Strauss-Institut「Leben 1864-1949」",
+     "unverified": false,
+     "note": "Richard-Strauss-Institut は第2楽長、richardstrauss.at（Biography）は第1楽長と書き、食い違う。1898年10月にベルリンへ移る。"
+    }
+   ]
+  },
+  {
+   "org": "ベルリン宮廷歌劇場（現ベルリン国立歌劇場）",
+   "org_kind": "歌劇場",
+   "note": "プロイセン王の宮廷歌劇場。",
+   "members": [
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1898-10",
+     "to": "1910",
+     "url": "http://richard-strauss-institut.de/de/rs-leben/",
+     "source_title": "Richard-Strauss-Institut「Leben 1864-1949」",
+     "unverified": false,
+     "note": "1898年10月に第1プロイセン宮廷楽長、1908年に音楽総監督（Generalmusikdirektor）。1910年に専属契約を解消（以後の客演の継続は終了の記載なし）。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン宮廷歌劇場（1918年以降ウィーン国立歌劇場）",
+   "org_kind": "歌劇場",
+   "note": "1918年の帝政の終わりで宮廷歌劇場から国立歌劇場に改称。",
+   "members": [
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1919",
+     "to": "1924",
+     "url": "http://richard-strauss-institut.de/de/rs-leben/",
+     "source_title": "Richard-Strauss-Institut「Leben 1864-1949」",
+     "unverified": false,
+     "note": "フランツ・シャルクと共同の総監督（Direktor）。1924年に辞任。"
+    },
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1897",
+     "to": "1907",
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "楽長として着任し、のち芸術監督（Direktor）。1907年に辞任。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン大学",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1877",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "1877年に入学し、和声学のほか歴史・哲学の講義を聴く。終了の記載なし（Mahler Foundation の人物欄は 1877-1878 と書く：https://www.mahlerfoundation.org/gt-member/gustav-mahler/）。"
+    }
+   ]
+  },
+  {
+   "org": "カッセル王立劇場",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1883",
+     "to": "1885",
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "音楽・合唱監督（Musik- und Chordirektor）。"
+    }
+   ]
+  },
+  {
+   "org": "プラハ王立ドイツ領邦劇場",
+   "org_kind": "歌劇場",
+   "note": "Königlich Deutsches Landestheater。",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1885",
+     "to": "1886",
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "歌劇場楽長。LeMO は「1885/86」と書く。"
+    }
+   ]
+  },
+  {
+   "org": "ライプツィヒ市立劇場",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1886",
+     "to": "1888",
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": true,
+     "note": "LeMO は1886年に同じ地位（歌劇場楽長）と書く。終わりの年は、1888年にブダペストの歌劇場監督になった記述からの置き値。"
+    }
+   ]
+  },
+  {
+   "org": "ブダペスト王立歌劇場",
+   "org_kind": "歌劇場",
+   "note": "ハンガリー王立歌劇場。",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1888",
+     "to": "1891",
+     "url": "https://www.mahlerfoundation.org/gt-member/gustav-mahler/",
+     "source_title": "Mahler Foundation「Gustav Mahler」（人物欄 Major employers）",
+     "unverified": false,
+     "note": "歌劇場監督。Mahler Foundation の年表（https://mahlerfoundation.org/mahler/chronology/1888-1891）も1888年から1891年まで監督と書く。"
+    }
+   ]
+  },
+  {
+   "org": "ハンブルク国立歌劇場（ゲンゼマルクト歌劇場・ハンブルク市立劇場）",
+   "org_kind": "歌劇場",
+   "note": "ハンブルク国立歌劇場の公式の沿革（https://staatsoper-hamburg.de/en/service/history/history.php）は、1678年創設のゲンゼマルクトの歌劇場（1738年に独立の事業として閉鎖）、1827年開場の市立劇場（Stadt-Theater、1934年に国立歌劇場へ改称）を一続きの歴史として書く。ヘンデルとマーラーの在籍は別の劇場の時代で、組織の連続には110年近い空白がある。",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1891",
+     "to": "1897",
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "第1楽長。Mahler Foundation の人物欄は 1892-1897 と書き、始まりの年が食い違う。"
+    },
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "団員",
+     "from": "1703",
+     "to": "1706",
+     "url": "https://www.deutsche-biographie.de/sfz69977.html",
+     "source_title": "Neue Deutsche Biographie 7 (1966)「Händel, Georg Friedrich」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "ラインハルト・カイザーが率いたゲンゼマルクトの歌劇場でヴァイオリン奏者・チェンバロ奏者として職を得る。1706年から1710年はイタリアに滞在。ハンブルク国立歌劇場の公式の沿革も、ヘンデルが同館でヴァイオリンとチェンバロの奏者だったと書く。"
+    },
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1891",
+     "to": "1897",
+     "url": "https://staatsoper-hamburg.de/en/service/history/history.php",
+     "source_title": "Hamburgische Staatsoper「Die Geschichte der Hamburgischen Staatsoper」",
+     "unverified": false,
+     "note": "ポリーニの監督の下で1891年から6年間、音楽の指揮を担う（2件目の出典）。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン・フィルハーモニー管弦楽団",
+   "org_kind": "オーケストラ",
+   "note": "",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1898",
+     "to": "1901",
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "定期演奏会の指揮者。"
+    }
+   ]
+  },
+  {
+   "org": "メトロポリタン歌劇場（ニューヨーク）",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1907",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "1907年に客演指揮者の職を受ける。終了の記載なし。Mahler Foundation の人物欄は 1908-1911 と書く。"
+    }
+   ]
+  },
+  {
+   "org": "ニューヨーク・フィルハーモニック",
+   "org_kind": "オーケストラ",
+   "note": "",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1909",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/gustav-mahler",
+     "source_title": "Deutsches Historisches Museum, LeMO「Gustav Mahler 1860-1911」",
+     "unverified": false,
+     "note": "1909年にニューヨーク・フィルハーモニック協会の指揮者。終了の記載なし（1911年5月18日にウィーンで没）。"
+    }
+   ]
+  },
+  {
+   "org": "トーマス学校（ライプツィヒ）・聖トーマス教会",
+   "org_kind": "教会",
+   "note": "トーマスカントルは聖トーマス教会の合唱長であり、トーマス学校の教員を兼ねる。",
+   "members": [
+    {
+     "name": "ワーグナー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1828",
+     "to": "1830",
+     "url": "https://www.dhm.de/lemo/biografie/richard-wagner",
+     "source_title": "Deutsches Historisches Museum, LeMO「Richard Wagner 1813-1883」",
+     "unverified": false,
+     "note": "1828-1830年にニコライ・ギムナジウムとトーマス学校の生徒（両校の在籍の境は出典になし）。"
+    },
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1723",
+     "to": "1750",
+     "url": "https://thomanerchor.de/en/about-the-choir/der-thomaskantor/",
+     "source_title": "Thomanerchor Leipzig「The Thomaskantor」",
+     "unverified": false,
+     "note": "トーマスカントル（1723-1750）。ライプツィヒ市の音楽監督（Director musices）を兼ねる。着任は1723年6月1日（Bach-Archiv Leipzig の記述を検索の要約で見たが、ページは開けず未確認）。終わりは1750年7月28日の死去。"
+    }
+   ]
+  },
+  {
+   "org": "ライプツィヒ大学",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "ワーグナー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1831-02",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/richard-wagner",
+     "source_title": "Deutsches Historisches Museum, LeMO「Richard Wagner 1813-1883」",
+     "unverified": false,
+     "note": "音楽の学生として入学。終了の記載なし。"
+    },
+    {
+     "name": "シューマン",
+     "in_list": true,
+     "role": "学生",
+     "from": "1828",
+     "to": null,
+     "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+     "source_title": "Schumann-Portal「Chronological short vita (Robert Schumann)」",
+     "unverified": false,
+     "note": "法学を学ぶ。1829年はハイデルベルク大学で学ぶ。1830年にライプツィヒへ戻るが、大学への復学の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "ドレスデン宮廷楽団・宮廷劇場（現シュターツカペレ・ドレスデン、ゼンパーオーパー）",
+   "org_kind": "宮廷",
+   "note": "ザクセン選帝侯（1806年から王）の宮廷楽団。バッハの在籍は称号のみで、楽団での勤務はない。",
+   "members": [
+    {
+     "name": "ワーグナー",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1843-02-02",
+     "to": "1849",
+     "url": "https://www.dhm.de/lemo/biografie/richard-wagner",
+     "source_title": "Deutsches Historisches Museum, LeMO「Richard Wagner 1813-1883」",
+     "unverified": false,
+     "note": "ザクセン王の宮廷楽長に任命。1849年のドレスデン五月蜂起への参加で指名手配され、スイスへ逃れる（月は出典になし）。"
+    },
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "団員",
+     "from": "1736-11-19",
+     "to": "1750",
+     "url": "https://www.deutsche-biographie.de/sfz87056.html",
+     "source_title": "Allgemeine Deutsche Biographie 1 (1875)「Bach, Johann Sebastian」（Deutsche Biographie）",
+     "unverified": true,
+     "note": "ポーランド王・ザクセン選帝侯の宮廷作曲家（Hofcompositeur）の称号を受ける（1733年と1736年9月27日の願い出の後）。宮廷楽団の楽長・団員として勤務した記述はない。終わりは没年（称号の終わりの記載なし）。"
+    }
+   ]
+  },
+  {
+   "org": "ヴュルツブルク劇場",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "ワーグナー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1833",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/richard-wagner",
+     "source_title": "Deutsches Historisches Museum, LeMO「Richard Wagner 1813-1883」",
+     "unverified": false,
+     "note": "合唱指揮者（Chordirektor）。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "ケーニヒスベルク劇場",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "ワーグナー",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1837-04",
+     "to": "1837-08",
+     "url": "https://www.dhm.de/lemo/biografie/richard-wagner",
+     "source_title": "Deutsches Historisches Museum, LeMO「Richard Wagner 1813-1883」",
+     "unverified": false,
+     "note": "音楽監督。"
+    }
+   ]
+  },
+  {
+   "org": "リガ劇場",
+   "org_kind": "歌劇場",
+   "note": "",
+   "members": [
+    {
+     "name": "ワーグナー",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1837-08",
+     "to": "1839",
+     "url": "https://www.dhm.de/lemo/biografie/richard-wagner",
+     "source_title": "Deutsches Historisches Museum, LeMO「Richard Wagner 1813-1883」",
+     "unverified": false,
+     "note": "1839年に借金を抱えてリガを去る。"
+    }
+   ]
+  },
+  {
+   "org": "デトモルト宮廷",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "ブラームス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1857",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/johannes-brahms",
+     "source_title": "Deutsches Historisches Museum, LeMO「Johannes Brahms 1833–1897」",
+     "unverified": false,
+     "note": "合唱の指揮とピアノの指導。終了の記載なし（1859年にハンブルクの女声合唱団の指揮者）。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン・ジングアカデミー",
+   "org_kind": "オーケストラ",
+   "note": "合唱団。",
+   "members": [
+    {
+     "name": "ブラームス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1863",
+     "to": "1864",
+     "url": "https://www.dhm.de/lemo/biografie/johannes-brahms",
+     "source_title": "Deutsches Historisches Museum, LeMO「Johannes Brahms 1833–1897」",
+     "unverified": false,
+     "note": "合唱指揮者。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン楽友協会（演奏会・ジングフェライン）",
+   "org_kind": "オーケストラ",
+   "note": "Gesellschaft der Musikfreunde in Wien。協会は付属の音楽院も運営した（音楽院は別の項）。",
+   "members": [
+    {
+     "name": "ブラームス",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1872",
+     "to": "1874",
+     "url": "https://www.dhm.de/lemo/biografie/johannes-brahms",
+     "source_title": "Deutsches Historisches Museum, LeMO「Johannes Brahms 1833–1897」",
+     "unverified": false,
+     "note": "ウィーン・ジングフェラインの指揮者・楽友協会の演奏会の監督。終わりの年は文献により1875年とするものがある（未確認）。"
+    }
+   ]
+  },
+  {
+   "org": "シュテルン音楽院（ベルリン）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1902",
+     "to": "1903",
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": true,
+     "note": "1902年に作曲教員。終わりは1903年のウィーンへの帰還からの置き値。"
+    }
+   ]
+  },
+  {
+   "org": "プロイセン芸術アカデミー（ベルリン）",
+   "org_kind": "音楽院・学校",
+   "note": "Preußische Akademie der Künste。1841年に音楽部門が新設された（NDB）。作曲のマスタークラスはアカデミーに属し、ベルリン音楽大学とは別（UdK の沿革）。",
+   "members": [
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1925",
+     "to": "1933",
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": false,
+     "note": "作曲のマスタークラスの主任に招かれる（招聘1925年）。1933年に解任。"
+    },
+    {
+     "name": "メンデルスゾーン",
+     "in_list": true,
+     "role": "創設者・院長",
+     "from": "1841",
+     "to": "1844",
+     "url": "https://www.deutsche-biographie.de/gnd118580779.html",
+     "source_title": "Neue Deutsche Biographie 17 (1994)「Mendelssohn Bartholdy, Felix」（Deutsche Biographie）",
+     "unverified": true,
+     "note": "1841年にプロイセン王の音楽総監督（Generalmusikdirektor）兼アカデミー音楽部門の長としてベルリンへ招かれる。音楽部門の改組は失敗し、のち「ベルリンに縛られない」条件に改められた。1842年12月-1843年8月は休職。終わりの1844年は、検索の要約で見た記述（1844年にベルリンの職を辞す）による置き値で、NDB の本文では確かめられていない。"
+    },
+    {
+     "name": "リヒャルト・シュトラウス",
+     "in_list": true,
+     "role": "教員",
+     "from": "1917",
+     "to": "1920",
+     "url": "https://www.udk-berlin.de/en/university/college-of-music/the-college/chronicle/richard-strauss/",
+     "source_title": "Universität der Künste Berlin, Chronik「Richard Strauss」",
+     "unverified": false,
+     "note": "アカデミーに属する作曲のマスタークラスの主任。"
+    }
+   ]
+  },
+  {
+   "org": "カリフォルニア大学ロサンゼルス校（UCLA）",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1936",
+     "to": "1944",
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": false,
+     "note": "教授。1944年に定年退職。"
+    }
+   ]
+  },
+  {
+   "org": "南カリフォルニア大学（USC）",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1934",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": false,
+     "note": "個人授業として教える。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "マルキン音楽院（ボストン）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1933",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": false,
+     "note": "終了の記載なし（1934年にロサンゼルスへ移る）。"
+    }
+   ]
+  },
+  {
+   "org": "ブダペスト音楽アカデミー（現リスト音楽院）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "リスト",
+     "in_list": true,
+     "role": "創設者・院長",
+     "from": "1875",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/franz-liszt",
+     "source_title": "Deutsches Historisches Museum, LeMO「Franz Liszt 1811–1886」",
+     "unverified": false,
+     "note": "新設の音楽アカデミーの院長（Präsident）。終了の記載なし（1886年7月31日に没）。"
+    }
+   ]
+  },
+  {
+   "org": "パリ音楽院",
+   "org_kind": "音楽院・学校",
+   "note": "Conservatoire de Paris。",
+   "members": [
+    {
+     "name": "ベルリオーズ",
+     "in_list": true,
+     "role": "学生",
+     "from": "1826",
+     "to": "1830",
+     "url": "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/louis-hector-berlioz",
+     "source_title": "Encyclopedia of World Biography（Gale）「Louis-Hector Berlioz」（encyclopedia.com 収録）",
+     "unverified": true,
+     "note": "1826年に入学しル・シュウールに学ぶ。終わりは1830年のローマ賞受賞からの置き値（出典に修了の年なし）。"
+    },
+    {
+     "name": "ベルリオーズ",
+     "in_list": true,
+     "role": "団員",
+     "from": "1839",
+     "to": "1869-03-08",
+     "url": "https://classes.bnf.fr/pdf/Berlioz1.pdf",
+     "source_title": "BnF（フランス国立図書館）教育資料「Berlioz」",
+     "unverified": false,
+     "note": "音楽院図書館の職（副館長、のち館長）。出典は「1839年に図書館の職に就き、死去まで保つ」と書く。終わりの日は没日（1869-03-08、出典はこの資料ではない）。"
+    },
+    {
+     "name": "ドビュッシー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1872",
+     "to": "1884",
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/debussy-achille-claude-0",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Debussy, (Achille-)Claude」（encyclopedia.com 収録）",
+     "unverified": true,
+     "note": "出典は「10歳で入学」と書き、年を書かない（1862年8月生まれから1872年と置いた）。1880年12月にギローの作曲クラス、1884年6月27日にローマ大賞。修了の年は出典になし。"
+    },
+    {
+     "name": "ラヴェル",
+     "in_list": true,
+     "role": "学生",
+     "from": "1889",
+     "to": "1895",
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/raveljoseph-maurice",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Ravel, (Joseph) Maurice」（encyclopedia.com 収録）",
+     "unverified": false,
+     "note": "アンティオームのピアノのクラスに入学、1895年に退学。"
+    },
+    {
+     "name": "ラヴェル",
+     "in_list": true,
+     "role": "学生",
+     "from": "1897",
+     "to": null,
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/raveljoseph-maurice",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Ravel, (Joseph) Maurice」（encyclopedia.com 収録）",
+     "unverified": false,
+     "note": "フォーレ（作曲）とジェダルジュ（対位法）に学ぶため復学。終了の記載なし（ローマ賞への最後の挑戦は1905年）。"
+    }
+   ]
+  },
+  {
+   "org": "在ローマ・フランス・アカデミー（ヴィラ・メディチ）",
+   "org_kind": "音楽院・学校",
+   "note": "ローマ大賞の受賞者が給費生として滞在する。",
+   "members": [
+    {
+     "name": "ベルリオーズ",
+     "in_list": true,
+     "role": "学生",
+     "from": "1831-03",
+     "to": "1832-05",
+     "url": "https://villamedici.it/en/resident/louis-hector-berlioz/",
+     "source_title": "Villa Medici（在ローマ・フランス・アカデミー）「Louis Hector Berlioz」",
+     "unverified": false,
+     "note": "Villa Medici の頁は給費生の期間を 1831-1832 と書く。月は BnF 教育資料（https://classes.bnf.fr/pdf/Berlioz3.pdf）の「1831年3月にローマ着、1832年5月に出発の許可」による。"
+    },
+    {
+     "name": "ドビュッシー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1885",
+     "to": "1887",
+     "url": "https://villamedici.it/en/resident/achille-claude-debussy/",
+     "source_title": "Villa Medici（在ローマ・フランス・アカデミー）「Achille Claude Debussy」",
+     "unverified": false,
+     "note": "給費生（Fellow 1885-1887）。"
+    }
+   ]
+  },
+  {
+   "org": "ライプツィヒ・ゲヴァントハウス管弦楽団",
+   "org_kind": "オーケストラ",
+   "note": "Gewandhausorchester の公式の沿革によれば、楽団は演奏会に加えて市立劇場（歌劇）と市の教会の楽団も務めた（Gewandhaus- und Theaterorchester）。歴代の楽長（Gewandhauskapellmeister）の一覧で23人の中にいるのはメンデルスゾーンのみ。",
+   "members": [
+    {
+     "name": "メンデルスゾーン",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1835-09-01",
+     "to": "1847",
+     "url": "https://www.deutsche-biographie.de/gnd118580779.html",
+     "source_title": "Neue Deutsche Biographie 17 (1994)「Mendelssohn Bartholdy, Felix」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "ゲヴァントハウスの音楽監督に1835年9月1日に就任。Gewandhausorchester 公式の歴代楽長一覧（https://www.gewandhausorchester.de/en/orchester/history/）は第5代 1835-1847 と書く。1841-1844年はベルリンの職と兼ねた時期がある。"
+    }
+   ]
+  },
+  {
+   "org": "ライプツィヒ音楽院（現フェリックス・メンデルスゾーン・バルトルディ音楽演劇大学）",
+   "org_kind": "音楽院・学校",
+   "note": "1843年にゲヴァントハウスの建物の中で開校。1992年に演劇大学と統合して現在の名に。開校日は HMT の沿革が1843年4月2日、NDB が4月3日と書き、食い違う。",
+   "members": [
+    {
+     "name": "メンデルスゾーン",
+     "in_list": true,
+     "role": "創設者・院長",
+     "from": "1843-04",
+     "to": "1847",
+     "url": "https://www.hmt-leipzig.de/hochschule/geschichte",
+     "source_title": "Hochschule für Musik und Theater Leipzig「Geschichte der HMT」",
+     "unverified": false,
+     "note": "当時のゲヴァントハウス楽長メンデルスゾーンの働きかけで開校。NDB（https://www.deutsche-biographie.de/gnd118580779.html）によれば、自らピアノと作曲を教えた。終わりは1847年11月4日の死去（終了の月日は出典になし）。"
+    },
+    {
+     "name": "シューマン",
+     "in_list": true,
+     "role": "教員",
+     "from": "1843",
+     "to": "1844-12",
+     "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+     "source_title": "Schumann-Portal「Chronological short vita (Robert Schumann)」",
+     "unverified": true,
+     "note": "1843年に任命（ピアノと作曲）。HMT の沿革は「短期間」とのみ書く。終わりは1844年12月のドレスデン転居からの置き値。NDB のメンデルスゾーンの項は「1843年のシューマンの離任の後はモシェレスが教えた」と書き、年が食い違う。"
+    }
+   ]
+  },
+  {
+   "org": "ハイデルベルク大学",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "シューマン",
+     "in_list": true,
+     "role": "学生",
+     "from": "1829",
+     "to": "1830",
+     "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+     "source_title": "Schumann-Portal「Chronological short vita (Robert Schumann)」",
+     "unverified": false,
+     "note": "「1829年 ハイデルベルクでの学業の年」。1830年にライプツィヒへ戻る。"
+    }
+   ]
+  },
+  {
+   "org": "デュッセルドルフ市音楽監督（市の音楽協会・教会音楽）",
+   "org_kind": "オーケストラ",
+   "note": "Städtischer Musikdirektor。デュッセルドルフ音楽協会（Musikverein）の演奏会と、市のカトリック・プロテスタント両教会の音楽を監督する職。",
+   "members": [
+    {
+     "name": "メンデルスゾーン",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1833",
+     "to": "1835",
+     "url": "https://www.deutsche-biographie.de/gnd118580779.html",
+     "source_title": "Neue Deutsche Biographie 17 (1994)「Mendelssohn Bartholdy, Felix」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "1833年の下ライン音楽祭の後に市の音楽監督。1833年末から1834年末は市の劇場の楽長も兼ねる。1835年9月にライプツィヒへ移る。Mendelssohn-Stiftung は着任を1833年10月と書く（検索の要約で見たのみ、ページは未確認）。"
+    },
+    {
+     "name": "シューマン",
+     "in_list": true,
+     "role": "指揮者",
+     "from": "1850",
+     "to": "1853-10",
+     "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+     "source_title": "Schumann-Portal「Chronological short vita (Robert Schumann)」",
+     "unverified": false,
+     "note": "1850年秋に市の音楽監督。1853年10月に予約演奏会の指揮を辞す。1854年3月4日にエンデニヒの療養所へ入る。"
+    }
+   ]
+  },
+  {
+   "org": "ベルリン大学（現フンボルト大学）",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "メンデルスゾーン",
+     "in_list": true,
+     "role": "学生",
+     "from": "1827",
+     "to": null,
+     "url": "https://www.deutsche-biographie.de/gnd118580779.html",
+     "source_title": "Neue Deutsche Biographie 17 (1994)「Mendelssohn Bartholdy, Felix」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "1827年に入学を申請し、ヘーゲルらの講義を聴く。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "プロイセン宮廷（ベルリン）・ベルリン大聖堂合唱団",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "メンデルスゾーン",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1841",
+     "to": null,
+     "url": "https://www.deutsche-biographie.de/gnd118580779.html",
+     "source_title": "Neue Deutsche Biographie 17 (1994)「Mendelssohn Bartholdy, Felix」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "プロイセンの音楽総監督。のちベルリン大聖堂合唱団の再編と指揮のため音楽総監督に任じられる。終了の記載なし。シュトラウスのベルリン宮廷歌劇場の職（別の項）も同じプロイセン王の宮廷に属する。"
+    }
+   ]
+  },
+  {
+   "org": "ホーホ音楽院（フランクフルト）",
+   "org_kind": "音楽院・学校",
+   "note": "Dr. Hoch's Konservatorium。1878年開校。",
+   "members": [
+    {
+     "name": "クララ・シューマン",
+     "in_list": true,
+     "role": "教員",
+     "from": "1878",
+     "to": "1892-02",
+     "url": "https://www.dr-hochs.de/sites/default/files/2025-05/070611_clara_schumann_fuer_veroeffentlichung_0.pdf",
+     "source_title": "Dr. Hoch's Konservatorium, Evelyn Wentz「Clara Schumann. Berühmte Frankfurterin und Pianistin」（P. Cahn『Das Hoch'sche Konservatorium 1878-1978』1979 を典拠とする）",
+     "unverified": false,
+     "note": "1878年春に新設の音楽院の「第一ピアノ教師」に招かれ、1892年2月に辞職を届け出る。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン宮廷楽団（ホーフムジークカペレ）",
+   "org_kind": "宮廷",
+   "note": "ハプスブルク家の宮廷礼拝堂の楽団（k. k. Hofkapelle）。宮廷少年合唱団員は市立寄宿学校（シュタットコンヴィクト）に入る。",
+   "members": [
+    {
+     "name": "モーツァルト",
+     "in_list": true,
+     "role": "団員",
+     "from": "1787-12-07",
+     "to": "1791-12-05",
+     "url": "https://www.geschichtewiki.wien.gv.at/Wolfgang_Amadeus_Mozart",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Wolfgang Amadeus Mozart」",
+     "unverified": false,
+     "note": "宮廷室内楽作曲家（k. k. Kammermusicus）に任命、年俸800グルデン。宮廷の舞踏会の舞曲を作る。終わりは没日（同じ頁の生没データ）。"
+    },
+    {
+     "name": "シューベルト",
+     "in_list": true,
+     "role": "団員",
+     "from": "1808",
+     "to": "1813",
+     "url": "https://www.geschichtewiki.wien.gv.at/Franz_Schubert",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Franz Schubert」",
+     "unverified": false,
+     "note": "1808年に宮廷楽団の少年ソプラノの席を得て、宮廷少年合唱団員としてシュタットコンヴィクトに入る。1813年にコンヴィクトを早めに去る（宮廷合唱団員としての終わりの年は出典になし）。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン・シュテファン大聖堂",
+   "org_kind": "教会",
+   "note": "大聖堂の楽長（Domkapellmeister）と聖歌隊。",
+   "members": [
+    {
+     "name": "ハイドン",
+     "in_list": true,
+     "role": "団員",
+     "from": "1740",
+     "to": "1749",
+     "url": "https://www.geschichtewiki.wien.gv.at/Joseph_Haydn",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Haydn」",
+     "unverified": false,
+     "note": "少年聖歌隊員（ソプラノ）。楽長は宮廷作曲家ゲオルク・ロイター（子）。Wiener Dommusik の沿革（https://wiener-dommusik.at/chapelmaster.php?setLang=en）も大聖堂の主な音楽家にヨーゼフとミヒャエルのハイドン兄弟を挙げる。"
+    },
+    {
+     "name": "モーツァルト",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1791-05-09",
+     "to": "1791-12-05",
+     "url": "https://www.mozartdocuments.org/documents/1791-mozart-at-st-stephens",
+     "source_title": "Dexter Edge & David Black (eds.), Mozart: New Documents「May–June 1791 Mozart named successor to Hofmann at St. Stephen's」",
+     "unverified": false,
+     "note": "楽長レオポルト・ホフマンの無給の補佐（Adjunkt）で、後継の約束つき。7か月の職務の中身は不明。終わりは没日。"
+    }
+   ]
+  },
+  {
+   "org": "ザルツブルク大司教宮廷楽団",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "モーツァルト",
+     "in_list": true,
+     "role": "団員",
+     "from": "1769",
+     "to": "1777",
+     "url": "https://www.geschichtewiki.wien.gv.at/Wolfgang_Amadeus_Mozart",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Wolfgang Amadeus Mozart」",
+     "unverified": true,
+     "note": "13歳で大司教シュラッテンバッハが第3の無給のコンツェルトマイスターに任じ、コロレドの代に有給のコンツェルトマイスター。1777年に宮廷の職を去る。始まりの年は「13歳」からの置き値。"
+    },
+    {
+     "name": "モーツァルト",
+     "in_list": true,
+     "role": "団員",
+     "from": "1779",
+     "to": "1781",
+     "url": "https://www.geschichtewiki.wien.gv.at/Wolfgang_Amadeus_Mozart",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Wolfgang Amadeus Mozart」",
+     "unverified": false,
+     "note": "宮廷コンツェルトマイスターに復職し、大司教の宮廷オルガニストを兼ねる。1781年にウィーンで職を離れる（同頁の「ウィーン時代 1781-1791」）。"
+    }
+   ]
+  },
+  {
+   "org": "エステルハージ侯爵家の楽団（アイゼンシュタット、エステルハーザ）",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "ハイドン",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1761-05",
+     "to": "1790",
+     "url": "https://www.geschichtewiki.wien.gv.at/Joseph_Haydn",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Haydn」",
+     "unverified": false,
+     "note": "1761年5月に副楽長、のち第一楽長の死去で楽長。1790年に楽団が解散し年金を受ける。"
+    }
+   ]
+  },
+  {
+   "org": "モルツィン伯爵家の楽団（ルカヴィツェ）",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "ハイドン",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1759",
+     "to": null,
+     "url": "https://www.geschichtewiki.wien.gv.at/Joseph_Haydn",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Haydn」",
+     "unverified": false,
+     "note": "終了の記載なし（1761年5月にエステルハージ家へ移る）。"
+    }
+   ]
+  },
+  {
+   "org": "シューベルトの父の学校（ウィーン・リヒテンタール）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "シューベルト",
+     "in_list": true,
+     "role": "教員",
+     "from": "1814",
+     "to": "1818",
+     "url": "https://www.geschichtewiki.wien.gv.at/Franz_Schubert",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Franz Schubert」",
+     "unverified": false,
+     "note": "父の学校の助教員（Schulgehilfe）。"
+    }
+   ]
+  },
+  {
+   "org": "ハレ大聖堂（ドーム教会）",
+   "org_kind": "教会",
+   "note": "",
+   "members": [
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "団員",
+     "from": "1702-03",
+     "to": "1703",
+     "url": "https://haendelhaus.de/hh/museum/biografie-von-g-f-haendel",
+     "source_title": "Händel-Haus Halle「Biografie von G. F. Händel」",
+     "unverified": true,
+     "note": "1702年2月の大学入学の翌月に、1年の試用でオルガニストに雇われる。終わりの年は1年の試用期間と1703年のハンブルク行きからの置き値。"
+    }
+   ]
+  },
+  {
+   "org": "ハレ大学",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "学生",
+     "from": "1702-02",
+     "to": null,
+     "url": "https://haendelhaus.de/hh/museum/biografie-von-g-f-haendel",
+     "source_title": "Händel-Haus Halle「Biografie von G. F. Händel」",
+     "unverified": false,
+     "note": "終了の記載なし（1703年にハンブルクへ移る）。"
+    }
+   ]
+  },
+  {
+   "org": "ハノーファー選帝侯宮廷",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1710",
+     "to": null,
+     "url": "https://haendelhaus.de/hh/museum/biografie-von-g-f-haendel",
+     "source_title": "Händel-Haus Halle「Biografie von G. F. Händel」",
+     "unverified": false,
+     "note": "選帝侯ゲオルク・ルートヴィヒ（のちのイギリス王ジョージ1世）の楽長。就任後すぐに休暇を取って1710年晩秋にイギリスへ行き、1711年7月にハノーファーに戻る（ADB、https://www.deutsche-biographie.de/sfz69977.html）。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "シャンドス公の楽団（キャノンズ）",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1717",
+     "to": null,
+     "url": "https://www.deutsche-biographie.de/sfz69977.html",
+     "source_title": "Allgemeine Deutsche Biographie「Händel, Georg Friedrich」（Deutsche Biographie）",
+     "unverified": true,
+     "note": "ADB は「おそらく1717年初めに」イギリスに戻り、キャノンズのシャンドス公の楽団の長になったと書く。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "王立音楽アカデミー（ロンドンの歌劇団、1719年創設）",
+   "org_kind": "歌劇場",
+   "note": "ヘイマーケットの劇場で上演した歌劇の事業。1822年創設の音楽学校とは別。",
+   "members": [
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1719",
+     "to": null,
+     "url": "https://www.deutsche-biographie.de/sfz69977.html",
+     "source_title": "Neue Deutsche Biographie 7 (1966)「Händel, Georg Friedrich」（Deutsche Biographie）",
+     "unverified": true,
+     "note": "NDB は1719年のアカデミー創設と、1720-1740年に3つの「アカデミー」で40以上の歌劇を作ったことを書く。ヘンデルの役職名（音楽監督）と終わりの年は出典の本文で確かめていない。"
+    }
+   ]
+  },
+  {
+   "org": "イギリス王室礼拝堂（チャペル・ロイヤル）",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "ヘンデル",
+     "in_list": true,
+     "role": "団員",
+     "from": "1723",
+     "to": null,
+     "url": "https://haendelhaus.de/hh/museum/biografie-von-g-f-haendel",
+     "source_title": "Händel-Haus Halle「Biografie von G. F. Händel」",
+     "unverified": false,
+     "note": "「Composer of Musick for his Majesty's Chappel Royal」の称号。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "ボン選帝侯宮廷楽団",
+   "org_kind": "宮廷",
+   "note": "ケルン選帝侯の宮廷（ボン）。",
+   "members": [
+    {
+     "name": "ベートーヴェン",
+     "in_list": true,
+     "role": "団員",
+     "from": "1784",
+     "to": "1792-11",
+     "url": "https://www.beethoven.de/en/g/zeittafel-beethoven-in-bonn",
+     "source_title": "Beethoven-Haus Bonn「Chronology: Beethoven in Bonn」",
+     "unverified": false,
+     "note": "1784年に宮廷副オルガニスト、1789年に宮廷楽団のヴィオラ奏者。1792年11月にハイドンに学ぶためウィーンへ移る（宮廷の職を離れた日付は出典になし）。"
+    }
+   ]
+  },
+  {
+   "org": "ワルシャワ高等中学校（リツェウム）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "ショパン",
+     "in_list": true,
+     "role": "学生",
+     "from": "1823-09",
+     "to": "1826",
+     "url": "https://greatcomposers.nifc.pl/en/chopin/catalogs/places/145",
+     "source_title": "NIFC（フリデリク・ショパン研究所）Great Composers「Warsaw」",
+     "unverified": true,
+     "note": "1823年9月に4年級へ入学。終わりは、NIFC の検索の要約にあった「リツェウムでの3年間」と1826年秋の音楽学校入学からの置き値。父ミコワイが同校のフランス語教師。"
+    }
+   ]
+  },
+  {
+   "org": "ワルシャワ音楽院（ワルシャワ大学付属の中央音楽学校）",
+   "org_kind": "音楽院・学校",
+   "note": "Main School of Music。",
+   "members": [
+    {
+     "name": "ショパン",
+     "in_list": true,
+     "role": "学生",
+     "from": "1826",
+     "to": "1829",
+     "url": "https://greatcomposers.nifc.pl/en/chopin/catalogs/persons/10041_jozef-elsner",
+     "source_title": "NIFC（フリデリク・ショパン研究所）Great Composers「Józef Elsner」",
+     "unverified": false,
+     "note": "エルスネルに和声・対位法・作曲を学ぶ（1826-1829）。入学は1826年秋（https://greatcomposers.nifc.pl/en/chopin/catalogs/places/158_warsaw-conservatory）。"
+    }
+   ]
+  },
+  {
+   "org": "ブッセート市の音楽教師（市立音楽学校・フィラルモニカ）",
+   "org_kind": "音楽院・学校",
+   "note": "maestro di musica del Comune di Busseto。",
+   "members": [
+    {
+     "name": "ヴェルディ",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1836",
+     "to": "1839",
+     "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/verdi-giuseppe-fortunino-francesco-0",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Verdi, Giuseppe (Fortunino Francesco)」（encyclopedia.com 収録）",
+     "unverified": true,
+     "note": "出典は「1834年に職に応募し、試験に合格して任命された」と書き、任命の年を書かない。始まりの1836年は他の資料（検索の要約で見た1836年3月の選考）による未確認の値。1839年にミラノへ移る。なお1832年にミラノ音楽院の入学試験に落ちている（Treccani Enciclopedia on line「Verdi, Giuseppe」）。"
+    }
+   ]
+  },
+  {
+   "org": "サンクトペテルブルク音楽院",
+   "org_kind": "音楽院・学校",
+   "note": "アントン・ルビンシテインが1862年に開いた。前身はロシア音楽協会の音楽教室。",
+   "members": [
+    {
+     "name": "チャイコフスキー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1861",
+     "to": "1865",
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/tchaikovsky-piotr-ilyich",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Tchaikovsky, Piotr Ilyich」（encyclopedia.com 収録）",
+     "unverified": true,
+     "note": "出典は「21歳でルビンシテインの新設の音楽教育機関（のちのサンクトペテルブルク音楽院）に入る」と書き、年を書かない（1840年5月生まれから1861年と置いた）。1865年に卒業。"
+    }
+   ]
+  },
+  {
+   "org": "モスクワ音楽院",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "チャイコフスキー",
+     "in_list": true,
+     "role": "教員",
+     "from": "1866",
+     "to": "1878",
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/tchaikovsky-piotr-ilyich",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Tchaikovsky, Piotr Ilyich」（encyclopedia.com 収録）",
+     "unverified": false,
+     "note": "和声の教授。1878年秋に辞職。"
+    }
+   ]
+  },
+  {
+   "org": "帝室法律学校（サンクトペテルブルク）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "チャイコフスキー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1850",
+     "to": "1859",
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/tchaikovsky-piotr-ilyich",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Tchaikovsky, Piotr Ilyich」（encyclopedia.com 収録）",
+     "unverified": true,
+     "note": "出典は「10歳で家族がサンクトペテルブルクへ移り法律学校に入り、19歳で卒業して官吏になる」と書く。年は生年からの置き値。"
+    }
+   ]
+  },
+  {
+   "org": "プラハ・オルガン学校",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "ドヴォルザーク",
+     "in_list": true,
+     "role": "学生",
+     "from": "1857-09",
+     "to": "1859",
+     "url": "https://www.antonin-dvorak.cz/en/life/important-dates-in-the-life-of-antonin-dvorak/",
+     "source_title": "Antonín Dvořák Society（Společnost Antonína Dvořáka）「Important dates in the life of Antonín Dvořák」",
+     "unverified": false,
+     "note": "1857年9月にプラハへ移り入学。1859年に修了。"
+    }
+   ]
+  },
+  {
+   "org": "プラハ仮劇場の管弦楽団",
+   "org_kind": "歌劇場",
+   "note": "Prozatímní divadlo。国民劇場の開場（1881年）までのチェコ語の劇場。",
+   "members": [
+    {
+     "name": "ドヴォルザーク",
+     "in_list": true,
+     "role": "団員",
+     "from": "1862-11-18",
+     "to": "1871",
+     "url": "https://www.antonin-dvorak.cz/en/life/important-dates-in-the-life-of-antonin-dvorak/",
+     "source_title": "Antonín Dvořák Society（Společnost Antonína Dvořáka）「Important dates in the life of Antonín Dvořák」",
+     "unverified": false,
+     "note": "ヴィオラ奏者。1871年夏に退団。"
+    }
+   ]
+  },
+  {
+   "org": "聖ヴォイチェフ教会（プラハ）",
+   "org_kind": "教会",
+   "note": "",
+   "members": [
+    {
+     "name": "ドヴォルザーク",
+     "in_list": true,
+     "role": "団員",
+     "from": "1874-02-15",
+     "to": "1877-02-15",
+     "url": "https://www.antonin-dvorak.cz/en/life/important-dates-in-the-life-of-antonin-dvorak/",
+     "source_title": "Antonín Dvořák Society（Společnost Antonína Dvořáka）「Important dates in the life of Antonín Dvořák」",
+     "unverified": false,
+     "note": "オルガニスト。"
+    }
+   ]
+  },
+  {
+   "org": "プラハ音楽院",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "ドヴォルザーク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1891-01",
+     "to": "1892",
+     "url": "https://www.antonin-dvorak.cz/en/life/important-dates-in-the-life-of-antonin-dvorak/",
+     "source_title": "Antonín Dvořák Society（Společnost Antonína Dvořáka）「Important dates in the life of Antonín Dvořák」",
+     "unverified": true,
+     "note": "1891年1月に作曲の教授に就任。終わりはニューヨーク赴任（1892年9月出発）からの置き値。"
+    },
+    {
+     "name": "ドヴォルザーク",
+     "in_list": true,
+     "role": "創設者・院長",
+     "from": "1901-07-06",
+     "to": "1904-05-01",
+     "url": "https://www.antonin-dvorak.cz/en/life/important-dates-in-the-life-of-antonin-dvorak/",
+     "source_title": "Antonín Dvořák Society（Společnost Antonína Dvořáka）「Important dates in the life of Antonín Dvořák」",
+     "unverified": false,
+     "note": "院長に選ばれる。1895年の帰国後に教授職へ戻ったことは Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dvorak-antonin-leopold-0）が書く。終わりは没日（Baker's）。"
+    }
+   ]
+  },
+  {
+   "org": "ナショナル音楽院（ニューヨーク）",
+   "org_kind": "音楽院・学校",
+   "note": "National Conservatory of Music of America。",
+   "members": [
+    {
+     "name": "ドヴォルザーク",
+     "in_list": true,
+     "role": "創設者・院長",
+     "from": "1892-10-01",
+     "to": "1895-04",
+     "url": "https://www.antonin-dvorak.cz/en/life/important-dates-in-the-life-of-antonin-dvorak/",
+     "source_title": "Antonín Dvořák Society（Společnost Antonína Dvořáka）「Important dates in the life of Antonín Dvořák」",
+     "unverified": false,
+     "note": "院長。1892年10月1日に音楽院で正式に歓迎される。1894年11月1日に勤務を再開し、1895年4月16-27日に帰国の途につく。"
+    }
+   ]
+  },
+  {
+   "org": "サンクトペテルブルク大学",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "ストラヴィンスキー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1901",
+     "to": null,
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/stravinsky-igor-feodorovich",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Stravinsky, Igor (Feodorovich)」（encyclopedia.com 収録）",
+     "unverified": false,
+     "note": "法学部に入学し8学期履修、卒業せず。同期にリムスキー＝コルサコフの息子ウラジーミル（in_list false）。終了の記載なし。出典は音楽学校・音楽院に一度も入らなかったと書く。"
+    }
+   ]
+  },
+  {
+   "org": "ハーヴァード大学",
+   "org_kind": "大学",
+   "note": "",
+   "members": [
+    {
+     "name": "ストラヴィンスキー",
+     "in_list": true,
+     "role": "教員",
+     "from": "1939",
+     "to": "1940",
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/stravinsky-igor-feodorovich",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Stravinsky, Igor (Feodorovich)」（encyclopedia.com 収録）",
+     "unverified": false,
+     "note": "チャールズ・エリオット・ノートン講座の講師（1939-40年）。"
+    }
+   ]
+  },
+  {
+   "org": "ウィーン楽友協会音楽院（1909年から帝国音楽・表現芸術アカデミー、現ウィーン国立音楽・表現芸術大学）",
+   "org_kind": "音楽院・学校",
+   "note": "ウィーン楽友協会が1817年に開いた歌唱学校に始まる音楽院。1909年1月に国有化され k.k. Akademie für Musik und darstellende Kunst となり、現在の mdw に続く（mdw「Die Geschichte der mdw」https://www.mdw.ac.at/405/）。楽友協会の演奏会（ブラームスが指揮）は別の項。",
+   "members": [
+    {
+     "name": "マーラー",
+     "in_list": true,
+     "role": "学生",
+     "from": "1875",
+     "to": "1878",
+     "url": "https://www.mahlerfoundation.org/gt-member/gustav-mahler/",
+     "source_title": "Mahler Foundation「Gustav Mahler」（人物欄 Education）",
+     "unverified": false,
+     "note": "「1875-1878 Conservatory of Vienna」。LeMO（https://www.dhm.de/lemo/biografie/gustav-mahler）も1875年の入学を書く。"
+    },
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1910",
+     "to": "1911",
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": true,
+     "note": "1910年に作曲の教授職への応募は退けられ、アカデミーの正規の課程の外で私講師（Privatdozent）として教える。終わりは1911年のベルリン転居からの置き値。Arnold Schönberg Center の年表は1910年に「k. k. Akademie für Musik での講義」と書く（検索の要約で見たのみ、ページは403で開けず）。"
+    }
+   ]
+  },
+  {
+   "org": "シュヴァルツヴァルト学校（ウィーン）",
+   "org_kind": "音楽院・学校",
+   "note": "",
+   "members": [
+    {
+     "name": "シェーンベルク",
+     "in_list": true,
+     "role": "教員",
+     "from": "1903",
+     "to": null,
+     "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+     "source_title": "Deutsches Historisches Museum, LeMO「Arnold Schönberg 1874-1951」",
+     "unverified": false,
+     "note": "ウィーンに戻り同校で教える。終了の記載なし。"
+    }
+   ]
+  },
+  {
+   "org": "リューネブルク聖ミカエル教会・聖ミカエル学校",
+   "org_kind": "教会",
+   "note": "",
+   "members": [
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "学生",
+     "from": "1700",
+     "to": "1703-01",
+     "url": "https://www.deutsche-biographie.de/sfz87056.html",
+     "source_title": "Allgemeine Deutsche Biographie 1 (1875)「Bach, Johann Sebastian」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "1700年に聖ミカエル教会の聖歌隊の給費生（Alumnat）。終わりは Mahler Foundation「Bach in Weimar」（https://www.mahlerfoundation.org/?p=5589）の「1703年1月、聖ミカエル学校を卒業して間もなく」による。"
+    }
+   ]
+  },
+  {
+   "org": "アルンシュタット新教会（ボニファティウス教会）",
+   "org_kind": "教会",
+   "note": "",
+   "members": [
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "団員",
+     "from": "1703",
+     "to": "1707",
+     "url": "https://www.deutsche-biographie.de/sfz87056.html",
+     "source_title": "Allgemeine Deutsche Biographie 1 (1875)「Bach, Johann Sebastian」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "オルガニスト。1703年夏に選ばれ（Mahler Foundation は1703年8月と書く）、1707年にミュールハウゼンへ移る。"
+    }
+   ]
+  },
+  {
+   "org": "ミュールハウゼン聖ブラジウス教会",
+   "org_kind": "教会",
+   "note": "",
+   "members": [
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "団員",
+     "from": "1707",
+     "to": "1708",
+     "url": "https://www.deutsche-biographie.de/sfz87056.html",
+     "source_title": "Allgemeine Deutsche Biographie 1 (1875)「Bach, Johann Sebastian」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "オルガニスト。1708年にヴァイマルの宮廷オルガニストへ移る。"
+    }
+   ]
+  },
+  {
+   "org": "アンハルト＝ケーテン侯の宮廷楽団",
+   "org_kind": "宮廷",
+   "note": "",
+   "members": [
+    {
+     "name": "バッハ",
+     "in_list": true,
+     "role": "楽長",
+     "from": "1717-11",
+     "to": "1723-05",
+     "url": "https://www.deutsche-biographie.de/sfz87056.html",
+     "source_title": "Allgemeine Deutsche Biographie 1 (1875)「Bach, Johann Sebastian」（Deutsche Biographie）",
+     "unverified": false,
+     "note": "1717年11月にレオポルト侯に楽長として招かれる（ヴァイマルの解任は12月2日）。1723年5月にトーマスカントルを受けた後も「外勤の楽長（Capellmeister von Haus aus）」の称号を保つ。"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "バッハ": "リューネブルク聖ミカエル学校、ヴァイマル宮廷（1703年、1708-1717年）、アルンシュタット、ミュールハウゼン、ケーテン宮廷、トーマスカントル（1723-1750）、ドレスデン宮廷作曲家の称号（1736、勤務なし）を確認。共有の組織：ヴァイマル宮廷楽団（リスト、R. シュトラウス）、トーマス学校・聖トーマス教会（ワーグナーが生徒）、ドレスデン宮廷（ワーグナー、ただしバッハは称号のみ）。Bach-Archiv Leipzig のページは取得できず、ADB・Thomanerchor・Mahler Foundation を出典にした。",
+  "ヘンデル": "ハレ大学・ハレ大聖堂オルガニスト（1702-）、ハンブルクのゲンゼマルクト歌劇場（1703-1706）、ハノーファー宮廷楽長（1710）、シャンドス公（1717頃）、王立音楽アカデミー（1719）、王室礼拝堂作曲家（1723）。共有の組織：ハンブルク国立歌劇場の系譜（マーラー、ただし劇場は別で約110年の空白）。王立音楽アカデミーでの役職名・期間と、各職の終わりは未確認。",
+  "ハイドン": "シュテファン大聖堂の少年聖歌隊（1740-1749）、モルツィン伯（1759）、エステルハージ家（1761-1790）を確認。共有の組織：シュテファン大聖堂（モーツァルトが1791年に楽長補佐）。1795年以降のエステルハージ家への復帰は調べていない。",
+  "モーツァルト": "ザルツブルク宮廷（1769-1777、1779-1781）、ウィーン宮廷室内楽作曲家（1787-12-07〜没）、シュテファン大聖堂の楽長補佐（1791-05-09〜没）を確認。共有の組織：ウィーン宮廷楽団（シューベルトが少年合唱団員）、シュテファン大聖堂（ハイドンが少年聖歌隊員）。",
+  "ベートーヴェン": "ボン選帝侯宮廷楽団（1784年副オルガニスト、1789年ヴィオラ奏者、1792年11月にウィーンへ）を確認。ウィーンでは定職なし。ボン大学への入学（1789年とされる）は出典で確かめられず、書いていない。23人の他の人物と共有する組織はなし。",
+  "シューベルト": "ウィーン宮廷楽団の少年合唱団員・シュタットコンヴィクト（1808-1813）、父の学校の助教員（1814-1818）を確認。共有の組織：ウィーン宮廷楽団（モーツァルト）。",
+  "ベルリオーズ": "パリ音楽院の学生（1826年入学）、ヴィラ・メディチ（1831-03〜1832-05）、パリ音楽院図書館（1839〜没）を確認。共有の組織：パリ音楽院（ドビュッシー、ラヴェル）、在ローマ・フランス・アカデミー（ドビュッシー）。学業の終わりは未確認（ローマ賞の1830年を置いた）。",
+  "メンデルスゾーン": "ベルリン大学（1827）、デュッセルドルフ市音楽監督（1833-1835）、ゲヴァントハウス楽長（1835-09-01〜1847）、プロイセン音楽総監督・芸術アカデミー音楽部門長（1841-）、ライプツィヒ音楽院創設（1843）を確認。共有の組織：デュッセルドルフ市音楽監督（シューマン）、ライプツィヒ音楽院（シューマン）、プロイセン芸術アカデミー（R. シュトラウス、シェーンベルク）、プロイセン宮廷（R. シュトラウスのベルリン宮廷歌劇場が同じ宮廷）。ベルリンの職の終わり（1844年とされる）は未確認。",
+  "ショパン": "ワルシャワ高等中学校（1823-09〜1826）、ワルシャワ中央音楽学校（1826〜1829）を確認。1830年11月以降は定職なし。23人の他の人物と共有する組織はなし。",
+  "シューマン": "ライプツィヒ大学（1828、法学）、ハイデルベルク大学（1829）、ライプツィヒ音楽院の教員（1843〜）、デュッセルドルフ市音楽監督（1850秋〜1853-10）を確認。共有の組織：ライプツィヒ大学（ワーグナー）、ライプツィヒ音楽院（メンデルスゾーン）、デュッセルドルフ市音楽監督（メンデルスゾーン）。音楽院の離任の年は出典どうしで食い違う（1843／1844）。ドレスデンのリーダーターフェル指揮（1847）は合唱協会のため入れていない。",
+  "リスト": "ヴァイマル宮廷楽長（1848〜1858）、ブダペスト音楽アカデミー院長（1875〜）を確認。1823年にパリ音楽院への入学を断られている（在籍なし）。共有の組織：ヴァイマル宮廷楽団（バッハ、R. シュトラウス）。",
+  "ワーグナー": "トーマス学校（1828-1830）、ライプツィヒ大学（1831-02）、ヴュルツブルク劇場（1833）、ケーニヒスベルク劇場（1837-04〜08）、リガ劇場（1837-08〜1839）、ドレスデン宮廷楽長（1843-02-02〜1849）を確認。マクデブルクの音楽監督（1834-1836とされる）は出典で確かめず、書いていない。1855年のロンドンでの客演（3-7月）は在籍として入れていない。共有の組織：トーマス学校（バッハ）、ライプツィヒ大学（シューマン）、ドレスデン宮廷（バッハの称号）。",
+  "ヴェルディ": "ブッセート市の音楽教師（1836〜1839、始まりは未確認）のみ。1832年にミラノ音楽院の入学を断られている。23人の他の人物と共有する組織はなし。",
+  "クララ・シューマン": "ホーホ音楽院（フランクフルト）の第一ピアノ教師（1878〜1892-02）を確認。ライプツィヒ音楽院での教職は出典で見つからず、書いていない。23人の他の人物と共有する組織はなし。",
+  "ブラームス": "デトモルト宮廷（1857〜）、ウィーン・ジングアカデミー（1863〜1864）、ウィーン楽友協会の演奏会の監督（1872〜1874）を確認。ハンブルク女声合唱団（1859）は入れていない。楽友協会の付属音楽院（マーラーが学生、のちシェーンベルクが教えたアカデミー）とは別の項にした。",
+  "チャイコフスキー": "帝室法律学校（1850頃〜1859頃）、サンクトペテルブルク音楽院（1861頃〜1865）、モスクワ音楽院教授（1866〜1878秋）を確認。入学の年は出典が年齢でしか書かず未確認。司法省の官吏（1859-1863頃）は入れていない。23人の他の人物と共有する組織はなし。",
+  "ドヴォルザーク": "プラハ・オルガン学校（1857-09〜1859）、仮劇場の管弦楽団（1862-11-18〜1871夏）、聖ヴォイチェフ教会オルガニスト（1874-02-15〜1877-02-15）、プラハ音楽院教授（1891-01〜）・院長（1901-07-06〜没）、ニューヨークのナショナル音楽院院長（1892-10〜1895-04）を確認。23人の他の人物と共有する組織はなし（マーラーのプラハの劇場は別の劇場）。",
+  "マーラー": "ウィーン楽友協会音楽院（1875〜1878）、ウィーン大学（1877〜）、カッセル（1883-1885）、プラハ（1885-1886）、ライプツィヒ市立劇場（1886-1888）、ブダペスト（1888-1891）、ハンブルク（1891-1897）、ウィーン宮廷歌劇場（1897-1907）、ウィーン・フィル（1898-1901）、メトロポリタン歌劇場（1907〜）、ニューヨーク・フィル（1909〜）を確認。バート・ハル、ライバッハ、オルミュッツの劇場は入れていない。共有の組織：ウィーン宮廷歌劇場（R. シュトラウス）、ウィーン楽友協会音楽院の系譜（シェーンベルク）、ハンブルク国立歌劇場の系譜（ヘンデル）。",
+  "ドビュッシー": "パリ音楽院（1872頃〜1884）、ヴィラ・メディチ（1885〜1887）を確認。定職なし。共有の組織：パリ音楽院（ベルリオーズ、ラヴェル）、在ローマ・フランス・アカデミー（ベルリオーズ）。入学の年と修了の年は未確認。",
+  "リヒャルト・シュトラウス": "マイニンゲン（1885-10〜1886-04）、ミュンヘン宮廷歌劇場（1886〜1889、1894〜1898）、ヴァイマル（1889-10〜1894）、ベルリン宮廷歌劇場（1898-10〜1910）、プロイセン芸術アカデミーの作曲マスタークラス（1917〜1920）、ウィーン国立歌劇場の総監督（1919〜1924）を確認。ミュンヘン大学（1882）、ベルリン・フィルの演奏会（1894、1908）、帝国音楽院総裁（1933-1935）は入れていない。共有の組織：ヴァイマル宮廷楽団（バッハ、リスト）、ウィーン宮廷・国立歌劇場（マーラー）、プロイセン芸術アカデミー（メンデルスゾーン、シェーンベルク）。",
+  "シェーンベルク": "シュテルン音楽院（1902〜）、シュヴァルツヴァルト学校（1903〜）、ウィーンの帝国音楽アカデミーの私講師（1910〜）、プロイセン芸術アカデミーのマスタークラス（1925招聘〜1933）、マルキン音楽院（1933）、USC（1934〜）、UCLA（1936〜1944）を確認。Arnold Schönberg Center のページは403で開けず、LeMO を出典にした。共有の組織：プロイセン芸術アカデミー（メンデルスゾーン、R. シュトラウス）、ウィーン楽友協会音楽院の系譜（マーラー）。",
+  "ラヴェル": "パリ音楽院（1889〜1895、1897〜）を確認。ローマ大賞は受賞せず（ヴィラ・メディチに滞在なし）。定職なし。共有の組織：パリ音楽院（ベルリオーズ、ドビュッシー）。2度目の在籍の終わりは未確認。",
+  "ストラヴィンスキー": "サンクトペテルブルク大学法学部（1901〜、卒業せず）、ハーヴァード大学ノートン講座（1939-40）を確認。出典は音楽院に一度も入らなかったと書く。バレエ・リュスは委嘱の関係で在籍ではないため入れていない。23人の他の人物と共有する組織はなし。"
+ }
+}

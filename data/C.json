@@ -1,0 +1,1887 @@
+{
+ "events": [
+  {
+   "people": [
+    "マーラー",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1890-12-16",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ブダペスト 王立歌劇場",
+   "detail": "ブラームスが『ドン・ジョヴァンニ』の上演を聴き、指揮者マーラーとの面会を求め、その晩を共に過ごす",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/johannes-brahms/",
+   "source_title": "Mahler Foundation: Johannes Brahms",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "リヒャルト・シュトラウス"
+   ],
+   "others": [],
+   "from": "1887-10-13",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "初めての面会。若い指揮者どうしとして知り合う",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/richard-strauss/",
+   "source_title": "Mahler Foundation: Richard Strauss",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "リヒャルト・シュトラウス",
+    "マーラー"
+   ],
+   "others": [],
+   "from": "1895-12-10",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "シュトラウスからマーラーへの葉書（ミュンヘンの消印）。『グントラム』の件で助けられないと伝える",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/richard-strauss/",
+   "source_title": "Mahler Foundation: Richard Strauss",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "ドヴォルザーク"
+   ],
+   "others": [],
+   "from": "1898-12-04",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "マーラーがウィーン・フィルを指揮し、ドヴォルザークの交響詩『英雄の歌』を世界初演",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/antonin-dvorak/",
+   "source_title": "Mahler Foundation: Antonín Dvořák",
+   "unverified": false,
+   "note": "ドヴォルザークの同席は出典に記載なし"
+  },
+  {
+   "people": [
+    "ドヴォルザーク",
+    "マーラー"
+   ],
+   "others": [],
+   "from": "1898-10-26",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "マーラーとの往復書簡の日付として掲載",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/antonin-dvorak/",
+   "source_title": "Mahler Foundation: Antonín Dvořák",
+   "unverified": false,
+   "note": "差出人・内容の記載なし"
+  },
+  {
+   "people": [
+    "マーラー",
+    "ドヴォルザーク"
+   ],
+   "others": [],
+   "from": "1900-12-04",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "マーラーからドヴォルザークへの書簡",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/antonin-dvorak/",
+   "source_title": "Mahler Foundation: Antonín Dvořák",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ドヴォルザーク",
+    "マーラー"
+   ],
+   "others": [],
+   "from": "1901-09",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "ドヴォルザークがウィーンへ赴き、マーラーに自作のオペラ（『ルサルカ』）の総譜を渡す",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/antonin-dvorak/",
+   "source_title": "Mahler Foundation: Antonín Dvořák",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1904-12-13",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ウィーン",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1905-01-15",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ウィーン",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1906-11-17",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ウィーン",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1907-12-24",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ニューヨーク",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1908-09-20",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "プラハ",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1909-01",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ニューヨーク",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1909-12-22",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ニューヨーク",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [],
+   "from": "1910-05-25",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ウィーン",
+   "detail": "マーラーからシェーンベルクへの書簡・絵葉書（発信地）",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シェーンベルク",
+    "マーラー"
+   ],
+   "others": [],
+   "from": "1911",
+   "to": null,
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "シェーンベルクが『和声学』をマーラーの思い出に献呈",
+   "url": "https://www.mahlerfoundation.org/mahler/contemporaries/arnold-schoenberg/",
+   "source_title": "Mahler Foundation: Arnold Schoenberg and His Relation to Gustav Mahler",
+   "unverified": false,
+   "note": "献呈。マーラー没後"
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン"
+   ],
+   "others": [],
+   "from": "1837-09-09",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ルドルフの庭園",
+   "detail": "1年以上の別離の後に再会",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン"
+   ],
+   "others": [],
+   "from": "1840-09-12",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "",
+   "detail": "結婚",
+   "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+   "source_title": "Schumann-Portal: Chronological short vita (Robert Schumann)",
+   "unverified": false,
+   "note": "出典は日付のみで場所の記載なし。手がかりではライプツィヒ近郊シェーネフェルトの教会"
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン"
+   ],
+   "others": [],
+   "from": "1840-09-12",
+   "to": "1854-03-04",
+   "kind": "同居",
+   "in_person": true,
+   "place": "ライプツィヒ → ドレスデン → デュッセルドルフ",
+   "detail": "結婚後の同居。1854-03-04 にシューマンがエンデニヒの療養所へ入る",
+   "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+   "source_title": "Schumann-Portal: Chronological short vita (Robert Schumann)",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン"
+   ],
+   "others": [],
+   "from": "1844-01-25",
+   "to": "1844-05-24",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "ロシア（ケーニヒスベルク、サンクトペテルブルク、モスクワほか）",
+   "detail": "クララの演奏旅行に同行",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1844-01-26",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ベルリン",
+   "detail": "ロシア旅行の途中でメンデルスゾーンを訪問",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1840-03-16",
+   "to": "1840-03-17",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ドレスデン → ライプツィヒ",
+   "detail": "リストの演奏会を聴きにドレスデンへ行き、リストと共にライプツィヒへ戻る",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1841-11-19",
+   "to": "1841-11-27",
+   "kind": "会合",
+   "in_person": true,
+   "place": "ヴァイマル",
+   "detail": "シューマンの変ロ長調交響曲の上演（11-21）のため滞在し、リストらと会う",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1842-04-29",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ローゼンタール",
+   "detail": "散歩中にメンデルスゾーンと会う",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1846-03-17",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ドレスデン 大庭園",
+   "detail": "大庭園でワーグナーと会う",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": "日記は03-17、家計簿では03-16"
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1846-11-05",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "ライプツィヒ ゲヴァントハウス",
+   "detail": "メンデルスゾーンの指揮でシューマンのハ長調交響曲（第2番）を初演",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": "クララの同行は出典の行に明記なし。滞在は1846-11-03〜08"
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "ベルリオーズ"
+   ],
+   "others": [],
+   "from": "1847-02-11",
+   "to": "1847-03-25",
+   "kind": "会合",
+   "in_person": true,
+   "place": "ベルリン",
+   "detail": "ベルリン滞在中にベルリオーズらと会う",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": "滞在期間の中の日付は記載なし"
+  },
+  {
+   "people": [
+    "シューマン",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1847-11-06",
+   "to": "1847-11-08",
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "メンデルスゾーンの葬儀・追悼行事に参列",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "リスト"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    }
+   ],
+   "from": "1852-03-05",
+   "to": "1852-03-23",
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "演奏会のための滞在中にリスト、ヨアヒムらと会う",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    }
+   ],
+   "from": "1853-09-30",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "デュッセルドルフ シューマン家",
+   "detail": "ヨアヒムの推薦でブラームスがシューマン夫妻を訪ね、初めて会う。約4週間デュッセルドルフに滞在",
+   "url": "https://www.schumann-portal.de/duesseldorf-1850-1857.html",
+   "source_title": "Schumann-Portal: 1850–1857 Düsseldorf",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1853-10-28",
+   "to": null,
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "シューマンが『新音楽時報』第39巻18号に論文「新しい道」を載せ、ブラームスを紹介",
+   "url": "https://musiclib-exhibits.library.yale.edu/exhibits/schumann/neue_zeitschrift.html",
+   "source_title": "Yale University Library, Music Library exhibit: Neue Zeitschrift für Musik",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    }
+   ],
+   "from": "1854-01-19",
+   "to": "1854-01-30",
+   "kind": "会合",
+   "in_person": true,
+   "place": "ハノーファー",
+   "detail": "ブラームスとヨアヒムに迎えられ、演奏会（01-21）と宮廷での演奏",
+   "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
+   "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1856",
+   "to": null,
+   "kind": "旅行",
+   "in_person": true,
+   "place": "スイス",
+   "detail": "ブラームスとクララがスイスへ共に旅し、関係を分けることを決める",
+   "url": "https://www.schumann-portal.de/johannes-brahms-1351.html",
+   "source_title": "Schumann-Portal: Johannes Brahms (1833-1897)",
+   "unverified": false,
+   "note": "出典は『1856年夏』。月日の記載なし"
+  },
+  {
+   "people": [
+    "シューマン",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1831",
+   "to": null,
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "シューマンがショパン（『ドン・ジョヴァンニ』変奏曲）についての論評を書く",
+   "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
+   "source_title": "Schumann-Portal: Chronological short vita (Robert Schumann)",
+   "unverified": false,
+   "note": "出典は『essay on Chopin』のみ。手がかりでは1831-12-07『一般音楽新聞』「諸君、帽子を脱ぎたまえ」"
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1832-02-21",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "パリ",
+   "detail": "パリ演奏旅行中のクララがショパンを訪問",
+   "url": "https://www.schumann-portal.de/frederic-chopin-4233.html",
+   "source_title": "Schumann-Portal: Frédéric Chopin（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1832-02-25",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "パリ",
+   "detail": "カルクブレンナーの演奏会（プレイエル）でショパンの演奏を聴く",
+   "url": "https://www.schumann-portal.de/frederic-chopin-4233.html",
+   "source_title": "Schumann-Portal: Frédéric Chopin（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1835-09-27",
+   "to": "1835-09-28",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ライプツィヒ ヴィーク家",
+   "detail": "ショパンがヴィーク家を短く訪ね、クララが演奏",
+   "url": "https://www.schumann-portal.de/frederic-chopin-4233.html",
+   "source_title": "Schumann-Portal: Frédéric Chopin（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1836-09-12",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "ショパンが1日滞在し、シューマンとクララを訪ねる",
+   "url": "https://www.schumann-portal.de/frederic-chopin-4233.html",
+   "source_title": "Schumann-Portal: Frédéric Chopin（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1838-04",
+   "to": "1838-05",
+   "kind": "共演",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "ウィーン演奏旅行の終わりにクララがリストと会い、共に演奏し、シューマンの『謝肉祭』を弾いて聴かせる",
+   "url": "https://www.schumann-portal.de/franz-liszt-4228.html",
+   "source_title": "Schumann-Portal: Franz Liszt（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1841-12",
+   "to": null,
+   "kind": "共演",
+   "in_person": true,
+   "place": "ライプツィヒ ゲヴァントハウス",
+   "detail": "ゲヴァントハウスで共演",
+   "url": "https://www.schumann-portal.de/franz-liszt-4228.html",
+   "source_title": "Schumann-Portal: Franz Liszt（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "クララ・シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1848-06",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ドレスデン シューマン家",
+   "detail": "夜会にリストが2時間遅れ、シューマンの五重奏曲を『ライプツィヒ風』と評して不和",
+   "url": "https://www.schumann-portal.de/franz-liszt-4228.html",
+   "source_title": "Schumann-Portal: Franz Liszt（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1854-10-27",
+   "to": null,
+   "kind": "共演",
+   "in_person": true,
+   "place": "ヴァイマル",
+   "detail": "リストの企画でクララがシューマンのピアノ協奏曲を弾き、リストが『マンフレッド』序曲と交響曲第4番を指揮",
+   "url": "https://www.schumann-portal.de/franz-liszt-4228.html",
+   "source_title": "Schumann-Portal: Franz Liszt（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "リスト",
+    "シューマン",
+    "クララ・シューマン"
+   ],
+   "others": [],
+   "from": "1854-12-01",
+   "to": "1855-04-06",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "リストが『新音楽時報』にシューマン夫妻についての長い論文を連載（1854-12-01、1855-03-30、1855-04-06）",
+   "url": "https://www.schumann-portal.de/franz-liszt-4228.html",
+   "source_title": "Schumann-Portal: Franz Liszt（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1884",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "クララがシューマンの書簡の写しを求めてリストに手紙を送る。文通はこの年に終わる",
+   "url": "https://www.schumann-portal.de/franz-liszt-4228.html",
+   "source_title": "Schumann-Portal: Franz Liszt（Clara Schumanns Friends, colleagues and contemporaries）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ハイドン",
+    "ベートーヴェン"
+   ],
+   "others": [],
+   "from": "1790-12-25",
+   "to": "1790-12-26",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ボン",
+   "detail": "ロンドンへ向かうハイドンがボンに着き、翌日の宮廷礼拝でハイドンのミサが本人の前で演奏される。この時に2人が初めて会ったと推定",
+   "url": "https://internet.beethoven.de/biography/picturebiography.html",
+   "source_title": "Beethoven-Haus Bonn: BTHVN2020 – A Life in Pictures",
+   "unverified": false,
+   "note": "面会は出典で『推定』（Presumably）"
+  },
+  {
+   "people": [
+    "ハイドン",
+    "ベートーヴェン"
+   ],
+   "others": [],
+   "from": "1792",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ボン",
+   "detail": "ロンドンからの帰路のハイドンが再びボンに立ち寄る。同年11月、ベートーヴェンはハイドンに学ぶためウィーンへ発つ",
+   "url": "https://internet.beethoven.de/biography/picturebiography.html",
+   "source_title": "Beethoven-Haus Bonn: BTHVN2020 – A Life in Pictures",
+   "unverified": false,
+   "note": "出典は年のみ。手がかりでは1792-07、バート・ゴーデスベルクのレドゥーテ"
+  },
+  {
+   "people": [
+    "ベートーヴェン",
+    "シューベルト"
+   ],
+   "others": [],
+   "from": "1827",
+   "to": null,
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "ベートーヴェンの葬儀でシューベルトらの音楽家が松明を持って棺に付き添う",
+   "url": "https://internet.beethoven.de/biography/picturebiography.html",
+   "source_title": "Beethoven-Haus Bonn: BTHVN2020 – A Life in Pictures",
+   "unverified": false,
+   "note": "出典は年のみ。手がかりでは1827-03-29"
+  },
+  {
+   "people": [
+    "リスト",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "エドゥアルト・レメーニ",
+     "in_list": false
+    }
+   ],
+   "from": "1853-06",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ヴァイマル アルテンブルク",
+   "detail": "ブラームスがレメーニとリストを訪ねる。ブラームスが弾けず、リストが初見でブラームスのスケルツォを弾く",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "出典は『6月初めのある晩』"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1853-12-01",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ゲヴァントハウス",
+   "detail": "ベルリオーズ自作の演奏会にブラームスが出席。12月初めにベルリオーズとリストはライプツィヒのホテル・ド・バヴィエールに滞在",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "個人的な面会は同書に記載なし。Philharmonie Luxembourg の年譜は『12月にライプツィヒでベルリオーズと会う』と書く"
+  },
+  {
+   "people": [
+    "リスト",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1853-12",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "リストがライプツィヒでブラームスを聴き、何度か夕食に招いたとビューローへ書く（1853-12-14、16 の書簡）",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    }
+   ],
+   "from": "1854-11-14",
+   "to": "1854-11-16",
+   "kind": "共演",
+   "in_person": true,
+   "place": "グダニスク（当時プロイセン領ダンツィヒ）",
+   "detail": "クララ、ブラームス、ヨアヒムが2回の演奏会（11-14、11-16）",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "リスト",
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1855-05-27",
+   "to": "1855-05-29",
+   "kind": "会合",
+   "in_person": true,
+   "place": "デュッセルドルフ",
+   "detail": "ニーダーライン音楽祭（05-27〜29）の際、クララのマチネーでブラームスがリストと再会",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1856-06-08",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ボン エンデニヒ 療養所",
+   "detail": "シューマンの46歳の誕生日にブラームスらがエンデニヒを訪ね、シューマンがブラームスを認める",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス",
+    "シューマン"
+   ],
+   "others": [],
+   "from": "1856-07-27",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ボン エンデニヒ 療養所",
+   "detail": "クララがブラームスと共にシューマンの病室に入る。シューマンは07-29に死去",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ブラームス",
+    "シューマン"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    },
+    {
+     "name": "アルベルト・ディートリヒ",
+     "in_list": false
+    }
+   ],
+   "from": "1856-07-31",
+   "to": null,
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "ボン",
+   "detail": "シューマンの埋葬。ブラームス、ヨアヒム、ディートリヒが主な会葬者",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "同書はクララの墓前での列席を明記しない"
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    }
+   ],
+   "from": "1857-08",
+   "to": null,
+   "kind": "旅行",
+   "in_person": true,
+   "place": "ザンクト・ゴアールスハウゼン",
+   "detail": "クララ、ブラームス、ヨアヒム、グリムが数日を共に過ごす",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1868-04-10",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "ブレーメン大聖堂",
+   "detail": "『ドイツ・レクイエム』の上演（聖金曜日）。クララが秘かに来て、ブラームスの腕をとって身廊を進む",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1868-10-30",
+   "to": null,
+   "kind": "共演",
+   "in_person": true,
+   "place": "オルデンブルク",
+   "detail": "クララの演奏会でブラームスと『ワルツ集』を連弾",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1872-08-17",
+   "to": "1872-08-19",
+   "kind": "共演",
+   "in_person": true,
+   "place": "ボン シューマン音楽祭",
+   "detail": "ハイドン変奏曲の2台ピアノ版をクララと演奏",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "ヨーゼフ・ヨアヒム",
+     "in_list": false
+    }
+   ],
+   "from": "1877-01-18",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ゲヴァントハウス",
+   "detail": "交響曲第1番のライプツィヒ上演をクララとヨアヒムが聴きに来る",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "リスト",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1881-02",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ブダペスト",
+   "detail": "ビューローの演奏会でリストとブラームスが再会",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "リストからビューローへの書簡（02-13）"
+  },
+  {
+   "people": [
+    "リヒャルト・シュトラウス",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1885-10",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "マイニンゲン",
+   "detail": "交響曲第4番の初演（1885-10-25、作曲者指揮）前の試演に、第2指揮者シュトラウスが立ち会う",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "クララ・シューマン",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1895-10",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "フランクフルト",
+   "detail": "マイニンゲン音楽祭の後、ブラームスがクララを訪ねる。2人が会った最後",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ブラームス",
+    "クララ・シューマン"
+   ],
+   "others": [],
+   "from": "1896-05-24",
+   "to": null,
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "ボン",
+   "detail": "クララの埋葬（聖霊降臨祭の日曜日）。ブラームスが墓地での式に出る",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ドヴォルザーク",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1897-04-06",
+   "to": null,
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "ブラームスの葬儀でドヴォルザークらが松明を持って棺に付き添う",
+   "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ブラームス",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1864-02-06",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ウィーン（ペンツィング）",
+   "detail": "ブラームスがワーグナーと会う",
+   "url": "https://www.philharmonie.lu/media/ulwjpwye/2023_reimpression-brahms_web.pdf",
+   "source_title": "Philharmonie Luxembourg 演奏会冊子『Brahms』(2023) の年譜",
+   "unverified": false,
+   "note": "ペンツィングでの訪問は May 第2巻の記述（日付なし）"
+  },
+  {
+   "people": [
+    "ブラームス",
+    "ドヴォルザーク"
+   ],
+   "others": [],
+   "from": "1878-12-14",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "",
+   "detail": "ブラームスとドヴォルザークが初めて会う",
+   "url": "https://www.philharmonie.lu/media/ulwjpwye/2023_reimpression-brahms_web.pdf",
+   "source_title": "Philharmonie Luxembourg 演奏会冊子『Brahms』(2023) の年譜",
+   "unverified": false,
+   "note": "場所の記載なし。手がかりではウィーン"
+  },
+  {
+   "people": [
+    "チャイコフスキー",
+    "ブラームス"
+   ],
+   "others": [
+    {
+     "name": "アドルフ・ブロツキー",
+     "in_list": false
+    },
+    {
+     "name": "エドヴァルド・グリーグ",
+     "in_list": false
+    }
+   ],
+   "from": "1888-01-01",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ブロツキー宅",
+   "detail": "ブラームスがブロツキーとピアノ三重奏曲第3番を練習中にチャイコフスキーが到着し、初めて会う。グリーグ夫妻らと会食。同夜ゲヴァントハウスでブラームス指揮の二重協奏曲を聴く",
+   "url": "https://en.tchaikovsky-research.net/pages/Johannes_Brahms",
+   "source_title": "Tchaikovsky Research（学術的な研究プロジェクト）: Johannes Brahms",
+   "unverified": false,
+   "note": "日付は新暦。出典は Tchaikovsky Research（チャイコフスキーの日記・書簡に基づく研究サイト。Wikipedia ではない）"
+  },
+  {
+   "people": [
+    "チャイコフスキー",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1888-01-05",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ゲヴァントハウス",
+   "detail": "ブラームスがチャイコフスキーの組曲第1番の練習に立ち会い、後に共に飲む",
+   "url": "https://en.tchaikovsky-research.net/pages/Johannes_Brahms",
+   "source_title": "Tchaikovsky Research（学術的な研究プロジェクト）: Johannes Brahms",
+   "unverified": false,
+   "note": "日付は新暦。出典は Tchaikovsky Research（チャイコフスキーの日記・書簡に基づく研究サイト。Wikipedia ではない）。出典内で練習の日付の記述に食い違いあり"
+  },
+  {
+   "people": [
+    "チャイコフスキー",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1889-03-12",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ハンブルク フィルハーモニー",
+   "detail": "ブラームスが滞在を1日延ばし、チャイコフスキーの交響曲第5番の最初の練習を聴き、昼食を共にする。2人が会った最後",
+   "url": "https://en.tchaikovsky-research.net/pages/Johannes_Brahms",
+   "source_title": "Tchaikovsky Research（学術的な研究プロジェクト）: Johannes Brahms",
+   "unverified": false,
+   "note": "日付は新暦。出典は Tchaikovsky Research（チャイコフスキーの日記・書簡に基づく研究サイト。Wikipedia ではない）"
+  },
+  {
+   "people": [
+    "チャイコフスキー",
+    "ドヴォルザーク"
+   ],
+   "others": [],
+   "from": "1888-02-12",
+   "to": "1888-02-20",
+   "kind": "会合",
+   "in_person": true,
+   "place": "プラハ",
+   "detail": "『オテロ』上演の幕間に会話。翌日ドヴォルザークがホテルを訪問、02-14 にドヴォルザーク宅で夕食、02-16 にチャイコフスキーの演奏会の練習にドヴォルザークが立ち会う。02-18 と 02-20 に作品と写真を贈り合う",
+   "url": "https://en.tchaikovsky-research.net/pages/Antonín_Dvořák",
+   "source_title": "Tchaikovsky Research: Antonín Dvořák",
+   "unverified": false,
+   "note": "日付は新暦。出典は Tchaikovsky Research（チャイコフスキーの日記・書簡に基づく研究サイト。Wikipedia ではない）"
+  },
+  {
+   "people": [
+    "チャイコフスキー",
+    "ドヴォルザーク"
+   ],
+   "others": [],
+   "from": "1888-12-06",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "プラハ 国民劇場",
+   "detail": "『エフゲニー・オネーギン』のロシア国外初上演をチャイコフスキーが指揮し、ドヴォルザークが出席",
+   "url": "https://en.tchaikovsky-research.net/pages/Antonín_Dvořák",
+   "source_title": "Tchaikovsky Research: Antonín Dvořák",
+   "unverified": false,
+   "note": "日付は新暦。出典は Tchaikovsky Research（チャイコフスキーの日記・書簡に基づく研究サイト。Wikipedia ではない）。劇場名は手がかりで出典に記載なし"
+  },
+  {
+   "people": [
+    "ドヴォルザーク",
+    "チャイコフスキー"
+   ],
+   "others": [],
+   "from": "1889-01-14",
+   "to": "1889-01-30",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "ドヴォルザークが『オネーギン』を称える手紙を送り、チャイコフスキーが01-30に返信",
+   "url": "https://en.tchaikovsky-research.net/pages/Antonín_Dvořák",
+   "source_title": "Tchaikovsky Research: Antonín Dvořák",
+   "unverified": false,
+   "note": "日付は新暦。出典は Tchaikovsky Research（チャイコフスキーの日記・書簡に基づく研究サイト。Wikipedia ではない）。出典内で1890年とする箇所もあり"
+  },
+  {
+   "people": [
+    "リスト",
+    "ベルリオーズ"
+   ],
+   "others": [],
+   "from": "1830",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "パリ ベルリオーズの住居",
+   "detail": "ベルリオーズの演奏会の前日にリストが訪ねてきて、2人が初めて会う",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "出典は1830年の演奏会の前日とだけ書き、月日の記載なし。手がかりでは演奏会は1830-12-05（『幻想交響曲』の初演）"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1831",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ローマ",
+   "detail": "ローマで知り合い、毎朝会ってメンデルスゾーンがベートーヴェンを弾き、2人で『アルミード』を歌う（1831-05-06 付のベルリオーズの書簡）",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "同書の脚注によると、1831-03-29 付のメンデルスゾーンの書簡にベルリオーズの描写がある。終了の記載なし"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1839-08-06",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "パリ（発信地）",
+   "detail": "ベルリオーズからリストへ、パリの音楽界の近況を伝える書簡",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1843-02",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "ドイツ演奏旅行中のベルリオーズがメンデルスゾーンと再会し、親切に迎えられる（1843-02-28 付のドルティーグ宛の書簡）",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "月は書簡の日付から。会った日の記載なし"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "シューマン"
+   ],
+   "others": [],
+   "from": "1843-02",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "ベルリオーズの『オッフェルトリウム』を聴いたシューマンが称賛を口にする（1843-02-28 付のドルティーグ宛の書簡）",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "月は書簡の日付から"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1843",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ドレスデン",
+   "detail": "ドイツ演奏旅行中、ドレスデンの宮廷楽団で若いワーグナーと会う（エルンスト宛の書簡）",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": true,
+   "note": "書簡に日付がない。年はドイツ演奏旅行の時期からの推定で、出典では確かめていない"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1855-09",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "ベルリオーズからワーグナーへ、受け取った手紙を喜ぶ書簡",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "日の記載なし"
+  },
+  {
+   "people": [
+    "リスト",
+    "ベルリオーズ"
+   ],
+   "others": [],
+   "from": "1856",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ヴァイマル",
+   "detail": "リストが指揮する『ローエングリン』のヴァイマル上演にベルリオーズが居合わせる（1856-03-25 付のリストからワーグナーへの書簡）",
+   "url": "https://www.gutenberg.org/cache/epub/4234/pg4234-images.html",
+   "source_title": "Correspondence of Wagner and Liszt, vol. 2, trans. Francis Hueffer（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "月日の記載なし。出版社と出版年は未確認（手がかりでは London: H. Grevel, 1888）"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1864-10",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "パリ",
+   "detail": "リストがパリに1週間滞在し、ベルリオーズと2回夕食を共にする（1864-10-28 付のフェラン宛の書簡）",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1866-03",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "パリ シルク・ナポレオン",
+   "detail": "慈善演奏会で、ローマから来たリストをベルリオーズが自分の席から見かける（1866-03-08 付のフェラン宛の書簡）",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "同じ演奏会に居合わせただけ。言葉を交わした記述はない"
+  },
+  {
+   "people": [
+    "ベルリオーズ",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1833",
+   "to": null,
+   "kind": "共演",
+   "in_person": true,
+   "place": "パリ",
+   "detail": "ベルリオーズの妻ハリエットのための慈善演奏会にショパンが出演",
+   "url": "https://gutenberg.org/ebooks/62668.txt.utf-8",
+   "source_title": "Hector Berlioz, The Life of Hector Berlioz as Written by Himself in His Letters and Memoirs, trans. Katharine F. Boult (London: J. M. Dent; New York: E. P. Dutton, 1903)（Project Gutenberg 版）",
+   "unverified": true,
+   "note": "出典は『1833年ごろ』で正確な日付がない。手がかりでは1833-04-02、イタリア座で、リストも出演"
+  },
+  {
+   "people": [
+    "ワーグナー",
+    "リスト"
+   ],
+   "others": [
+    {
+     "name": "モーリス・シュレザンジェ",
+     "in_list": false
+    }
+   ],
+   "from": "1840",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "パリ",
+   "detail": "リストが短期間パリに滞在した際、シュレザンジェの紹介でワーグナーと会う（1841-03-24 付のワーグナーの書簡に『昨年の晩秋』とある）",
+   "url": "https://www.gutenberg.org/cache/epub/3835/pg3835-images.html",
+   "source_title": "Correspondence of Wagner and Liszt, vol. 1, trans. Francis Hueffer（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "出典は『晩秋』のみ。出版社と出版年は未確認"
+  },
+  {
+   "people": [
+    "ワーグナー",
+    "リスト"
+   ],
+   "others": [],
+   "from": "1841-03-24",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "パリ（発信地）",
+   "detail": "往復書簡集の最初の手紙（ワーグナーからリストへ）。以後長く文通する",
+   "url": "https://www.gutenberg.org/cache/epub/3835/pg3835-images.html",
+   "source_title": "Correspondence of Wagner and Liszt, vol. 1, trans. Francis Hueffer（Project Gutenberg 版）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "リスト",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1853-07-02",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "チューリッヒ",
+   "detail": "リストが亡命中のワーグナーをチューリッヒに訪ねる（ワーグナーが待ち合わせを7月2日と決めた書簡による）",
+   "url": "https://www.gutenberg.org/cache/epub/3835/pg3835-images.html",
+   "source_title": "Correspondence of Wagner and Liszt, vol. 1, trans. Francis Hueffer（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "終了の記載なし"
+  },
+  {
+   "people": [
+    "リスト",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1853-10-06",
+   "to": null,
+   "kind": "旅行",
+   "in_person": true,
+   "place": "バーゼル → パリ",
+   "detail": "10月6日の晩にバーゼルで落ち合うと書簡で決め、その後パリへ。1853-10-26 付のワーグナーのパリからの書簡は、会った後と読める",
+   "url": "https://www.gutenberg.org/cache/epub/3835/pg3835-images.html",
+   "source_title": "Correspondence of Wagner and Liszt, vol. 1, trans. Francis Hueffer（Project Gutenberg 版）",
+   "unverified": true,
+   "note": "会ったことを直接書いた記述はない。ベルリオーズは08-25 付の書簡で加わる人として名が挙がるのみで、加わったかは未確認"
+  },
+  {
+   "people": [
+    "リスト",
+    "ワーグナー"
+   ],
+   "others": [],
+   "from": "1856",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "チューリッヒ、ザンクト・ガレン",
+   "detail": "リストがチューリッヒのワーグナーを訪ね、ザンクト・ガレンで共に演奏会（1856-12-12、12-16、1857-04-19 付の書簡が振り返る）",
+   "url": "https://www.gutenberg.org/cache/epub/4234/pg4234-images.html",
+   "source_title": "Correspondence of Wagner and Liszt, vol. 2, trans. Francis Hueffer（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "月日の記載なし。手がかりではザンクト・ガレンの演奏会は1856-11-23"
+  },
+  {
+   "people": [
+    "メンデルスゾーン",
+    "ショパン"
+   ],
+   "others": [
+    {
+     "name": "フェルディナント・ヒラー",
+     "in_list": false
+    }
+   ],
+   "from": "1834-05",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "アーヘン（ニーダーライン音楽祭）",
+   "detail": "音楽祭でメンデルスゾーンがヒラー、ショパンと会う（1834-05-23 付のデュッセルドルフからの母宛の書簡）",
+   "url": "https://www.gutenberg.org/cache/epub/50473/pg50473-images.html",
+   "source_title": "Letters of Felix Mendelssohn-Bartholdy from 1833 to 1847, ed. Paul and Carl Mendelssohn Bartholdy, trans. Lady Wallace (London, 1863)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "手がかり（NIFC。接続できず未確認）では1834-05-20 にアーヘンで会い、数日後デュッセルドルフで共に演奏"
+  },
+  {
+   "people": [
+    "メンデルスゾーン",
+    "ショパン"
+   ],
+   "others": [],
+   "from": "1835",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "ショパンが1日だけライプツィヒに来て、メンデルスゾーンと会う（1835-10-06 付の家族宛の書簡）",
+   "url": "https://www.gutenberg.org/cache/epub/50473/pg50473-images.html",
+   "source_title": "Letters of Felix Mendelssohn-Bartholdy from 1833 to 1847, ed. Paul and Carl Mendelssohn Bartholdy, trans. Lady Wallace (London, 1863)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "訪問の日の記載なし。Schumann-Portal はショパンのライプツィヒ訪問を1835-09-27〜28 とする"
+  },
+  {
+   "people": [
+    "メンデルスゾーン",
+    "クララ・シューマン"
+   ],
+   "others": [
+    {
+     "name": "イグナーツ・モシェレス",
+     "in_list": false
+    }
+   ],
+   "from": "1835-10",
+   "to": null,
+   "kind": "共演",
+   "in_person": true,
+   "place": "ライプツィヒ",
+   "detail": "モシェレス、クララ・ヴィーク、メンデルスゾーンでバッハの3台のクラヴィーアのための協奏曲ニ短調を演奏（1835-10-06 付の家族宛の書簡）",
+   "url": "https://www.gutenberg.org/cache/epub/50473/pg50473-images.html",
+   "source_title": "Letters of Felix Mendelssohn-Bartholdy from 1833 to 1847, ed. Paul and Carl Mendelssohn Bartholdy, trans. Lady Wallace (London, 1863)（Project Gutenberg 版）",
+   "unverified": true,
+   "note": "演奏が済んだことか予定かを書簡の文から確かめきれない。日付の記載なし"
+  },
+  {
+   "people": [
+    "リスト",
+    "メンデルスゾーン"
+   ],
+   "others": [],
+   "from": "1840-03",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ライプツィヒ ゲヴァントハウス",
+   "detail": "リストが約2週間ライプツィヒに滞在し、メンデルスゾーンがゲヴァントハウスでリストのための内輪の夜会を開く（1840-03-30 付の母宛の書簡）",
+   "url": "https://www.gutenberg.org/cache/epub/50473/pg50473-images.html",
+   "source_title": "Letters of Felix Mendelssohn-Bartholdy from 1833 to 1847, ed. Paul and Carl Mendelssohn Bartholdy, trans. Lady Wallace (London, 1863)（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "滞在の日付の記載なし"
+  },
+  {
+   "people": [
+    "ベートーヴェン",
+    "リスト"
+   ],
+   "others": [
+    {
+     "name": "アントン・シンドラー",
+     "in_list": false
+    }
+   ],
+   "from": "1823",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "シンドラーの紹介で少年リストと父がベートーヴェンを訪ねる",
+   "url": "https://gutenberg.org/cache/epub/43593/pg43593-images.html",
+   "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "1823-04-13 の演奏会での『口づけ』の話はセイヤーが疑うため入れない。版の出版社・年は未確認（手がかりでは New York: Beethoven Association, 1921）"
+  },
+  {
+   "people": [
+    "マーラー",
+    "チャイコフスキー"
+   ],
+   "others": [],
+   "from": "1892-01-19",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "ハンブルク 市立劇場",
+   "detail": "マーラーが『エフゲニー・オネーギン』のハンブルク初演（ドイツ初演）を指揮し、作曲者が立ち会う",
+   "url": "https://mahlerfoundation.org/mahler/locations/germany/hamburg/1892-opera-hamburg-19-01-1892/",
+   "source_title": "Mahler Foundation: 1892 Opera Hamburg 19-01-1892",
+   "unverified": false,
+   "note": "Mahler Foundation の別ページ（Tchaikovsky and Mahler both in Hamburg）は滞在を1892-01-06〜09（旧暦とみられる）と書き、練習にも立ち会ったとする"
+  },
+  {
+   "people": [
+    "チャイコフスキー",
+    "マーラー"
+   ],
+   "others": [],
+   "from": "1893-08-26",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ハンブルク 市立劇場",
+   "detail": "チャイコフスキーがマーラー指揮の『イオランタ』を観る。ハンブルク滞在は1893-08-25〜29",
+   "url": "https://mahlerfoundation.org/mahler/locations/germany/hamburg/tchaikovsky-in-hamburg/",
+   "source_title": "Mahler Foundation: Tchaikovsky and Mahler both in Hamburg (1892 and 1893)",
+   "unverified": false,
+   "note": "旧暦・新暦の別は出典に明記なし。直接の会話は記載なし"
+  },
+  {
+   "people": [
+    "リヒャルト・シュトラウス",
+    "マーラー",
+    "シェーンベルク"
+   ],
+   "others": [
+    {
+     "name": "ジャコモ・プッチーニ",
+     "in_list": false
+    },
+    {
+     "name": "アレクサンダー・ツェムリンスキー",
+     "in_list": false
+    },
+    {
+     "name": "アルバン・ベルク",
+     "in_list": false
+    }
+   ],
+   "from": "1906-05-16",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "グラーツ 市立劇場",
+   "detail": "シュトラウスが『サロメ』のオーストリア初演を指揮。客席にマーラー、シェーンベルク、プッチーニ、ツェムリンスキー、ベルク",
+   "url": "https://mahlerfoundation.org/mahler/locations/austria/graz/1906-opera-graz-16-05-1906-salome-by-richard-strauss/",
+   "source_title": "Mahler Foundation: 1906 Opera Graz 16-05-1906 – Salomé by Richard Strauss",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "マーラー",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1893",
+   "to": "1896",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "バート・イシュル ブラームスの夏の住まい",
+   "detail": "アッター湖畔シュタインバッハで夏を過ごすマーラーが、1893〜1896年の各年にブラームスを訪ねる",
+   "url": "https://mahlerfoundation.org/mahler/locations/austria/bad-ischl/house-johannes-brahms/",
+   "source_title": "Mahler Foundation: House Johannes Brahms (Bad Ischl)",
+   "unverified": false,
+   "note": "出典は年のみ。各回の月日の記載なし"
+  },
+  {
+   "people": [
+    "マーラー",
+    "ブラームス"
+   ],
+   "others": [],
+   "from": "1896-07",
+   "to": null,
+   "kind": "訪問",
+   "in_person": true,
+   "place": "バート・イシュル",
+   "detail": "マーラーが自転車でイシュルのブラームスを訪ねる",
+   "url": "https://mahlerfoundation.org/mahler/contemporaries/wilhelm-zinne/",
+   "source_title": "Mahler Foundation: Wilhelm Zinne (1858-1934)",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "people": [
+    "シェーンベルク",
+    "リヒャルト・シュトラウス"
+   ],
+   "others": [],
+   "from": "1902",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "",
+   "detail": "シェーンベルクがシュトラウスと知り合う",
+   "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+   "source_title": "Deutsches Historisches Museum, LeMO: Arnold Schönberg 1874-1951",
+   "unverified": false,
+   "note": "出典は年のみで場所の記載なし（当時シェーンベルクはベルリン在住）。手がかり：シュトラウスの推薦でシュテルン音楽院の職を得る"
+  },
+  {
+   "people": [
+    "シェーンベルク",
+    "マーラー"
+   ],
+   "others": [],
+   "from": "1903",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "",
+   "detail": "シェーンベルクがマーラーと知り合う",
+   "url": "https://www.dhm.de/lemo/biografie/arnold-schoenberg",
+   "source_title": "Deutsches Historisches Museum, LeMO: Arnold Schönberg 1874-1951",
+   "unverified": false,
+   "note": "出典は年のみで場所の記載なし"
+  },
+  {
+   "people": [
+    "ラヴェル",
+    "ストラヴィンスキー"
+   ],
+   "others": [
+    {
+     "name": "セルゲイ・ディアギレフ",
+     "in_list": false
+    }
+   ],
+   "from": "1913",
+   "to": null,
+   "kind": "初演",
+   "in_person": false,
+   "place": "パリ",
+   "detail": "ディアギレフ版『ホヴァーンシチナ』の上演のため、ラヴェルとストラヴィンスキーが終幕の合唱などを共同で編曲",
+   "url": "https://brahms.ircam.fr/en/works/work/24850",
+   "source_title": "IRCAM 作品データベース: Moussorgsky, chœur final et air de la Khovanshchina (1913)",
+   "unverified": false,
+   "note": "共同作業の場での対面は未確認のため in_person は false。手がかり：1913年3月にクラランで共に作業、上演は1913-06-05"
+  },
+  {
+   "people": [
+    "ハイドン",
+    "モーツァルト"
+   ],
+   "others": [
+    {
+     "name": "レオポルト・モーツァルト",
+     "in_list": false
+    }
+   ],
+   "from": "1785-02",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "ウィーンを訪れたレオポルト・モーツァルトが、ハイドンも同席した音楽の集まりでモーツァルトの後期の弦楽四重奏曲（のちのハイドン・セット）を聴く",
+   "url": "https://www.gutenberg.org/files/43413/43413.txt",
+   "source_title": "Otto Jahn, Life of Mozart, vol. 3, trans. Pauline D. Townsend (London: Novello, Ewer & Co.)（Project Gutenberg 版）第34章",
+   "unverified": false,
+   "note": "出典は月まで。手がかりでは集まりは1785-01-15 と 1785-02-12（モーツァルトの住居）で、ハイドンがレオポルトに『誠実な人間として申し上げる…』と語ったのは02-12（1785-02-16 付のレオポルトの書簡）。Mozarteum の書簡データベースは接続できず未確認。出版年は手がかりで1882"
+  }
+ ],
+ "coverage": {
+  "バッハ": "交流なし（調べたが無し）。生没年が重なるのはヘンデルとハイドン（1750年にハイドン18歳）。バッハとヘンデルは生涯会っていないとされ、記録に残る面会・書簡は見つからない",
+  "ヘンデル": "交流なし（調べたが無し）。重なるのはバッハ、ハイドン、モーツァルト（ヘンデル没年1759にモーツァルト3歳）。面会の記録は見つからない",
+  "ハイドン": "あり（モーツァルト 1785-02、ベートーヴェン 1790-12・1792）。ハイドンとシューベルトは記録なし。モーツァルトとの1785-01-15・02-12 の集まりの日付は Mozarteum に接続できず未確認",
+  "モーツァルト": "あり（ハイドン 1785-02）。ベートーヴェンとの1787年ウィーンでの面会説は出典で確かめられず書いていない。ヘンデルとは重なりが短く交流なし",
+  "ベートーヴェン": "あり（ハイドン、シューベルト〔葬儀1827〕、リスト〔1823 訪問〕）。モーツァルト（1787 説）は未確認。ベルリオーズ・メンデルスゾーン・ショパン・シューマン・ワーグナー・ヴェルディとは記録なし",
+  "シューベルト": "あり（ベートーヴェンの葬儀 1827）。他の22人とは記録なし。ベートーヴェンとの1822年面会説はセイヤーが不確かとしている",
+  "ベルリオーズ": "あり（リスト、メンデルスゾーン、シューマン、クララ、ショパン〔1833 未確認〕、ワーグナー〔1843 未確認・1855 書簡〕、ブラームス 1853）。ヴェルディとは見つからず。手がかり：1852・1855 のヴァイマルのベルリオーズ週間、1855 ロンドンでのワーグナーとの交流は未確認",
+  "メンデルスゾーン": "あり（シューマン、クララ、ショパン、リスト、ベルリオーズ）。ワーグナーとは確かめられず。手がかり：1835 のシューマンとの出会い、1841-03-31 のシューマン交響曲第1番初演の指揮は出典未確認",
+  "ショパン": "あり（シューマン、クララ、メンデルスゾーン、ベルリオーズ〔未確認〕）。リストとは出典で日付つきの記録を確かめられず（NIFC に接続できず）。ワーグナー・ヴェルディとは記録なし",
+  "シューマン": "あり（クララ、ブラームス、メンデルスゾーン、ショパン、リスト、ワーグナー、ベルリオーズ）。ヴェルディとは記録なし",
+  "リスト": "あり（ワーグナー、ベルリオーズ、シューマン、クララ、メンデルスゾーン、ブラームス、ベートーヴェン）。手がかりのみで未確認：ショパン（パリ 1830年代）、チャイコフスキー（1876 バイロイト）、ドビュッシー（1885〜86 ローマのヴィラ・メディチ）、『ローエングリン』初演指揮（1850-08-28、ワーグナー不在）、1849年のワーグナー逃亡の援助",
+  "ワーグナー": "あり（リスト、ベルリオーズ、シューマン、ブラームス 1864-02-06）。ヴェルディとは生涯会っていない。チャイコフスキー（1876 バイロイト）は確かめられず。ドビュッシーのバイロイト訪問（1888・1889）はワーグナー没後",
+  "ヴェルディ": "交流なし（調べたが無し）。ワーグナー・リスト・ベルリオーズ・ブラームス・マーラー・シュトラウス・ドビュッシーとの対面・書簡の記録は見つからない",
+  "クララ・シューマン": "あり（シューマン、ブラームス、ショパン、リスト、メンデルスゾーン、ベルリオーズ 1847）。ワーグナー・ヴェルディ・チャイコフスキー・ドヴォルザークとは見つからず",
+  "ブラームス": "あり（シューマン夫妻、リスト、ベルリオーズ、ワーグナー、チャイコフスキー、ドヴォルザーク、マーラー、シュトラウス）。ヴェルディ・ドビュッシーとは記録なし",
+  "チャイコフスキー": "あり（ブラームス、ドヴォルザーク、マーラー）。リスト・ワーグナー（1876 バイロイト）、シュトラウスは Tchaikovsky Research が 429 で開けず未確認。ドビュッシーとは面会なし（フォン・メック家を通じた間接の関係のみ）",
+  "ドヴォルザーク": "あり（ブラームス、チャイコフスキー、マーラー）。シュトラウスとは調べ切れず",
+  "マーラー": "あり（ブラームス、チャイコフスキー、ドヴォルザーク、シュトラウス、シェーンベルク）。ドビュッシー（1910-04-17 パリで第2交響曲の演奏中に退席したという話）は出典で確かめられず。マーラーの葬儀（1911-05-22）へのシェーンベルクの参列は Mahler Foundation の葬儀のページに記載なし",
+  "ドビュッシー": "交流の記録を出典で確かめられず（調べたが確かめられた件は0）。手がかりのみ：ストラヴィンスキーと『火の鳥』初演（1910-06-25）後に知り合い、1912年6月にラロワ宅で『春の祭典』を連弾、ラヴェルとの交友と不和、リストとのローマでの面会（1886）、マーラーの演奏会からの退席（1910）",
+  "リヒャルト・シュトラウス": "あり（マーラー、ブラームス、シェーンベルク）。ドビュッシー・ストラヴィンスキー・ラヴェル・ドヴォルザーク・チャイコフスキー・ヴェルディとは確かめられず",
+  "シェーンベルク": "あり（マーラー、シュトラウス）。ストラヴィンスキー（1912-12-08 ベルリンで『月に憑かれたピエロ』を聴く）は出典を開けず未確認。Arnold Schönberg Center は 403 で使えず",
+  "ラヴェル": "あり（ストラヴィンスキー 1913『ホヴァーンシチナ』の共同編曲。対面は未確認）。ドビュッシーとの交流は出典で確かめられず",
+  "ストラヴィンスキー": "あり（ラヴェル 1913）。ドビュッシー（1910〜1913）とシェーンベルク（1912）は出典を確かめられず未確認。シュトラウスとは見つからず"
+ }
+}

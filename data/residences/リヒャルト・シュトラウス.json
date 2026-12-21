@@ -1,0 +1,157 @@
+{
+ "name": "リヒャルト・シュトラウス",
+ "born": "1864-06-11",
+ "died": "1949-09-08",
+ "stays": [
+  {
+   "city": "ミュンヘン",
+   "country": "ドイツ",
+   "detail": "生地。1882年からミュンヘン大学で哲学・美術史・美学を学ぶ。当時バイエルン王国",
+   "start": "1864-06-11",
+   "end": "1885-10",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": false,
+   "note": "1882年からの大学は LeMO で確認"
+  },
+  {
+   "city": "マイニンゲン",
+   "country": "ドイツ",
+   "detail": "1885-10 ビューローの助手、1886-01 から後任の宮廷音楽監督",
+   "start": "1885-10",
+   "end": "1886",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": false,
+   "note": "終わりの月は出典になし。当時ザクセン＝マイニンゲン公国"
+  },
+  {
+   "city": "ミュンヘン",
+   "country": "ドイツ",
+   "detail": "宮廷歌劇場の第3楽長",
+   "start": "1886",
+   "end": "1889-07",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ヴァイマル",
+   "country": "ドイツ",
+   "detail": "ザクセン＝ヴァイマル大公国の楽長",
+   "start": "1889-08",
+   "end": "1894",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": true,
+   "note": "出典の記載は「August/September 1889」で、開始の月は8月か9月。1892/93年冬は療養旅行"
+  },
+  {
+   "city": "旅行（イタリア・ギリシャ・エジプト）",
+   "country": "イタリア・ギリシャ・エジプト",
+   "detail": "肋膜炎後の療養旅行。旅行中に『グントラム』を作曲",
+   "start": "1892",
+   "end": "1893",
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": true,
+   "note": "出典の記載は「Winter 1892/93」。月・滞在都市は出典になし。LeMO はエジプト旅行を1894年とし、年が食い違う"
+  },
+  {
+   "city": "ミュンヘン",
+   "country": "ドイツ",
+   "detail": "1894-10-01 から第2宮廷楽長、1896-10-06 から第1宮廷楽長。1894年にパウリーネ・デ・アーナと結婚",
+   "start": "1894-10-01",
+   "end": "1898-11",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": false,
+   "note": "終わりはベルリン着任（1898-11-01）による"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "1898-11-01 からプロイセン宮廷歌劇場の第1楽長、1908年から音楽総監督、1918/19年に歌劇場の暫定監督",
+   "start": "1898-11-01",
+   "end": "1919-12",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": true,
+   "note": "終わりの月はウィーン着任（1919-12）を置いた。ベルリンの住まいの終わりは出典で未確認。1908年からガルミッシュにも住む"
+  },
+  {
+   "city": "ガルミッシュ＝パルテンキルヒェン",
+   "country": "ドイツ",
+   "detail": "1908年からの別荘（のち本宅）。1924年以後はウィーンと交互に住む。当時はガルミッシュ（1935年にパルテンキルヒェンと合併）",
+   "start": "1908",
+   "end": "1945-10",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz74911.html",
+   "source_title": "Walter Werbeck「Strauss, Richard」, Neue Deutsche Biographie 25 (2013)（Deutsche Biographie）",
+   "unverified": false,
+   "note": "「Seit 1908 lebte S. in Garmisch.」（NDB）。終わりはスイスへの移住（1945-10）による"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "国立歌劇場の共同監督（フランツ・シャルクと）。はじめモーツァルト広場に住む",
+   "start": "1919-12",
+   "end": "1924-10-30",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Richard_Strauss",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Richard Strauss」",
+   "unverified": false,
+   "note": "開始は Oesterreichisches Musiklexikon online・Wien Geschichte Wiki の「1919年12月」。退任 1924-10-30"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "ヤカン小路8–10番地の邸宅（リヒャルト・シュトラウス・シュレッスル）。ガルミッシュと交互に住む",
+   "start": "1924",
+   "end": "1945",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz74911.html",
+   "source_title": "Walter Werbeck「Strauss, Richard」, Neue Deutsche Biographie 25 (2013)（Deutsche Biographie）",
+   "unverified": true,
+   "note": "「Seit 1924 besaß er zusätzlich eine Villa in Wien」（NDB）、1924年以後はウィーンとガルミッシュに半分ずつ（LeMO）。Wien Geschichte Wiki は1941年にウィーンへ移ったと書く。ウィーンに住んだ終わりの年は出典になく、スイス移住の1945年を置いた"
+  },
+  {
+   "city": "スイス（ホテル住まい）",
+   "country": "スイス",
+   "detail": "妻とスイス各地のホテルに住む。作品の完成地としてバーデン（1945-10-25）、モントルー（1947-12-16、1948-05-04、1948-09-20）、ポントレジーナ（1948-07-18、1948-08-04）が確かめられる",
+   "start": "1945-10",
+   "end": "1949-05",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz74911.html",
+   "source_title": "Walter Werbeck「Strauss, Richard」, Neue Deutsche Biographie 25 (2013)（Deutsche Biographie）",
+   "unverified": false,
+   "note": "「Zwischen Okt. 1945 und Mai 1949, lebte S. mit seiner Frau in Schweizer Hotels」（NDB）。完成地は Jürgen May「Last works」, Charles Youmans (ed.)『The Cambridge Companion to Richard Strauss』Cambridge University Press, 2010（https://www.cambridge.org/core/books/cambridge-companion-to-richard-strauss/last-works/5B6BEDF7062F7ED0A904A3D8E6A37FFA）。都市ごとの滞在期間は未確認"
+  },
+  {
+   "city": "ガルミッシュ＝パルテンキルヒェン",
+   "country": "ドイツ",
+   "detail": "帰国後の自宅で死去",
+   "start": "1949-05",
+   "end": "1949-09-08",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Strauss_Richard.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Strauss, Richard」",
+   "unverified": false,
+   "note": "帰国の月は Oesterreichisches Musiklexikon online。没日・没地は NDB・LeMO とも一致"
+  }
+ ],
+ "notes": [
+  "1883/84年冬のベルリン滞在（手がかり）は許可された出典で確かめられず行にしていない",
+  "スイス時代（1945-10〜1949-05）の都市ごとの行は作っていない。バーデン・モントルー・ポントレジーナは作品の完成地として確認したのみ",
+  "ベルリン期（1908〜1919）とウィーン期（1919〜1945）はガルミッシュと重なる",
+  "療養旅行の年は Oesterreichisches Musiklexikon online（1892/93年冬）と LeMO（1894年）で食い違う"
+ ]
+}

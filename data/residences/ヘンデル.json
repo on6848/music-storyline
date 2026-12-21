@@ -1,0 +1,193 @@
+{
+ "name": "ヘンデル",
+ "born": "1685-02-23",
+ "died": "1759-04-14",
+ "stays": [
+  {
+   "city": "ハレ",
+   "country": "ドイツ",
+   "detail": "生地。1702年に改革派の城教会オルガン奏者、ハレ大学に入学（当時ブランデンブルク＝プロイセン領）",
+   "start": "1685-02-23",
+   "end": "1703",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：1685年2月23日ハレ生まれ。NDB は洗礼日 1685-02-24 と記す"
+  },
+  {
+   "city": "ハンブルク",
+   "country": "ドイツ",
+   "detail": "ゲンゼマルクトの歌劇場のヴァイオリン奏者・チェンバロ奏者",
+   "start": "1703",
+   "end": "1706",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：1703年夏に到着、『おそらく1706年末に』ハンブルクを去る"
+  },
+  {
+   "city": "フィレンツェ",
+   "country": "イタリア",
+   "detail": "イタリア滞在の最初の地。『ロドリーゴ』",
+   "start": "1706",
+   "end": "1707",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "到着・出発の月は出典に記載なし。ADB：復活祭のころローマへ移る（年の明記なし、文脈から1707年）"
+  },
+  {
+   "city": "ローマ",
+   "country": "イタリア",
+   "detail": "ルスポリ侯のもとに滞在。1708年の四旬節に再びローマ",
+   "start": "1707",
+   "end": "1708-06",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "ADB：1708年1月にヴェネツィアにいた、1708年四旬節に2度目のローマ。ヴェネツィア滞在の長さは記載なし。開始の月は記載なし"
+  },
+  {
+   "city": "ナポリ",
+   "country": "イタリア",
+   "detail": "",
+   "start": "1708-06",
+   "end": "1708",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "ADB：1708年6月にはナポリにいる。終了の記載なし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "イタリア",
+   "detail": "イタリア各地（ローマ・フィレンツェなど）",
+   "start": "1708",
+   "end": "1709-12",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "1708年後半から1709年の所在は確かめた出典に記載なし。ADB：1709年のクリスマスごろローマ"
+  },
+  {
+   "city": "ヴェネツィア",
+   "country": "イタリア",
+   "detail": "『アグリッピーナ』初演 1709-12-26（NDB）",
+   "start": "1709-12",
+   "end": "1710",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：1710年の初めにヴェネツィア。出発の月は記載なし。NDB：イタリア滞在は1706〜10年"
+  },
+  {
+   "city": "ハノーファー",
+   "country": "ドイツ",
+   "detail": "選帝侯宮廷の楽長（シュテッファーニの後任）",
+   "start": "1710",
+   "end": "1710",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "ADB は任命の年月を書かない。1710年は NDB のイタリア滞在の終わりと ADB の『1710年晩秋に英国へ』からの位置づけ"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "1711年2月『リナルド』初演",
+   "start": "1710",
+   "end": "1711-07",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：1710年晩秋にイギリスへ。1711年7月にはハノーファーに戻っている"
+  },
+  {
+   "city": "ハノーファー",
+   "country": "ドイツ",
+   "detail": "宮廷楽長",
+   "start": "1711-07",
+   "end": "1712",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：1711年7月ハノーファー、1712年秋に再びロンドン"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "1723年7月からブルック・ストリート25番地（没するまで）",
+   "start": "1712",
+   "end": "1759-04-14",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：1712年秋に再びロンドン、1714年以後ロンドンが恒久の拠点。English Heritage：1712年にロンドンに定住、1723年7月にブルック・ストリート25番地へ移り1759年4月14日に没するまで住む（https://www.english-heritage.org.uk/visit/blue-plaques/george-frideric-handel/）。NDB：1759-04-14 ロンドンで没、ウェストミンスター寺院に埋葬"
+  },
+  {
+   "city": "キャノンズ",
+   "country": "イギリス",
+   "detail": "シャンドス公の館（エッジウェア近郊）の礼拝堂の音楽監督。『エステル』『エイシスとガラテア』",
+   "start": "1717",
+   "end": "1720",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "NDB/ADB は約1717〜1720年のシャンドス公への奉職を記すが、キャノンズに住んだ期間の年月は記載なし。ロンドンの居住と重なる"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "イタリア",
+   "detail": "歌手を集める2度目のイタリア旅行（訪問都市は出典に記載なし）。1729年6月ハレで母を見舞う",
+   "start": "1728",
+   "end": "1729",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": true,
+   "note": "ADB：1728年晩夏に出発し冬をイタリアで過ごす。この旅行は一般に1729年とされ、ADB の年と食い違う。手がかりの値のまま未確認"
+  },
+  {
+   "city": "アーヘン",
+   "country": "ドイツ",
+   "detail": "発作の後の湯治",
+   "start": "1737",
+   "end": "1737-11",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "NDB：1737年晩夏にアーヘンで湯治。ADB：1737年11月初めにアーヘンから戻る"
+  },
+  {
+   "city": "ダブリン",
+   "country": "アイルランド",
+   "detail": "『メサイア』初演 1742-04-13",
+   "start": "1741-11-18",
+   "end": "1742-08",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz69977.html",
+   "source_title": "Deutsche Biographie「Händel, Georg Friedrich」（NDB 7巻 1966、H. F. Redlich／ADB 12巻 1880、F. Chrysander）",
+   "unverified": false,
+   "note": "ADB：11月18日ダブリン着、9か月の滞在の後1742年8月末に去る"
+  }
+ ],
+ "notes": [
+  "1716年夏〜1717年初めのドイツ旅行（ADB）は、1か月以上滞在した都市が出典で確かめられないため行にしていない（ロンドンの居住を続ける扱い）",
+  "イタリア時代（1706〜1710）の都市と月は ADB（1880）に拠り、未確認が多い。ADB の『1708年1月ヴェネツィア』は NDB の『アグリッピーナ』1709年12月と別の滞在",
+  "2度目のイタリア旅行：ADB は1728年、一般には1729年。食い違いとして未確認",
+  "Britannica 英語版は取得不可のため使っていない。コトバンクの『ヘンデル』ページは取得時に404"
+ ]
+}

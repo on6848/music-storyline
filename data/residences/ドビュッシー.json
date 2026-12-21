@@ -1,0 +1,73 @@
+{
+ "name": "ドビュッシー",
+ "born": "1862-08-22",
+ "died": "1918-03-25",
+ "stays": [
+  {
+   "city": "サン＝ジェルマン＝アン＝レー",
+   "country": "フランス",
+   "detail": "生家（オ・パン通り38番地）。両親が陶磁器店を営む",
+   "start": "1862-08-22",
+   "end": "1864",
+   "kind": "居住",
+   "url": "https://www.saintgermainenlaye.fr/fileadmin/www.saintgermainenlaye.fr/MEDIA-SGL/Actus-agenda/2020/01-Janvier/Depliant_Maison_Debussy_2019_GB.pdf",
+   "source_title": "サン＝ジェルマン＝アン＝レー市「The birthplace of Claude Debussy」（パンフレット、2019）",
+   "unverified": true,
+   "note": "誕生日は出典で確認。転出の年は出典になく、手がかり（「生後2年」とする観光案内）の値を置いた"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1872年末にパリ音楽院入学、1884年ローマ大賞まで在学。1887年からロンドル通り42番地、1905年の結婚後はボワ・ド・ブローニュ小公園（現フォッシュ大通り）の邸宅。同地で死去",
+   "start": "1864",
+   "end": "1918-03-25",
+   "kind": "居住",
+   "url": "https://www.larousse.fr/encyclopedie/musdico/Debussy/167142",
+   "source_title": "Larousse『Dictionnaire de la musique』「Debussy」",
+   "unverified": true,
+   "note": "開始の年は未確認（手がかり：クリシーの祖母宅を経て1867〜68年ごろパリに定住）。音楽院入学（1872）以降のパリ居住は Larousse・世界大百科事典で確認。没日・没地は日本大百科全書・ブリタニカ国際大百科事典 小項目事典（コトバンク）"
+  },
+  {
+   "city": "カンヌ",
+   "country": "フランス",
+   "detail": "代父アシル・アローザのもとでの幼少期の滞在",
+   "start": "1870",
+   "end": "1871",
+   "kind": "旅行・滞在",
+   "url": "https://www.larousse.fr/encyclopedie/musdico/Debussy/167142",
+   "source_title": "Larousse『Dictionnaire de la musique』「Debussy」",
+   "unverified": true,
+   "note": "滞在の事実は Larousse で確認（年の記載なし）。1870〜71年（普仏戦争中）は手がかりの値"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "ロシアほか",
+   "detail": "メック夫人の家庭付きピアニストとして夏に同行（手がかり：インターラーケン、アルカション、フィレンツェ、モスクワ、ウィーン）",
+   "start": "1880",
+   "end": "1882",
+   "kind": "旅行・滞在",
+   "url": "https://assets.cambridge.org/97811084/72067/excerpt/9781108472067_excerpt.pdf",
+   "source_title": "Martin Guerpin「Paris, the City」, Simon Trezise (ed.)『Debussy in Context』Cambridge University Press（抜粋）",
+   "unverified": true,
+   "note": "『Debussy in Context』は「1880年と1881年の2回の夏」、世界大百科事典（コトバンク）は「夏休み3回」と書き、回数が食い違う。1882年は後者による。訪問地・月は出典で未確認"
+  },
+  {
+   "city": "ローマ",
+   "country": "イタリア",
+   "detail": "ローマ大賞によりヴィラ・メディチ（在ローマ・フランス・アカデミー）に寄宿",
+   "start": "1885",
+   "end": "1887",
+   "kind": "旅行・滞在",
+   "url": "https://villamedici.it/en/resident/achille-claude-debussy/",
+   "source_title": "Villa Medici – Académie de France à Rome「Achille-Claude Debussy」",
+   "unverified": false,
+   "note": "出典は年のみ。手がかりは1885-01〜1887-03。滞在中に数回パリへ一時帰国。Lesure & Rolf『Claude Debussy: A Critical Biography』（Boydell & Brewer, 2019）第5章の題も「The Villa Medici: 1885–87」。予定を切り上げてパリへ戻った（Larousse、日本大百科全書）"
+  }
+ ],
+ "notes": [
+  "1904年のプールヴィル・ジャージー島・ディエップ（Larousse に記載、期間なし）、1905年夏のイーストボーン、1915年プールヴィル、1916年アルカション、1917年サン＝ジャン＝ド＝リュズは、許可された出典で期間を確かめられず行にしていない",
+  "1888・1889年のバイロイト訪問は短期のため行にしていない",
+  "幼少期（1864〜1872）の住まい（クリシー、サン＝トノレ通り）は未確認",
+  "Britannica は取得不可（403）のため使っていない"
+ ]
+}

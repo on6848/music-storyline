@@ -1,0 +1,14 @@
+{"name": "シューベルト", "born": "1797-01-31", "died": "1828-11-19",
+ "stays": [
+  {"city": "ウィーン", "country": "オーストリア", "detail": "ヒンメルプフォルトグルント（リヒテンタール、現9区）で誕生。1808年10月〜1813年10月 帝室寄宿神学校（コンヴィクト）。1816年まで父の学校の教員。1815年末からショーバーの住居、1819年頃マイアホーファーと同居、1821年父の家（ヒンメルプフォルトグルント）。1828年9月から兄フェルディナントの住居で没（当時はハプスブルク君主国／オーストリア帝国の首都）", "start": "1797-01-31", "end": "1828-11-19", "kind": "居住", "url": "https://www.deutsche-biographie.de/sfz79280.html", "source_title": "Deutsche Biographie: E. Hilmar「Schubert, Franz」NDB 23 (2007); H. Welti「Schubert, Franz」ADB 32 (1891)", "unverified": false, "note": "NDB「* 31.1.1797 Wien」「† 19.11.1828 Wien」。ADB「in der Vorstadt Himmelpfortgrund geboren」。コトバンク ブリタニカ国際大百科事典 小項目事典も「[生]1797.1.31. ウィーン近郊ヒンメルフォルトグルント」「[没]1828.11.19. ウィーン」。ヒンメルプフォルトグルントは当時ウィーンの市外区（Vorstadt）で、現在のウィーン市内のためウィーンにまとめた"},
+  {"city": "ジェリーズ", "country": "スロバキア", "detail": "エステルハージ伯爵家の音楽教師（現ジェリエゾフツェ。当時はハンガリー王国のゼレース）", "start": "1818-07", "end": "1818-11", "kind": "旅行・滞在", "url": "https://kotobank.jp/word/%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%99%E3%83%AB%E3%83%88-3154609", "source_title": "コトバンク 日本大百科全書（ニッポニカ）「シューベルト」年譜; Deutsche Biographie NDB 23", "unverified": false, "note": "日本大百科全書の年譜「7〜11月 ハンガリーのエステルハージー伯爵家に音楽教師として赴任」。NDB は「damals Ungar. Zselíz」"},
+  {"city": "シュタイアー", "country": "オーストリア", "detail": "歌手フォーグルと上部オーストリアへ旅行。シュタイアーの後にリンツ（約1か月後にリンツから書簡）", "start": "1819-07", "end": "1819-09", "kind": "旅行・滞在", "url": "https://www.deutsche-biographie.de/sfz79280.html", "source_title": "Deutsche Biographie: H. Welti「Schubert, Franz」ADB 32 (1891)", "unverified": true, "note": "ADB は「im Sommer 1819」、7月15日付のシュタイアーからの書簡、その約1か月後のリンツからの書簡、「gegen Ende September」ウィーンへ帰着と記す。出発の月日とシュタイアー・リンツの境の日付は未確認。リンツ分は1か月未満とみて行を分けていない"},
+  {"city": "ジェリーズ", "country": "スロバキア", "detail": "エステルハージ伯爵家（2度目）", "start": "1824-05", "end": "1824-10", "kind": "旅行・滞在", "url": "https://kotobank.jp/word/%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%99%E3%83%AB%E3%83%88-3154609", "source_title": "コトバンク 日本大百科全書（ニッポニカ）「シューベルト」年譜; Deutsche Biographie ADB 32", "unverified": false, "note": "年譜「5〜10月エステルハージー家へ」。ADB は「im Sommer 1824」、7月18日付の書簡"},
+  {"city": "グムンデン", "country": "オーストリア", "detail": "フォーグルとの上部オーストリア旅行。前後にシュタイアー・リンツ・ザンクト・フローリアン・クレムスミュンスター、9月にザルツブルク・ガスタイン", "start": "1825", "end": "1825", "kind": "旅行・滞在", "url": "https://www.austria.info/en-gb/profiles/franz-schubert/", "source_title": "Österreich Werbung（austria.info）「Franz Schubert」; Deutsche Biographie ADB 32 (1891)", "unverified": true, "note": "austria.info は1825年にフォーグルとグムンデンで「several weeks」を過ごしたと記す。ADB は旅程（シュタイアー、リンツ、シュタイアレック、グムンデン、ザンクト・フローリアン、クレムスミュンスター、9月にザルツブルクとガスタイン）を記すが月日は記さない。手がかりではウィーン出発は1825年5月下旬、グムンデンは6月上旬〜7月中旬、帰京は10月上旬。いずれも未確認。他の町の1か月以上の滞在の有無も未確認"}
+ ],
+ "notes": [
+  "ウィーンの居住は連続の1行とし、旅行・滞在の行はこれと期間が重なる。",
+  "1827年9月のグラーツ滞在は ADB で「wenige Wochen」とされ、1か月未満とみて行にしていない。",
+  "1823年夏の上部オーストリア（シュタイアー・リンツ）滞在は手がかりにあるが、開いた出典で期間を確かめられず書いていない。",
+  "Britannica は開けず、出典にしていない。"
+ ]}

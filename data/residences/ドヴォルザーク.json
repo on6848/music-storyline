@@ -1,0 +1,144 @@
+{
+ "name": "ドヴォルザーク",
+ "born": "1841-09-08",
+ "died": "1904-05-01",
+ "stays": [
+  {
+   "city": "ネラホゼヴェス",
+   "country": "チェコ",
+   "detail": "生家（12番地、教会の向かい）。当時オーストリア帝国ボヘミア",
+   "start": "1841-09-08",
+   "end": "1853",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/nelahozeves/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Nelahozeves」",
+   "unverified": false,
+   "note": "終わりの年はズロニツェへの移住（1853、国立博物館の年表）による"
+  },
+  {
+   "city": "ズロニツェ",
+   "country": "チェコ",
+   "detail": "おじの家に住み、カントルのA. リーマンに学ぶ",
+   "start": "1853",
+   "end": "1856-09",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/zlonice/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Zlonice」",
+   "unverified": false,
+   "note": "開始1853はチェコ国立博物館の年表とも一致"
+  },
+  {
+   "city": "チェスカー・カメニツェ",
+   "country": "チェコ",
+   "detail": "ドイツ語の習得のため",
+   "start": "1856-09",
+   "end": "1857-07",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/zlonice/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Zlonice」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ズロニツェ",
+   "country": "チェコ",
+   "detail": "プラハのオルガン学校入学までの短期間",
+   "start": "1857-07",
+   "end": "1857-09",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/zlonice/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Zlonice」",
+   "unverified": false,
+   "note": "1857-09 にプラハへ送られた"
+  },
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "オルガン学校（1857〜59）。ドミニカーンスカー通り238番地（1857秋〜1860）、カレル広場558番地（1860〜1863末、1865末〜1873-11）、ヴァーツラフスカー通り327番地（1863末〜1864）、セノヴァージュネー広場1375番地（1864〜1865末）、ナ・フロレンツィ通り（1873-11〜1874初め）、ナ・リブニーチク通り14番地（1874初め〜1877秋）、ジトナー通り564/10番地（現14番地、1877秋〜）",
+   "start": "1857-09",
+   "end": "1892-09-15",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/dvorak-and-prague/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Dvořák and Prague」",
+   "unverified": false,
+   "note": "開始は「Autumn 1857」。終わりは米国への出発日（同サイト「New York」）"
+  },
+  {
+   "city": "ヴィソカー",
+   "country": "チェコ",
+   "detail": "夏の別荘（のちの「ヴィラ・ルサルカ」）。例年5〜6月から9〜10月まで",
+   "start": "1884",
+   "end": "1904",
+   "kind": "旅行・滞在",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/vysoka/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Vysoká」",
+   "unverified": true,
+   "note": "初訪問は1877-11-26。別荘の購入年は出典になく、資金源とされる最初の英国旅行（1884）の年を置いた。1893年（スピルヴィル）を除きほぼ毎夏"
+  },
+  {
+   "city": "ニューヨーク",
+   "country": "アメリカ",
+   "detail": "ナショナル音楽院院長。東17丁目327番地",
+   "start": "1892-09-27",
+   "end": "1894-05-19",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/new-york/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「New York」",
+   "unverified": false,
+   "note": "1892-09-15 出発、09-26 入港、09-27 上陸。1893年夏はスピルヴィル"
+  },
+  {
+   "city": "スピルヴィル",
+   "country": "アメリカ",
+   "detail": "アイオワ州。家族と夏を過ごす",
+   "start": "1893-06",
+   "end": "1893-09-16",
+   "kind": "旅行・滞在",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/spillville/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Spillville」",
+   "unverified": false,
+   "note": "1893-06-03 にニューヨークを出発。到着日は出典になし。09-16 にニューヨークへ向け出発"
+  },
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "夏の帰国（ヴィソカーでの夏を含む）",
+   "start": "1894-05-19",
+   "end": "1894-10-26",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/new-york/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「New York」",
+   "unverified": true,
+   "note": "日付はニューヨーク出発（1894-05-19）と再到着（1894-10-26）。この間をボヘミアで過ごしたことは出典にあるが、到着・出発の日はプラハではない"
+  },
+  {
+   "city": "ニューヨーク",
+   "country": "アメリカ",
+   "detail": "ナショナル音楽院院長（2年目後半〜3年目）",
+   "start": "1894-10-26",
+   "end": "1895-04-16",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/new-york/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「New York」",
+   "unverified": false,
+   "note": "1895-04-16 にヨーロッパへ出発"
+  },
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "ジトナー通り564/10番地（現14番地）の自宅で死去。1901年からプラハ音楽院院長",
+   "start": "1895-04",
+   "end": "1904-05-01",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/dvorak-and-prague/",
+   "source_title": "Akademie klasické hudby（www.antonin-dvorak.cz）「Dvořák and Prague」",
+   "unverified": false,
+   "note": "帰国は1895年4月16〜27日の間（同サイト「New York」）"
+  }
+ ],
+ "notes": [
+  "英国への9回の旅行（1884〜1896）、ロシア旅行（1890）は各1か月未満か期間が出典で確かめられず、行にしていない",
+  "1877-11-26 のヴィソカー初訪問は滞在期間不明のため行にしていない",
+  "出典の運営元 Akademie klasické hudby はドヴォルザーク・プラハ音楽祭を主催する公益団体。生年月日・没年はチェコ国立博物館（antonindvorak.nm.cz）でも確認"
+ ]
+}
