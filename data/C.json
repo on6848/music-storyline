@@ -297,14 +297,14 @@
    "others": [],
    "from": "1840-09-12",
    "to": null,
-   "kind": "会合",
+   "kind": "結婚",
    "in_person": true,
    "place": "",
    "detail": "結婚",
    "url": "https://www.schumann-portal.de/Chronological_short_vita_Robert.html",
    "source_title": "Schumann-Portal: Chronological short vita (Robert Schumann)",
    "unverified": false,
-   "note": "出典は日付のみで場所の記載なし。手がかりではライプツィヒ近郊シェーネフェルトの教会"
+   "note": "出典は日付のみで場所の記載なし。手がかりではライプツィヒ近郊シェーネフェルトの教会【修正 2026-12-22】種類を「会合」から「結婚」に直した。"
   },
   {
    "people": [
@@ -477,7 +477,10 @@
    "url": "https://www.schumann-portal.de/itinerar.html?_hash=rJAa1pfCP8ADzvlXDYpDB/6rC1n7idMrT5nM5F5O4y8%3D&ctx=a:1:%7Bs:2:%22id%22%3Bi:6967%3B%7D&d=attachment&f=RobertSchuman_Itinerar.pdf&p=img/RobertSchumann_Itinerar/RobertSchuman_Itinerar.pdf",
    "source_title": "Schumann-Portal: Robert-Schumann-Itinerar（Julia M. Nauhaus 編、出典は Schumann の日記・家計簿の校訂版）",
    "unverified": false,
-   "note": ""
+   "note": "",
+   "deceased": [
+    "メンデルスゾーン"
+   ]
   },
   {
    "people": [
@@ -820,7 +823,10 @@
    "url": "https://internet.beethoven.de/biography/picturebiography.html",
    "source_title": "Beethoven-Haus Bonn: BTHVN2020 – A Life in Pictures",
    "unverified": false,
-   "note": "出典は年のみ。手がかりでは1827-03-29"
+   "note": "出典は年のみ。手がかりでは1827-03-29",
+   "deceased": [
+    "ベートーヴェン"
+   ]
   },
   {
    "people": [
@@ -977,7 +983,10 @@
    "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
    "source_title": "Florence May, The Life of Johannes Brahms, vol. 1 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
    "unverified": false,
-   "note": "同書はクララの墓前での列席を明記しない"
+   "note": "同書はクララの墓前での列席を明記しない",
+   "deceased": [
+    "シューマン"
+   ]
   },
   {
    "people": [
@@ -1140,7 +1149,10 @@
    "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
    "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
    "unverified": false,
-   "note": ""
+   "note": "",
+   "deceased": [
+    "クララ・シューマン"
+   ]
   },
   {
    "people": [
@@ -1157,7 +1169,10 @@
    "url": "https://gutenberg.org/cache/epub/40644/pg40644.txt",
    "source_title": "Florence May, The Life of Johannes Brahms, vol. 2 (London: Edward Arnold, 1905)（Project Gutenberg 版）",
    "unverified": false,
-   "note": ""
+   "note": "",
+   "deceased": [
+    "ブラームス"
+   ]
   },
   {
    "people": [
