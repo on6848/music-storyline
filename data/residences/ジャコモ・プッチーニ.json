@@ -1,0 +1,109 @@
+{
+ "name": "ジャコモ・プッチーニ",
+ "born": "1858-12-22",
+ "died": "1924-11-29",
+ "stays": [
+  {
+   "city": "ルッカ",
+   "country": "イタリア",
+   "detail": "生地。パチーニ音楽学校で C. アンジェローニに学ぶ。大聖堂のオルガン奏者。当時はトスカーナ大公国",
+   "start": "1858-12-22",
+   "end": "1880",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": false,
+   "note": "終わりは1880年秋のミラノ音楽院入学"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "ミラノ音楽院で A. バッツィーニ、A. ポンキエッリに学ぶ",
+   "start": "1880",
+   "end": "1883",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": false,
+   "note": "Treccani：1880年秋〜1883年夏"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "《妖精ヴィッリ》（1884 ミラノ初演）、《エドガー》（1889 ミラノ初演）の時期。1886年12月に子アントニオがモンツァで生まれる",
+   "start": "1883",
+   "end": "1891",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": true,
+   "note": "1883〜1891年の住まいは出典に記載がない。Treccani は夫妻が「しばしば別居した」と記す。ミラノは手がかり"
+  },
+  {
+   "city": "トッレ・デル・ラーゴ",
+   "country": "イタリア",
+   "detail": "マッサチューコリ湖畔。1891年夏に部屋を借り、1899年に塔の家を買い、1900年に別荘が完成。現在はヴィアレッジョ市の一部",
+   "start": "1891",
+   "end": "1921",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": false,
+   "note": "Treccani「Già nell'estate del 1891 Puccini aveva affittato un appartamento a Torre del Lago」。終わりは下のヴィアレッジョ移転"
+  },
+  {
+   "city": "ブエノスアイレス",
+   "country": "アルゼンチン",
+   "detail": "作品上演のための滞在",
+   "start": "1905",
+   "end": null,
+   "kind": "旅行・滞在",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": true,
+   "note": "Treccani は1905年のアルゼンチン滞在を記すのみ。期間と都市名は未確認"
+  },
+  {
+   "city": "ニューヨーク",
+   "country": "アメリカ",
+   "detail": "メトロポリタン歌劇場での上演に立ち会う",
+   "start": "1907",
+   "end": null,
+   "kind": "旅行・滞在",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": true,
+   "note": "Treccani は1907年のアメリカ滞在を記すのみ。期間は未確認"
+  },
+  {
+   "city": "ニューヨーク",
+   "country": "アメリカ",
+   "detail": "1910-12-10《西部の娘》をメトロポリタン歌劇場で初演",
+   "start": "1910",
+   "end": null,
+   "kind": "旅行・滞在",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani（Treccani）「PUCCINI, Giacomo」",
+   "unverified": true,
+   "note": "Treccani は1910年のアメリカ滞在と初演日を記す。期間は未確認"
+  },
+  {
+   "city": "ヴィアレッジョ",
+   "country": "イタリア",
+   "detail": "戦後に建てた新しい別荘。《トゥーランドット》を作曲",
+   "start": "1921",
+   "end": "1924-11",
+   "kind": "居住",
+   "url": "https://www.giacomopuccini.it/en/?p=628",
+   "source_title": "Fondazione Simonetta Puccini per Giacomo Puccini（Villa Museo Puccini）伝記ページ",
+   "unverified": false,
+   "note": "Fondazione「Puccini moved to Viareggio in 1921」。Treccani は「Ci abitò dal 1922」と記し、1年食い違う（notes）。1924年11月に治療のためブリュッセルへ向かう"
+  }
+ ],
+ "notes": [
+  "ヴィアレッジョへの移転は Fondazione が1921年、Treccani が1922年と食い違う",
+  "1924年11月から没するまでのブリュッセル滞在（喉頭癌の治療、没地はブリュッセルの Institut médico-chirurgical）は1か月未満のため行にしない",
+  "1906年のパリ、1908年のエジプト、毎年のロンドンの滞在（Treccani）は期間が不明のため行にしない",
+  "1883〜1891年のミラノの住まいは未確認"
+ ]
+}

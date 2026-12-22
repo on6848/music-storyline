@@ -1,0 +1,22 @@
+{
+ "name": "アルベール・ラヴィニャック",
+ "born": "1846-01-21",
+ "died": "1916-05-28",
+ "stays": [
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "パリ音楽院で学ぶ（ソルフェージュ1857年、ピアノ1861年などの賞）。1871年からソルフェージュの助教、1875年教授、1891年和声の教授",
+   "start": "1846-01-21",
+   "end": "1916-05-28",
+   "kind": "居住",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb12407760m",
+   "source_title": "BnF（フランス国立図書館）典拠レコード「Lavignac, Albert (1846-1916)」",
+   "unverified": false,
+   "note": "生没の年月日と地（ともにパリ）は BnF。在学と教職の年は Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lavignac-alexandre-jean-albert）"
+  }
+ ],
+ "notes": [
+  "生没ともパリで、パリ以外での1か月以上の滞在は出典で見つからなかった（著書『バイロイトへの芸術の旅』（1897）の旅行は期間不明のため行にしない）。"
+ ]
+}

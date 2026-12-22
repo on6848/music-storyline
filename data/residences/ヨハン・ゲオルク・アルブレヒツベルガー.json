@@ -1,0 +1,107 @@
+{
+ "name": "ヨハン・ゲオルク・アルブレヒツベルガー",
+ "born": "1736-02-03",
+ "died": "1809-03-07",
+ "stays": [
+  {
+   "city": "クロスターノイブルク",
+   "country": "オーストリア",
+   "detail": "生地（ウンテレ・シュタット、キールリング川沿いの家）。聖歌隊員、司祭ピットナーに最初の音楽教育を受ける",
+   "start": "1736-02-03",
+   "end": "1749",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Johann_Georg_Albrechtsberger",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Johann Georg Albrechtsberger」",
+   "unverified": false,
+   "note": "Wien Geschichte Wiki：1736-02-03 クロスターノイブルク生、1749年からメルクのギムナジウム。NDB は『getauft 3.2.1736』（洗礼日）"
+  },
+  {
+   "city": "メルク",
+   "country": "オーストリア",
+   "detail": "メルク修道院の少年聖歌隊員・修道院付属ギムナジウムの生徒。オルガン奏者モンに学ぶ",
+   "start": "1749",
+   "end": "1753",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Johann_Georg_Albrechtsberger",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Johann Georg Albrechtsberger」",
+   "unverified": false,
+   "note": "Wien Geschichte Wiki：1749年からメルクのギムナジウム、1753/54年からウィーンのイエズス会神学校"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "イエズス会神学校で哲学を学ぶ（ミヒャエル・ハイドンと同窓）",
+   "start": "1753",
+   "end": "1755",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Johann_Georg_Albrechtsberger",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Johann Georg Albrechtsberger」",
+   "unverified": false,
+   "note": "始まりは『1753/54』。ADB も神学校でミヒャエル・ハイドンと同窓とする"
+  },
+  {
+   "city": "ジェール",
+   "country": "ハンガリー",
+   "detail": "オルガン奏者（ドイツ名ラーブ）",
+   "start": "1755",
+   "end": "1757",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz607.html",
+   "source_title": "Deutsche Biographie「Albrechtsberger, Johann Georg」（NDB 1巻 1953、G. von Dadelsen／ADB 1巻）",
+   "unverified": false,
+   "note": "NDB：『1755-57 Organist in Raab in Ungarn』"
+  },
+  {
+   "city": "マリア・ターフェルル",
+   "country": "オーストリア",
+   "detail": "巡礼地の教会のオルガン奏者",
+   "start": "1757",
+   "end": "1759",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz607.html",
+   "source_title": "Deutsche Biographie「Albrechtsberger, Johann Georg」（NDB 1巻 1953、G. von Dadelsen／ADB 1巻）",
+   "unverified": false,
+   "note": "NDB：『1757-59 in Maria-Taferl』"
+  },
+  {
+   "city": "メルク",
+   "country": "オーストリア",
+   "detail": "メルク修道院のオルガン奏者。修道院の文庫で研究",
+   "start": "1760",
+   "end": "1766",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz607.html",
+   "source_title": "Deutsche Biographie「Albrechtsberger, Johann Georg」（NDB 1巻 1953、G. von Dadelsen／ADB 1巻）",
+   "unverified": false,
+   "note": "NDB：『spätestens 1760-66 in Melk』。ADB は『メルクで12年オルガン奏者』とし、期間が食い違う。Grove はメルクの後にラーブ・マリア・ターフェルルとし、順序も食い違う"
+  },
+  {
+   "city": "シュレージエン（町名不詳）",
+   "country": "不詳",
+   "detail": "シュレージエンの貴族（伯爵）の家に滞在し、家庭で教える",
+   "start": "1766",
+   "end": "1768",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz607.html",
+   "source_title": "Deutsche Biographie「Albrechtsberger, Johann Georg」（NDB 1巻 1953、G. von Dadelsen／ADB 1巻）",
+   "unverified": true,
+   "note": "ADB（同じ頁）：メルクの後『einige Jahre bei einem Cavalier in Schlesien』。Grove も『instructor in the family of a Silesian count』。町名・期間は出典になく、メルクの終わり（1766年）とウィーンへの移住（1768年）の間に置いた。シュレージエンは現在のポーランドまたはチェコ"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "カルメル会教会の合唱指揮（1771年）、宮廷第2オルガン奏者（1772年）、第1オルガン奏者、シュテファン大聖堂の楽長。没地はジンガー通り22番地",
+   "start": "1768",
+   "end": "1809-03-07",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Johann_Georg_Albrechtsberger",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Johann Georg Albrechtsberger」",
+   "unverified": false,
+   "note": "Wien Geschichte Wiki：1768年にウィーンへ移る。1809-03-07 ジンガー通り22番地（1区）で没"
+  }
+ ],
+ "notes": [
+  "メルク・ラーブ・マリア・ターフェルルの順序と期間は、NDB（ラーブ→マリア・ターフェルル→メルク）、ADB・Grove（メルク12年→ラーブ→マリア・ターフェルル）で食い違う。行は年を明記した NDB に従った。",
+  "Wien Geschichte Wiki はシュテファン大聖堂楽長就任を1792年、NDB・ADB は1793年とする。"
+ ]
+}

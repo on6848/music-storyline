@@ -1,0 +1,23 @@
+{
+ "name": "ヨハン・ヴァン・ベートーヴェン",
+ "born": "1740",
+ "died": "1792-12-18",
+ "stays": [
+  {
+   "city": "ボン",
+   "country": "ドイツ",
+   "detail": "生地・没地。ケルン選帝侯の宮廷都市。1756年から宮廷合唱を手伝い、1764年から宮廷楽団のテノール歌手。1767年11月12日に結婚（当時はケルン選帝侯領）",
+   "start": "1740",
+   "end": "1792-12-18",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/gnd118508288.html",
+   "source_title": "Deutsche Biographie「Beethoven, Ludwig van」（NDB 1巻 1953／ADB）",
+   "unverified": false,
+   "note": "ADB（ベートーヴェンの項）：『Johann, geb. zu Bonn 1740, war daselbst Tenorist und Accessist bei der Hofmusik, verheirathete sich 12. Nov. 1767』。没日は日本大百科全書の年譜『1792 …12月18日、父ヨハン死去』（コトバンク「ベートーベン」）。Deutsche Biographie 索引（GND 13591647X）も生地・没地をボンとする。市内の住所は確かめた出典で未確認"
+  }
+ ],
+ "notes": [
+  "生年：ADB は1740年、Beethoven-Haus Bonn の年表は『c. 1740』。手がかり（Wikipedia）は1739年または1740年。",
+  "宮廷での職歴（1756年から合唱の手伝い、1764年からテノール）は Beethoven-Haus Bonn「Chronology: Beethoven in Bonn」。"
+ ]
+}

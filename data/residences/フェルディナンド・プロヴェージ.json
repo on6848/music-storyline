@@ -1,0 +1,119 @@
+{
+ "name": "フェルディナンド・プロヴェージ",
+ "born": "1770-04-20",
+ "died": "1833-07-26",
+ "stays": [
+  {
+   "city": "パルマ",
+   "country": "イタリア",
+   "detail": "生地。1791年4月16日にロザ・フォルネッリと結婚",
+   "start": "1770-04-20",
+   "end": "1795",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "DBI「1770年4月20日パルマ生まれ」。娘が1795年9月25日に生まれた後、妻子とシッサへ移った（移った年は出典になく、1795年は娘の誕生からの置き値）。当時はパルマ公国。ブッセートの市立博物館の肖像の目録（SIGEC、ICCD4166871、未確認）は1770年3月16日生まれと書く。"
+  },
+  {
+   "city": "シッサ",
+   "country": "イタリア",
+   "detail": "教区教会のオルガン奏者。1799年末に聖物窃盗の容疑で投獄",
+   "start": "1795",
+   "end": "1801-08-14",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "始まりの年は置き値。投獄の場所は出典に明記がない。"
+  },
+  {
+   "city": "コンピアーノ",
+   "country": "イタリア",
+   "detail": "終身の流刑（confino）",
+   "start": "1801-08-14",
+   "end": "1801-09-15",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": false,
+   "note": "1801年8月14日に判決、9月15日に逃亡と記録。1か月の強制の居住。"
+  },
+  {
+   "city": "スカンドラーラ・ラヴァーラ",
+   "country": "イタリア",
+   "detail": "ポー川を越え、第二次チザルピーナ共和国のクレモナ低地で活動",
+   "start": "1801-09-15",
+   "end": "1804",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "DBI は「1804年にスカンドラーラ・ラヴァーラ、ついでクレモナ」と書く。1801年9月から1804年までの居所は書かれておらず、この行に含めた。"
+  },
+  {
+   "city": "クレモナ",
+   "country": "イタリア",
+   "detail": "",
+   "start": "1804",
+   "end": "1810-02-13",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "クレモナに移った年は書かれていない。"
+  },
+  {
+   "city": "ソレジーナ",
+   "country": "イタリア",
+   "detail": "オルガン奏者。文学も教える",
+   "start": "1810-02-13",
+   "end": "1816-09",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "1810年2月13日に任命。去った年月は書かれておらず、カザルマッジョーレにいた1816年9月を置いた。"
+  },
+  {
+   "city": "カザルマッジョーレ",
+   "country": "イタリア",
+   "detail": "大聖堂のオルガン奏者の職を求めたが得られず",
+   "start": "1816-09",
+   "end": "1818-11",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "「1816年9月にはカザルマッジョーレにいた」「1818年11月にクレモナからアーゾラへ移った」。その間にクレモナへ戻った時期は書かれていない。"
+  },
+  {
+   "city": "アーゾラ",
+   "country": "イタリア",
+   "detail": "大聖堂の楽長・オルガン奏者（3年の任期）、市立学校の音楽教師",
+   "start": "1818-11",
+   "end": "1820-06-12",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": true,
+   "note": "マントヴァ県。当時はオーストリア領ロンバルド＝ヴェネト王国。ブッセートへ移った日は、ブッセートでの居住が記録された1820年6月12日を置いた。"
+  },
+  {
+   "city": "ブッセート",
+   "country": "イタリア",
+   "detail": "サン・バルトロメオ参事会教会の楽長・オルガン奏者、市の音楽学校とフィラルモニカを指導。フィラルモニカのデマルデの家に間借り",
+   "start": "1820-06-12",
+   "end": "1833-07-26",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/ferdinando-provesi_(Dizionario-Biografico)/",
+   "source_title": "Dino Rizzo「PROVESI, Ferdinando」Dizionario Biografico degli Italiani 第85巻（2016）（Treccani）",
+   "unverified": false,
+   "note": "1819年11月8日に職を求め、1820年6月12日にはブッセートに住む。1833年7月26日にブッセートで没。当時はパルマ公国（マリア・ルイジア）。"
+  }
+ ],
+ "notes": [
+  "生日は DBI が1770年4月20日、ブッセートの市立博物館の肖像の目録（SIGEC、検索の要約で見たのみ）が3月16日。",
+  "1795〜1820年の各地の始まり・終わりの多くは DBI に月日がなく、前後の記録から置いた。"
+ ]
+}

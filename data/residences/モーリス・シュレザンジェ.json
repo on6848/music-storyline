@@ -1,0 +1,60 @@
+{
+ "name": "モーリス・シュレザンジェ",
+ "born": "1798-10-30",
+ "died": "1871-02-25",
+ "stays": [
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "生地。父アドルフ・マルティン・シュレジンガーの楽譜商で働く。当時はプロイセン王国",
+   "start": "1798-10-30",
+   "end": "1819",
+   "kind": "居住",
+   "url": "https://polskabibliotekamuzyczna.pl/schlesinger-maurice/?lang=en",
+   "source_title": "Polska Biblioteka Muzyczna（Polskie Wydawnictwo Muzyczne）「Schlesinger Maurice」",
+   "unverified": false,
+   "note": "PBM「until he left for Paris in 1819」。生年月日は RIPM が 1798-10-30、PBM が 1798-10-03、Baker's が 1797-10-03 と食い違う（notes）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1821年に独立して楽譜店を開く（RIPM は出版社の創業を1822年10月とする）。リシュリュー通り107番地、のち97番地。1834年に『ガゼット・ミュジカル・ド・パリ』を創刊",
+   "start": "1819",
+   "end": "1846",
+   "kind": "居住",
+   "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/schlesinger-maurice-moritz-adolphe-baptized-mora-abraham",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Schlesinger, Maurice (Moritz) Adolphe」（Encyclopedia.com 収録）",
+   "unverified": false,
+   "note": "Baker's「He moved to Paris in 1819」「In 1846 he sold the catalogue to Brandus and Dufour」。RIPM：1846-01-18 に雑誌と出版権を Brandus らに譲る。売却の後すぐにパリを離れたかは未確認。ワーグナー『わが生涯』は1849年のパリで路上でシュレザンジェに呼び止められたと記す"
+  },
+  {
+   "city": "ヴェルノン",
+   "country": "フランス",
+   "detail": "引退後の住まい（手がかり）",
+   "start": "1846",
+   "end": null,
+   "kind": "居住",
+   "url": "https://polskabibliotekamuzyczna.pl/schlesinger-maurice/?lang=en",
+   "source_title": "Polska Biblioteka Muzyczna（Polskie Wydawnictwo Muzyczne）「Schlesinger Maurice」",
+   "unverified": true,
+   "note": "PBM は売却の数年後にドイツへ戻ったと記すのみで、ヴェルノンの名と年はない。ヴェルノンはドイツ語版 Wikipedia（手がかり）による。終了の記載なし"
+  },
+  {
+   "city": "バーデン＝バーデン",
+   "country": "ドイツ",
+   "detail": "没地。当時はバーデン大公国",
+   "start": null,
+   "end": "1871-02-25",
+   "kind": "居住",
+   "url": "https://ripm.org/pdf/Introductions/GMP_RGMintro.pdf",
+   "source_title": "RIPM（Retrospective Index to Music Periodicals）「La Gazette musicale de Paris / La Revue et Gazette musicale de Paris」序文",
+   "unverified": true,
+   "note": "RIPM「mort à Baden-Baden le 25 février 1871」。移った年は出典になし（PBM「returned to Germany after a few years」）"
+  }
+ ],
+ "notes": [
+  "生年月日は出典で食い違う：RIPM 1798-10-30、PBM 1798-10-03、Baker's 1797-10-03。born は RIPM の値",
+  "1846年の事業売却の後、バーデン＝バーデンに移るまでの住まいと年は未確認（空白）",
+  "1819年と1825年夏にウィーン（1825年はバーデン）でベートーヴェンを訪ねた（セイヤー）が、滞在期間は不明のため行にしない"
+ ]
+}

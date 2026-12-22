@@ -1,0 +1,47 @@
+{
+ "name": "フリードリヒ・ヴィルヘルム・ツァハウ",
+ "born": "1663-11",
+ "died": "1712-08",
+ "stays": [
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "生地。父は町楽師（Stadtpfeifer）",
+   "start": "1663-11",
+   "end": "1676",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz86391.html",
+   "source_title": "Allgemeine Deutsche Biographie 44 (1898), S. 657–658, Max Seiffert「Zachau, Friedrich Wilhelm」（Deutsche Biographie）",
+   "unverified": false,
+   "note": "ADB：『am 19. November 1663 in Leipzig geboren, wo sein Vater Stadtpfeifer war』。終わりの年は Baker's の『In 1676 he went with his family to Eilenburg』"
+  },
+  {
+   "city": "アイレンブルク",
+   "country": "ドイツ",
+   "detail": "父の転居に伴う。学校に通いながらオルガン奏者・町楽師の技術を学ぶ",
+   "start": "1676",
+   "end": "1684",
+   "kind": "居住",
+   "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/zachow-zachau-friedrich-wilhelm",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Zachow (Zachau), Friedrich Wilhelm」（N. Slonimsky, L. Kuhn, D. McIntire、Encyclopedia.com 収録）",
+   "unverified": false,
+   "note": "ADB も父が後に『Ellenburg』へ移ったと記す（年なし）。1684年ハレの職に就く"
+  },
+  {
+   "city": "ハレ",
+   "country": "ドイツ",
+   "detail": "聖母教会（リープフラウエン教会＝マルクト教会）のオルガン奏者",
+   "start": "1684",
+   "end": "1712-08",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz86391.html",
+   "source_title": "Allgemeine Deutsche Biographie 44 (1898), S. 657–658, Max Seiffert「Zachau, Friedrich Wilhelm」（Deutsche Biographie）",
+   "unverified": false,
+   "note": "ADB：『bereits 1684 das Organistenamt an der Liebfrauenkirche in Halle』、『Z. starb am 14. August 1712』。没地ハレは Baker's（『died in Halle』）"
+  }
+ ],
+ "notes": [
+  "生年月日が出典で食い違う：ADB は1663-11-19、Baker's は『probably on Nov. 13, 1663』。没日：ADB は1712-08-14、Baker's は1712-08-07。月までを born・died に置いた",
+  "没地は ADB に記載なし、Baker's でハレ"
+ ]
+}

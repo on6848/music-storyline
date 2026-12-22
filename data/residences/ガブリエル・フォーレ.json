@@ -1,0 +1,60 @@
+{
+ "name": "ガブリエル・フォーレ",
+ "born": "1845-05-12",
+ "died": "1924-11-04",
+ "stays": [
+  {
+   "city": "パミエ",
+   "country": "フランス",
+   "detail": "生地（アリエージュ県）。父は初等学校の視学官",
+   "start": "1845-05-12",
+   "end": "1854",
+   "kind": "居住",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb11902353r",
+   "source_title": "BnF（フランス国立図書館）典拠レコード「Fauré, Gabriel (1845-1924)」",
+   "unverified": true,
+   "note": "誕生日・生地は BnF。転出はパリの学校への入学（1854、百科事典マイペディア・世界大百科事典）による。手がかりでは幼少期はフォワ近郊モンゴージー（父が師範学校長）で育ち、パミエに住み続けてはいない（未確認）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "ニデルメイエール（ニーデルマイヤー）の古典と宗教の音楽学校（エコール・ニデルメイエール）で学ぶ（1854〜1865）。1861年からサン＝サーンスに師事",
+   "start": "1854",
+   "end": "1866",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AC-3167039",
+   "source_title": "改訂新版 世界大百科事典「フォーレ」（コトバンク）",
+   "unverified": false,
+   "note": "1866年のレンヌ着任は Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/faure-gabriel-urbain-0）"
+  },
+  {
+   "city": "レンヌ",
+   "country": "フランス",
+   "detail": "サン＝ソヴール教会のオルガン奏者",
+   "start": "1866",
+   "end": "1870",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/faure-gabriel-urbain-0",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Fauré, Gabriel (-Urbain)」（encyclopedia.com 収録）",
+   "unverified": false,
+   "note": "Encyclopedia of World Biography は「1年以内にパリへ戻る」と書き、食い違う（https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/gabriel-urbain-faure）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1870年普仏戦争の直前に帰り、軽歩兵に志願。ノートル＝ダム・ド・クリニャンクール（1870）、サン＝トノレ・デロー（1871）、サン＝シュルピス（1871〜1874）、マドレーヌ（1874〜1905）の各教会。1896年パリ音楽院の作曲の教授、1905〜1920年院長。パリで死去",
+   "start": "1870",
+   "end": "1924-11-04",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/faure-gabriel-urbain-0",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Fauré, Gabriel (-Urbain)」（encyclopedia.com 収録）",
+   "unverified": false,
+   "note": "没年月日・没地は BnF と Baker's"
+  }
+ ],
+ "notes": [
+  "1871年のパリ・コミューン期のスイス滞在、晩年の夏の作曲のための滞在（スイス、アヌシーなど）は手がかりのみで、出典で期間を確かめられず行にしていない。",
+  "日本大百科全書は「ドイツなどへの外国旅行のほかには波瀾もない」と書く（期間の記載なし）。",
+  "レンヌ在任の終わりが出典で食い違う（Baker's 1870、Encyclopedia of World Biography『1年以内』）。"
+ ]
+}

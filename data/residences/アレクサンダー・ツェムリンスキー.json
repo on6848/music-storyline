@@ -1,0 +1,72 @@
+{
+ "name": "アレクサンダー・ツェムリンスキー",
+ "born": "1871-10-14",
+ "died": "1942-03-15",
+ "stays": [
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "生地。ウィーン楽友協会音楽院（1884〜1892）、カール劇場、アン・デア・ウィーン劇場、フォルクスオーパー、宮廷歌劇場の指揮者。当時はオーストリア＝ハンガリー",
+   "start": "1871-10-14",
+   "end": "1911",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz115259.html",
+   "source_title": "Neue Deutsche Biographie「Zemlinsky, Alexander von」（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB：1911年秋にプラハへ"
+  },
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "新ドイツ劇場の第1楽長。1920年からドイツ音楽アカデミーも率いる。当時はオーストリア＝ハンガリー、1918年からチェコスロヴァキア",
+   "start": "1911",
+   "end": "1927",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz115259.html",
+   "source_title": "Neue Deutsche Biographie「Zemlinsky, Alexander von」（Deutsche Biographie）",
+   "unverified": false,
+   "note": "Musiklexikon「1911–27」"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "クロル歌劇場の第1楽長（〜1931）、ベルリン高等音楽学校で教える",
+   "start": "1927",
+   "end": "1933",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz115259.html",
+   "source_title": "Neue Deutsche Biographie「Zemlinsky, Alexander von」（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB：ナチスの政権掌握で1933年にウィーンへ戻る"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "",
+   "start": "1933",
+   "end": "1938",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_Z/Zemlinsky_Alexander.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Zemlinsky, Alexander」",
+   "unverified": false,
+   "note": "Musiklexikon「1933 … nach Wien, 1938 über Prag in die USA」"
+  },
+  {
+   "city": "ニューヨーク",
+   "country": "アメリカ",
+   "detail": "1938年12月に到着。没地はニューヨーク州ラーチモント",
+   "start": "1938-12",
+   "end": "1942-03-15",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz115259.html",
+   "source_title": "Neue Deutsche Biographie「Zemlinsky, Alexander von」（Deutsche Biographie）",
+   "unverified": true,
+   "note": "NDB：プラハ・ロッテルダムを経て1938年12月にニューヨーク。ラーチモント（ニューヨーク市外の独立した村）へ移った年は未確認のため、1行にまとめた"
+  }
+ ],
+ "notes": [
+  "1938年のプラハ・ロッテルダム経由の移動は1か月未満のため行にしない",
+  "ラーチモントへの転居年は未確認",
+  "20世紀西洋人名事典（コトバンク）は米国亡命を「’34年」とするが、NDB・Musiklexikon・ブリタニカ小項目は1938年で、1938年を採る"
+ ]
+}

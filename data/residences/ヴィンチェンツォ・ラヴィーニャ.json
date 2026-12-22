@@ -1,0 +1,46 @@
+{
+ "name": "ヴィンチェンツォ・ラヴィーニャ",
+ "born": "1776-02-21",
+ "died": "1836-09-14",
+ "stays": [
+  {
+   "city": "アルタムーラ",
+   "country": "イタリア",
+   "detail": "生地",
+   "start": "1776-02-21",
+   "end": "1790",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/vincenzo-lavigna_(Dizionario-Biografico)/",
+   "source_title": "Antonio Rostagno「LAVIGNA, Vincenzo」Dizionario Biografico degli Italiani 第64巻（2005）（Treccani）",
+   "unverified": false,
+   "note": "当時はナポリ王国。"
+  },
+  {
+   "city": "ナポリ",
+   "country": "イタリア",
+   "detail": "サンタ・マリア・ディ・ロレート音楽院でフェナローリとヴァレンテに学ぶ。1799年に修了",
+   "start": "1790",
+   "end": "1801",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/vincenzo-lavigna_(Dizionario-Biografico)/",
+   "source_title": "Antonio Rostagno「LAVIGNA, Vincenzo」Dizionario Biografico degli Italiani 第64巻（2005）（Treccani）",
+   "unverified": false,
+   "note": "「1801年の末に」ミラノへ移る（パイジエッロのパリ行きに同行したらしいと出典は書く）。"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "スカラ座のマエストロ・アル・チェンバロ（1802年末〜1832年）、ミラノ音楽院のソルフェージュ教授（1823〜1833年）",
+   "start": "1801",
+   "end": "1836-09-14",
+   "kind": "居住",
+   "url": "https://www.treccani.it/enciclopedia/vincenzo-lavigna_(Dizionario-Biografico)/",
+   "source_title": "Antonio Rostagno「LAVIGNA, Vincenzo」Dizionario Biografico degli Italiani 第64巻（2005）（Treccani）",
+   "unverified": false,
+   "note": "1836年9月14日にミラノで没。トリノ（1806年・1809年）、フェラーラ、ヴェネツィアでの上演の滞在期間は書かれていない。当時はイタリア共和国・イタリア王国、1815年からオーストリア領ロンバルド＝ヴェネト王国。"
+  }
+ ],
+ "notes": [
+  "ミラノでの住所は出典に書かれていない。"
+ ]
+}

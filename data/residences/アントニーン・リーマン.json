@@ -1,0 +1,23 @@
+{
+ "name": "アントニーン・リーマン",
+ "born": "1808",
+ "died": "1879-01-22",
+ "stays": [
+  {
+   "city": "ズロニツェ",
+   "country": "チェコ",
+   "detail": "オルガニストの家（varhaníkovna）に住み、ピアノを教える。カントル。当時オーストリア帝国ボヘミア",
+   "start": "1853",
+   "end": "1879-01-22",
+   "kind": "居住",
+   "url": "https://www.antonin-dvorak.cz/en/life/places/zlonice/",
+   "source_title": "Antonín Dvořák（Akademie klasické hudby）「Zlonice」",
+   "unverified": true,
+   "note": "ズロニツェでドヴォルザークを教えた1853年を開始に置いた。それ以前の居住の開始は出典になし。没日 1879-01-22 は同ページで確認、没地の記載はない"
+  }
+ ],
+ "notes": [
+  "生年 1808 は Akademie klasické hudby の人名索引（https://www.antonin-dvorak.cz/en/index-of-names/liehmann-antonin-1808-1879/）の年のみ。生年月日・生地は出典で確かめられなかった",
+  "調べた出典：antonin-dvorak.cz（人名索引・Zlonice）、チェコ国立博物館（antonindvorak.nm.cz）の伝記。Český hudební slovník の項目は開けなかった"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "name": "ニコラ・ポルポラ",
+ "born": "1686-08-17",
+ "died": "1768-03-03",
+ "stays": [
+  {
+   "city": "ナポリ",
+   "country": "イタリア",
+   "detail": "生地。ポーヴェリ・ディ・ジェズ・クリスト音楽院で学ぶ。1711年ヘッセン＝ダルムシュタット公の楽長、1715〜1722年サントノフリオ音楽院のマエストロ",
+   "start": "1686-08-17",
+   "end": "1726",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_P/Porpora_Nicola.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Porpora, Nicola Antonio」（E. Th. Hilscher、ÖAW）",
+   "unverified": true,
+   "note": "ÖML：生1686-08-17ナポリ。1722年にナポリを離れドイツ・オーストリアの宮廷で職を求め、1725〜33年はナポリとローマの劇場で活動。Universalis：1720年からローマ・ミラノ・トリノの劇場の委嘱、1725年に短くウィーン。1722〜1726年の居所は出典で確定できない"
+  },
+  {
+   "city": "ヴェネツィア",
+   "country": "イタリア",
+   "detail": "インクラービリ養育院で教える",
+   "start": "1726",
+   "end": "1733",
+   "kind": "居住",
+   "url": "https://www.universalis.fr/encyclopedie/nicola-antonio-giacinto-porpora/",
+   "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
+   "unverified": false,
+   "note": "Universalis：『de 1726 à 1733, à Venise, à l'Ospedale degli Incurabili』"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "貴族オペラ（Opera of the Nobility）の作曲家。ヘンデルの歌劇団と競合",
+   "start": "1733",
+   "end": "1736",
+   "kind": "居住",
+   "url": "https://www.universalis.fr/encyclopedie/nicola-antonio-giacinto-porpora/",
+   "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
+   "unverified": false,
+   "note": "Universalis：1736年秋にイギリスを去る。ÖML も1733–36"
+  },
+  {
+   "city": "ヴェネツィア",
+   "country": "イタリア",
+   "detail": "インクラービリ養育院の旧職に復帰",
+   "start": "1737",
+   "end": "1738",
+   "kind": "居住",
+   "url": "https://www.universalis.fr/encyclopedie/nicola-antonio-giacinto-porpora/",
+   "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
+   "unverified": false,
+   "note": "Universalis：『Du printemps de 1737 à l'automne de 1738』。1736年秋〜1737年春の居所は出典になし"
+  },
+  {
+   "city": "ナポリ",
+   "country": "イタリア",
+   "detail": "サンタ・マリア・ディ・ロレート音楽院の楽長",
+   "start": "1738",
+   "end": "1741-10-06",
+   "kind": "居住",
+   "url": "https://www.universalis.fr/encyclopedie/nicola-antonio-giacinto-porpora/",
+   "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
+   "unverified": true,
+   "note": "Universalis：1738年秋の後に就任（始まりの日付なし）、『jusqu'au 6 octobre 1741』"
+  },
+  {
+   "city": "ヴェネツィア",
+   "country": "イタリア",
+   "detail": "ピエタ養育院の合唱長（1742）、のちオスペダレット",
+   "start": "1742",
+   "end": "1747",
+   "kind": "居住",
+   "url": "https://www.universalis.fr/encyclopedie/nicola-antonio-giacinto-porpora/",
+   "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
+   "unverified": false,
+   "note": "Universalis：『En 1742 ... maestro di coro à l'Ospedale della Pietà』。ÖML はピエタ就任を1741年とする"
+  },
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "ザクセン選帝侯宮廷。選帝侯妃の声楽教師、1748年楽長。ハッセと協働",
+   "start": "1747",
+   "end": "1752",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_P/Porpora_Nicola.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Porpora, Nicola Antonio」（E. Th. Hilscher、ÖAW）",
+   "unverified": false,
+   "note": "ÖML：1747–52。Universalis：1747年ヴェネツィア大使に随行しウィーン経由でドレスデン、1748年楽長。Baker's は1747〜1751年"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "メタスタージオと協働。若いハイドンを弟子・従者とする",
+   "start": "1752",
+   "end": "1760",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_P/Porpora_Nicola.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Porpora, Nicola Antonio」（E. Th. Hilscher、ÖAW）",
+   "unverified": true,
+   "note": "ÖML：1752年ウィーンへ、1761年に職を辞しナポリへ。Universalis：『Il rentre à Naples au printemps de 1760』。Baker's（Encyclopedia.com）はウィーン移住1751年、ナポリ帰還1758年。終わりの年は出典で食い違う"
+  },
+  {
+   "city": "ナポリ",
+   "country": "イタリア",
+   "detail": "晩年。困窮のうちに没",
+   "start": "1760",
+   "end": "1768-03-03",
+   "kind": "居住",
+   "url": "https://www.universalis.fr/encyclopedie/nicola-antonio-giacinto-porpora/",
+   "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
+   "unverified": true,
+   "note": "Universalis：1760年春に帰郷、1768-03-03ナポリで没（ÖML も同日）。帰郷年は ÖML で1761、Baker's で1758"
+  }
+ ],
+ "notes": [
+  "生日：ÖML 1686-08-17、Grove 初版（A Dictionary of Music and Musicians, vol. 3, F. A. Marshall、https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Porpora,_Niccola）は8月19日",
+  "没年：ÖML・Universalis・Baker's は1768-03-03、Grove 初版は1767（Villarosa の説）",
+  "居所の年は出典ごとに大きく食い違う（Grove 初版は1725ウィーン、1728ドレスデン、1729〜1736ロンドン、1745ごろウィーンとする）。ÖML と Universalis を主に使った",
+  "ハイドンの ADB は、ポルポラがハイドンを夏の数か月マンナースドルフへ連れて行ったと書くが年がなく、行にしていない"
+ ]
+}

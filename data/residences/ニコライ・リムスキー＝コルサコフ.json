@@ -1,0 +1,96 @@
+{
+ "name": "ニコライ・リムスキー＝コルサコフ",
+ "born": "1844-03-18",
+ "died": "1908-06-21",
+ "stays": [
+  {
+   "city": "チフビン",
+   "country": "ロシア",
+   "detail": "生地（ノヴゴロド県、現レニングラード州）",
+   "start": "1844-03-18",
+   "end": "1856",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%82%8A%E3%82%80%E3%81%99%E3%81%8D%E3%83%BC%E3%81%93%E3%82%8B%E3%81%95%E3%81%93%E3%81%B5-3175268",
+   "source_title": "日本大百科全書（ニッポニカ）・改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典「リムスキーコルサコフ」（コトバンク）",
+   "unverified": false,
+   "note": "12歳で海軍士官学校へ（ニッポニカ）"
+  },
+  {
+   "city": "サンクトペテルブルク",
+   "country": "ロシア",
+   "detail": "海軍士官学校（1862年まで6年間）。1861年からバラキレフに学ぶ",
+   "start": "1856",
+   "end": "1862",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%82%8A%E3%82%80%E3%81%99%E3%81%8D%E3%83%BC%E3%81%93%E3%82%8B%E3%81%95%E3%81%93%E3%81%B5-3175268",
+   "source_title": "日本大百科全書（ニッポニカ）・改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典「リムスキーコルサコフ」（コトバンク）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "クロンシュタット",
+   "country": "ロシア",
+   "detail": "世界周航に出る練習艦アルマーズの艤装に付いて夏を過ごす",
+   "start": "1862",
+   "end": "1862",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/imslp-musical-life-rimsky-korsakov-nikolay",
+   "source_title": "N.-A. Rimsky-Korsakov, Ma vie musicale（M. Halpérine-Kaminsky 編訳, Pierre Lafitte, Paris, 1914; Internet Archive）",
+   "unverified": true,
+   "note": "「夏」のみ。月の記載なし"
+  },
+  {
+   "city": "航海",
+   "country": "",
+   "detail": "練習艦アルマーズで世界周航",
+   "start": "1862",
+   "end": "1865-09",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/imslp-musical-life-rimsky-korsakov-nikolay",
+   "source_title": "N.-A. Rimsky-Korsakov, Ma vie musicale（M. Halpérine-Kaminsky 編訳, Pierre Lafitte, Paris, 1914; Internet Archive）",
+   "unverified": false,
+   "note": "1865年9月の練習艦の解役でペテルブルク配属"
+  },
+  {
+   "city": "サンクトペテルブルク",
+   "country": "ロシア",
+   "detail": "1871年から音楽院教授。夏は郊外の領地で過ごす",
+   "start": "1865-09",
+   "end": "1908",
+   "kind": "居住",
+   "url": "https://archive.org/details/imslp-musical-life-rimsky-korsakov-nikolay",
+   "source_title": "N.-A. Rimsky-Korsakov, Ma vie musicale（M. Halpérine-Kaminsky 編訳, Pierre Lafitte, Paris, 1914; Internet Archive）",
+   "unverified": false,
+   "note": "終わりは1908年の夏（リュベンスクで死去）"
+  },
+  {
+   "city": "ヴェチャシャ",
+   "country": "ロシア",
+   "detail": "1905年の夏",
+   "start": "1905",
+   "end": "1905",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/imslp-musical-life-rimsky-korsakov-nikolay",
+   "source_title": "N.-A. Rimsky-Korsakov, Ma vie musicale（M. Halpérine-Kaminsky 編訳, Pierre Lafitte, Paris, 1914; Internet Archive）",
+   "unverified": true,
+   "note": "期間は「夏」のみ。他の年の夏の滞在地は書いていない"
+  },
+  {
+   "city": "リュベンスク",
+   "country": "ロシア",
+   "detail": "ルガ近郊の領地。1908-06-21 死去",
+   "start": "1908",
+   "end": "1908-06-21",
+   "kind": "旅行・滞在",
+   "url": "https://en.tchaikovsky-research.net/pages/Nikolay_Rimsky-Korsakov",
+   "source_title": "Tchaikovsky Research「Nikolay Rimsky-Korsakov」",
+   "unverified": true,
+   "note": "到着の月は出典になし"
+  }
+ ],
+ "notes": [
+  "生没日はグレゴリオ暦（ユリウス暦では1844-03-06、1908-06-08）",
+  "毎夏の別荘（ヴェチャシャなど）の滞在は、年を確かめられた1905年のみ書いた",
+  "Ma vie musicale は原著（Летопись моей музыкальной жизни）の仏訳・抄訳"
+ ]
+}

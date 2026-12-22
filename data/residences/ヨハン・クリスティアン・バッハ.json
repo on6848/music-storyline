@@ -1,0 +1,60 @@
+{
+ "name": "ヨハン・クリスティアン・バッハ",
+ "born": "1735-09-05",
+ "died": "1782-01-01",
+ "stays": [
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "生地。父 J. S. バッハ（トーマス教会カントル）の家で育ち、父から最初の音楽教育を受ける",
+   "start": "1735-09-05",
+   "end": "1750",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz1713.html",
+   "source_title": "Deutsche Biographie「Bach, Johann Christian」（NDB 1巻 1953、W. Gurlitt／ADB 1巻 1875、C. F. Pohl）",
+   "unverified": false,
+   "note": "NDB：『* 5.9.1735 Leipzig』『den ersten Musikunterricht unter der Obhut seines Vaters』。ADB は『im Sept. 1735』。終わりは父の死（1750-07-28、residences/バッハ.json）の後にベルリンへ移ったという NDB・ADB の記述から置いた年"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "兄 C. P. E. バッハの家に移り、兄に鍵盤楽器と作曲を学ぶ（当時はプロイセン王国）",
+   "start": "1750",
+   "end": "1754",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz1713.html",
+   "source_title": "Deutsche Biographie「Bach, Johann Christian」（NDB 1巻 1953、W. Gurlitt／ADB 1巻 1875、C. F. Pohl）",
+   "unverified": false,
+   "note": "NDB・ADB とも『父の死後、兄のもとへ』とし、移った年は書かない（父の死は1750年）。終わりは ADB の『im J. 1754, Italien zu besuchen』。NDB は『1756年のイタリア旅行中にミラノのリッタ伯から奨学金』と書き、イタリアへ移った年が1754と1756で食い違う"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "リッタ伯の庇護。奨学金でボローニャのマルティーニ神父に学ぶ。カトリックに改宗し、1760年からミラノ大聖堂のオルガン奏者（当時はオーストリア領ミラノ公国）",
+   "start": "1754",
+   "end": "1762",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz1713.html",
+   "source_title": "Deutsche Biographie「Bach, Johann Christian」（NDB 1巻 1953、W. Gurlitt／ADB 1巻 1875、C. F. Pohl）",
+   "unverified": true,
+   "note": "1754年はイタリアへ入った年（ADB、百科事典マイペディア『1754年からイタリアに住み』）で、ミラノに住み始めた年は出典で未確認。NDB はリッタ伯の奨学金を1756年、大聖堂オルガン奏者を1760年とする。日本大百科全書は『1756年ミラノに移り、ボローニャでマルティーニに師事』。ボローニャに滞在した期間は確かめた出典で未確認"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "キングズ劇場のオペラ作曲家、王妃シャーロットの音楽教師、アーベルとバッハ＝アーベル演奏会を主宰（1765年1月23日から）。没地",
+   "start": "1762",
+   "end": "1782-01-01",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz1713.html",
+   "source_title": "Deutsche Biographie「Bach, Johann Christian」（NDB 1巻 1953、W. Gurlitt／ADB 1巻 1875、C. F. Pohl）",
+   "unverified": false,
+   "note": "ADB：『kam B. im Herbst 1762 in London an』（秋の到着で月は書かない）。NDB：『† 1.1.1782 London』"
+  }
+ ],
+ "notes": [
+  "1772年にマンハイム宮廷劇場で『テミストクレ』が作曲者の立ち会いのもとで上演された（NDB）が、滞在の期間は出典になく行にしない。",
+  "1778年8月にパリ近郊サン＝ジェルマン＝アン＝レーでモーツァルトと再会（モーツァルトの1778-08-27の手紙『この2週間ここにいる』、Wallace 訳）。1779年12月14日にパリで『ゴールのアマディス』初演（ADB）。どちらも1か月以上の滞在かは出典で確かめられず、行にしない。",
+  "生没：NDB は1735-09-05 ライプツィヒ生、1782-01-01 ロンドン没。ADB は1735年9月生とし日を書かない。"
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "source": "Pantheon（https://pantheon.world/、api.pantheon.world の person_ranks）",
+ "fetched": "2026-12-22",
+ "people": {
+  "バッハ": {
+   "name": "Johann Sebastian Bach",
+   "slug": "Johann_Sebastian_Bach",
+   "hpi": 92.781625,
+   "l": 217,
+   "occupation": "COMPOSER",
+   "birthyear": 1685
+  },
+  "ヘンデル": {
+   "name": "George Frideric Handel",
+   "slug": "George_Frideric_Handel",
+   "hpi": 88.946267,
+   "l": 135,
+   "occupation": "COMPOSER",
+   "birthyear": 1685
+  },
+  "ハイドン": {
+   "name": "Joseph Haydn",
+   "slug": "Joseph_Haydn",
+   "hpi": 88.300946,
+   "l": 130,
+   "occupation": "COMPOSER",
+   "birthyear": 1732
+  },
+  "モーツァルト": {
+   "name": "Wolfgang Amadeus Mozart",
+   "slug": "Wolfgang_Amadeus_Mozart",
+   "hpi": 95.366832,
+   "l": 222,
+   "occupation": "COMPOSER",
+   "birthyear": 1756
+  },
+  "ベートーヴェン": {
+   "name": "Ludwig van Beethoven",
+   "slug": "Ludwig_van_Beethoven",
+   "hpi": 96.8901,
+   "l": 210,
+   "occupation": "COMPOSER",
+   "birthyear": 1770
+  },
+  "シューベルト": {
+   "name": "Franz Schubert",
+   "slug": "Franz_Schubert",
+   "hpi": 87.804734,
+   "l": 137,
+   "occupation": "COMPOSER",
+   "birthyear": 1797
+  },
+  "ベルリオーズ": {
+   "name": "Hector Berlioz",
+   "slug": "Hector_Berlioz",
+   "hpi": 83.083411,
+   "l": 108,
+   "occupation": "COMPOSER",
+   "birthyear": 1803
+  },
+  "メンデルスゾーン": {
+   "name": "Felix Mendelssohn",
+   "slug": "Felix_Mendelssohn",
+   "hpi": 83.514418,
+   "l": 103,
+   "occupation": "COMPOSER",
+   "birthyear": 1809
+  },
+  "ショパン": {
+   "name": "Frédéric Chopin",
+   "slug": "Frédéric_Chopin",
+   "hpi": 92.475538,
+   "l": 163,
+   "occupation": "COMPOSER",
+   "birthyear": 1810
+  },
+  "シューマン": {
+   "name": "Robert Schumann",
+   "slug": "Robert_Schumann",
+   "hpi": 84.49832,
+   "l": 102,
+   "occupation": "COMPOSER",
+   "birthyear": 1810
+  },
+  "リスト": {
+   "name": "Franz Liszt",
+   "slug": "Franz_Liszt",
+   "hpi": 84.985829,
+   "l": 101,
+   "occupation": "MUSICIAN",
+   "birthyear": 1811
+  },
+  "ワーグナー": {
+   "name": "Richard Wagner",
+   "slug": "Richard_Wagner",
+   "hpi": 88.149684,
+   "l": 158,
+   "occupation": "COMPOSER",
+   "birthyear": 1813
+  },
+  "ヴェルディ": {
+   "name": "Giuseppe Verdi",
+   "slug": "Giuseppe_Verdi",
+   "hpi": 89.275173,
+   "l": 147,
+   "occupation": "COMPOSER",
+   "birthyear": 1813
+  },
+  "クララ・シューマン": {
+   "name": "Clara Schumann",
+   "slug": "Clara_Schumann",
+   "hpi": 80.481636,
+   "l": 73,
+   "occupation": "MUSICIAN",
+   "birthyear": 1819
+  },
+  "ブラームス": {
+   "name": "Johannes Brahms",
+   "slug": "Johannes_Brahms",
+   "hpi": 85.794407,
+   "l": 129,
+   "occupation": "COMPOSER",
+   "birthyear": 1833
+  },
+  "チャイコフスキー": {
+   "name": "Pyotr Ilyich Tchaikovsky",
+   "slug": "Pyotr_Ilyich_Tchaikovsky",
+   "hpi": 89.387958,
+   "l": 155,
+   "occupation": "COMPOSER",
+   "birthyear": 1840
+  },
+  "ドヴォルザーク": {
+   "name": "Antonín Dvořák",
+   "slug": "Antonín_Dvořák",
+   "hpi": 85.642003,
+   "l": 128,
+   "occupation": "COMPOSER",
+   "birthyear": 1841
+  },
+  "マーラー": {
+   "name": "Gustav Mahler",
+   "slug": "Gustav_Mahler",
+   "hpi": 87.33796,
+   "l": 122,
+   "occupation": "COMPOSER",
+   "birthyear": 1860
+  },
+  "ドビュッシー": {
+   "name": "Claude Debussy",
+   "slug": "Claude_Debussy",
+   "hpi": 82.989622,
+   "l": 101,
+   "occupation": "COMPOSER",
+   "birthyear": 1862
+  },
+  "リヒャルト・シュトラウス": {
+   "name": "Richard Strauss",
+   "slug": "Richard_Strauss",
+   "hpi": 80.876849,
+   "l": 78,
+   "occupation": "COMPOSER",
+   "birthyear": 1864
+  },
+  "シェーンベルク": {
+   "name": "Arnold Schoenberg",
+   "slug": "Arnold_Schoenberg",
+   "hpi": 79.609397,
+   "l": 73,
+   "occupation": "COMPOSER",
+   "birthyear": 1874
+  },
+  "ラヴェル": {
+   "name": "Maurice Ravel",
+   "slug": "Maurice_Ravel",
+   "hpi": 83.162434,
+   "l": 88,
+   "occupation": "COMPOSER",
+   "birthyear": 1875
+  },
+  "ストラヴィンスキー": {
+   "name": "Igor Stravinsky",
+   "slug": "Igor_Stravinsky",
+   "hpi": 87.341769,
+   "l": 133,
+   "occupation": "COMPOSER",
+   "birthyear": 1882
+  },
+  "ヨハン・クリストフ・バッハ": {
+   "name": "Johann Christoph Bach",
+   "slug": "Johann_Christoph_Bach_(organist_at_Ohrdruf)",
+   "hpi": 68.09578,
+   "l": 26,
+   "occupation": "COMPOSER",
+   "birthyear": 1671
+  },
+  "フリードリヒ・ヴィルヘルム・ツァハウ": {
+   "name": "Friedrich Wilhelm Zachow",
+   "slug": "Friedrich_Wilhelm_Zachow",
+   "hpi": 61.592175,
+   "l": 20,
+   "occupation": "COMPOSER",
+   "birthyear": 1663
+  },
+  "ヨハン・マティアス・フランク": null,
+  "ゲオルク・フォン・ロイター": null,
+  "ニコラ・ポルポラ": {
+   "name": "Nicola Porpora",
+   "slug": "Nicola_Porpora",
+   "hpi": 72.248329,
+   "l": 32,
+   "occupation": "COMPOSER",
+   "birthyear": 1686
+  },
+  "レオポルト・モーツァルト": {
+   "name": "Leopold Mozart",
+   "slug": "Leopold_Mozart",
+   "hpi": 77.157274,
+   "l": 63,
+   "occupation": "MUSICIAN",
+   "birthyear": 1719
+  },
+  "ヨハン・クリスティアン・バッハ": {
+   "name": "Johann Christian Bach",
+   "slug": "Johann_Christian_Bach",
+   "hpi": 77.06824,
+   "l": 64,
+   "occupation": "COMPOSER",
+   "birthyear": 1735
+  },
+  "ジョヴァンニ・バッティスタ・マルティーニ": {
+   "name": "Giovanni Battista Martini",
+   "slug": "Giovanni_Battista_Martini",
+   "hpi": 68.530779,
+   "l": 29,
+   "occupation": "MUSICIAN",
+   "birthyear": 1706
+  },
+  "ヨハン・ヴァン・ベートーヴェン": {
+   "name": "Johann van Beethoven",
+   "slug": "Johann_van_Beethoven",
+   "hpi": 66.704269,
+   "l": 23,
+   "occupation": "COMPOSER",
+   "birthyear": 1740
+  },
+  "クリスティアン・ゴットロープ・ネーフェ": {
+   "name": "Christian Gottlob Neefe",
+   "slug": "Christian_Gottlob_Neefe",
+   "hpi": 65.687434,
+   "l": 26,
+   "occupation": "COMPOSER",
+   "birthyear": 1748
+  },
+  "ヨハン・シェンク": null,
+  "ヨハン・ゲオルク・アルブレヒツベルガー": {
+   "name": "Johann Georg Albrechtsberger",
+   "slug": "Johann_Georg_Albrechtsberger",
+   "hpi": 69.188783,
+   "l": 29,
+   "occupation": "COMPOSER",
+   "birthyear": 1736
+  },
+  "アントニオ・サリエリ": {
+   "name": "Antonio Salieri",
+   "slug": "Antonio_Salieri",
+   "hpi": 80.232546,
+   "l": 66,
+   "occupation": "COMPOSER",
+   "birthyear": 1750
+  },
+  "ミヒャエル・ホルツァー": null,
+  "ジャン＝フランソワ・ル・シュール": {
+   "name": "Jean-François Le Sueur",
+   "slug": "Jean-François_Le_Sueur",
+   "hpi": 65.904212,
+   "l": 25,
+   "occupation": "COMPOSER",
+   "birthyear": 1760
+  },
+  "アントン・ライヒャ": {
+   "name": "Anton Reicha",
+   "slug": "Anton_Reicha",
+   "hpi": 67.873725,
+   "l": 32,
+   "occupation": "COMPOSER",
+   "birthyear": 1770
+  },
+  "カール・フリードリヒ・ツェルター": {
+   "name": "Carl Friedrich Zelter",
+   "slug": "Carl_Friedrich_Zelter",
+   "hpi": 64.844137,
+   "l": 28,
+   "occupation": "COMPOSER",
+   "birthyear": 1758
+  },
+  "ヴォイチェフ・ジヴニー": {
+   "name": "Wojciech Żywny",
+   "slug": "Wojciech_Żywny",
+   "hpi": 63.241125,
+   "l": 20,
+   "occupation": "MUSICIAN",
+   "birthyear": 1756
+  },
+  "ユゼフ・エルスネル": {
+   "name": "Józef Elsner",
+   "slug": "Józef_Elsner",
+   "hpi": 65.456223,
+   "l": 27,
+   "occupation": "COMPOSER",
+   "birthyear": 1769
+  },
+  "フリードリヒ・ヴィーク": {
+   "name": "Friedrich Wieck",
+   "slug": "Friedrich_Wieck",
+   "hpi": 63.581102,
+   "l": 22,
+   "occupation": "COMPOSER",
+   "birthyear": 1785
+  },
+  "アダム・リスト": null,
+  "カール・ツェルニー": {
+   "name": "Carl Czerny",
+   "slug": "Carl_Czerny",
+   "hpi": 75.651277,
+   "l": 48,
+   "occupation": "COMPOSER",
+   "birthyear": 1791
+  },
+  "ハインリヒ・ドルン": null,
+  "テオドール・ヴァインリヒ": null,
+  "フェルディナンド・プロヴェージ": null,
+  "ヴィンチェンツォ・ラヴィーニャ": null,
+  "オットー・コッセル": null,
+  "エドゥアルト・マルクスゼン": null,
+  "ルドルフ・キュンディンガー": null,
+  "イグナーツ・モシェレス": {
+   "name": "Ignaz Moscheles",
+   "slug": "Ignaz_Moscheles",
+   "hpi": 65.067796,
+   "l": 29,
+   "occupation": "COMPOSER",
+   "birthyear": 1794
+  },
+  "アントン・ルビンシテイン": {
+   "name": "Anton Rubinstein",
+   "slug": "Anton_Rubinstein",
+   "hpi": 73.234724,
+   "l": 49,
+   "occupation": "COMPOSER",
+   "birthyear": 1829
+  },
+  "アントニーン・リーマン": null,
+  "ユリウス・エプシュタイン": null,
+  "ローベルト・フックス": {
+   "name": "Robert Fuchs",
+   "slug": "Robert_Fuchs_(composer)",
+   "hpi": 63.816631,
+   "l": 21,
+   "occupation": "COMPOSER",
+   "birthyear": 1847
+  },
+  "アントン・ブルックナー": {
+   "name": "Anton Bruckner",
+   "slug": "Anton_Bruckner",
+   "hpi": 79.850868,
+   "l": 80,
+   "occupation": "COMPOSER",
+   "birthyear": 1824
+  },
+  "モテ・ド・フルールヴィル夫人": null,
+  "アントワーヌ・フランソワ・マルモンテル": {
+   "name": "Antoine François Marmontel",
+   "slug": "Antoine_François_Marmontel",
+   "hpi": 62.353597,
+   "l": 20,
+   "occupation": "COMPOSER",
+   "birthyear": 1816
+  },
+  "アルベール・ラヴィニャック": null,
+  "エルネスト・ギロー": {
+   "name": "Ernest Guiraud",
+   "slug": "Ernest_Guiraud",
+   "hpi": 62.571791,
+   "l": 23,
+   "occupation": "COMPOSER",
+   "birthyear": 1837
+  },
+  "フリードリヒ・ヴィルヘルム・マイヤー": null,
+  "ガブリエル・フォーレ": {
+   "name": "Gabriel Fauré",
+   "slug": "Gabriel_Fauré",
+   "hpi": 78.200954,
+   "l": 61,
+   "occupation": "COMPOSER",
+   "birthyear": 1845
+  },
+  "アンドレ・ジェダルジュ": {
+   "name": "André Gedalge",
+   "slug": "André_Gedalge",
+   "hpi": 59.382412,
+   "l": 17,
+   "occupation": "COMPOSER",
+   "birthyear": 1856
+  },
+  "ニコライ・リムスキー＝コルサコフ": {
+   "name": "Nikolai Rimsky-Korsakov",
+   "slug": "Nikolai_Rimsky-Korsakov",
+   "hpi": 80.32174,
+   "l": 81,
+   "occupation": "COMPOSER",
+   "birthyear": 1844
+  },
+  "ヨーゼフ・ヨアヒム": {
+   "name": "Joseph Joachim",
+   "slug": "Joseph_Joachim",
+   "hpi": 69.465369,
+   "l": 35,
+   "occupation": "MUSICIAN",
+   "birthyear": 1831
+  },
+  "エドゥアルト・レメーニ": null,
+  "アルベルト・ディートリヒ": null,
+  "アドルフ・ブロツキー": null,
+  "エドヴァルド・グリーグ": {
+   "name": "Edvard Grieg",
+   "slug": "Edvard_Grieg",
+   "hpi": 83.476051,
+   "l": 98,
+   "occupation": "COMPOSER",
+   "birthyear": 1843
+  },
+  "モーリス・シュレザンジェ": null,
+  "フェルディナント・ヒラー": {
+   "name": "Ferdinand Hiller",
+   "slug": "Ferdinand_Hiller",
+   "hpi": 64.943395,
+   "l": 27,
+   "occupation": "COMPOSER",
+   "birthyear": 1811
+  },
+  "アントン・シンドラー": {
+   "name": "Anton Schindler",
+   "slug": "Anton_Schindler",
+   "hpi": 61.099181,
+   "l": 17,
+   "occupation": "COMPOSER",
+   "birthyear": 1795
+  },
+  "ジャコモ・プッチーニ": {
+   "name": "Giacomo Puccini",
+   "slug": "Giacomo_Puccini",
+   "hpi": 85.721828,
+   "l": 123,
+   "occupation": "COMPOSER",
+   "birthyear": 1858
+  },
+  "アルバン・ベルク": {
+   "name": "Alban Berg",
+   "slug": "Alban_Berg",
+   "hpi": 76.263155,
+   "l": 55,
+   "occupation": "COMPOSER",
+   "birthyear": 1885
+  },
+  "セルゲイ・ディアギレフ": {
+   "name": "Sergei Diaghilev",
+   "slug": "Sergei_Diaghilev",
+   "hpi": 71.684016,
+   "l": 45,
+   "occupation": "BUSINESSPERSON",
+   "birthyear": 1872
+  },
+  "アレクサンダー・ツェムリンスキー": {
+   "name": "Alexander von Zemlinsky",
+   "slug": "Alexander_von_Zemlinsky",
+   "hpi": 68.556427,
+   "l": 33,
+   "occupation": "COMPOSER",
+   "birthyear": 1871
+  }
+ }
+}

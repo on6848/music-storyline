@@ -1,0 +1,24 @@
+{
+ "name": "ヨハン・マティアス・フランク",
+ "born": "1708",
+ "died": "1783",
+ "stays": [
+  {
+   "city": "ハインブルク",
+   "country": "オーストリア",
+   "detail": "学校長・聖歌隊指揮者（Chorregent）。1737〜1740年に遠縁のハイドンを家に預かり教える",
+   "start": "1732",
+   "end": "1783",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_H/Hainburg.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Hainburg」（ÖAW）",
+   "unverified": false,
+   "note": "ÖML：J. M. Franck は学校長・聖歌隊指揮者『(1732–83)』。没地は出典に明記なし（1783年まで在職）。当時はオーストリア大公国（下オーストリア）"
+  }
+ ],
+ "notes": [
+  "生没年は NDB『Haydn, Joseph』の『Franck, Johann Matthias (1708–83)』による（https://www.deutsche-biographie.de/sfz28424.html）。生地・1708〜1732年の居住地は出典で見つからず、行を書いていない",
+  "手がかり：CERL Thesaurus は 1708-05-15〜1783-05-08 とするが、ページが開けず未確認",
+  "ÖML は Franck をハイドンの『(angeheirateten) Onkel』、NDB は『entfernten Verwandten』と書く"
+ ]
+}

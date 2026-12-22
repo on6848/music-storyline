@@ -1,0 +1,82 @@
+{
+ "name": "テオドール・ヴァインリヒ",
+ "born": "1780-07-25",
+ "died": "1842-03-07",
+ "stays": [
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "生地。司法顧問官の子",
+   "start": "1780-07-25",
+   "end": "1797",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz84843.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Weinlig, Theodor」（ADB, Robert Eitner 1896）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "大学で法学を学び1803年に試験に合格",
+   "start": "1797",
+   "end": "1803",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz84843.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Weinlig, Theodor」（ADB, Robert Eitner 1896）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "弁護士として開業しつつ叔父クリスティアン・エーレゴット・ヴァインリヒに音楽を学ぶ",
+   "start": "1803",
+   "end": "1806",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz84843.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Weinlig, Theodor」（ADB, Robert Eitner 1896）",
+   "unverified": true,
+   "note": "ドレスデンを離れた年は記載なし。1806年は Wikipedia の手がかり"
+  },
+  {
+   "city": "ボローニャ",
+   "country": "イタリア",
+   "detail": "スタニスラオ・マッテイに対位法を学び、ボローニャのフィラルモニカ協会員に選ばれる。その後さらに約2年イタリアに滞在",
+   "start": "1806",
+   "end": "1808",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz84843.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Weinlig, Theodor」（ADB, Robert Eitner 1896）",
+   "unverified": true,
+   "note": "ADB は年を書かない。年は Wikipedia の手がかり（1806年）と「約2年」から置いた値"
+  },
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "音楽教師、叔父の代理。1814年2月17日〜1817年9月22日に聖十字架教会カントル、その後ドライシヒ・ジングアカデミーを指揮",
+   "start": "1808",
+   "end": "1823-07",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz84843.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Weinlig, Theodor」（ADB, Robert Eitner 1896）",
+   "unverified": true,
+   "note": "始まりの年は置き値"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "1823年7月10日にトーマスカントルに着任し、死去まで務める",
+   "start": "1823-07-10",
+   "end": "1842-03-07",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz84843.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Weinlig, Theodor」（ADB, Robert Eitner 1896）",
+   "unverified": false,
+   "note": "任期1823〜1842年は Thomanerchor 公式も同じ（https://thomanerchor.de/en/about-the-choir/der-thomaskantor/）"
+  }
+ ],
+ "notes": [
+  "イタリア滞在の年は ADB にない（unverified）"
+ ]
+}

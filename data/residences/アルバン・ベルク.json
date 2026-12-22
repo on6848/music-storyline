@@ -1,0 +1,59 @@
+{
+ "name": "アルバン・ベルク",
+ "born": "1885-02-09",
+ "died": "1935-12-24",
+ "stays": [
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "生家：1区トゥーフラウベン8番地。1911年の結婚から没まで13区（ヒーツィング）トラウトマンスドルフガッセ27番地の借家。当時はオーストリア＝ハンガリー",
+   "start": "1885-02-09",
+   "end": "1915",
+   "kind": "居住",
+   "url": "https://austria-forum.org/af/AEIOU/Berg,_Alban",
+   "source_title": "Österreich-Lexikon AEIOU「Berg, Alban」（Austria-Forum）",
+   "unverified": false,
+   "note": "住所は AEIOU（記念銘板）と Kulturpool「From 1911 onwards, the couple lived in a rented flat at Trauttmansdorffgasse 27」"
+  },
+  {
+   "city": "ハンガリー（兵役）",
+   "country": "ハンガリー",
+   "detail": "オーストリア軍で兵役。初めハンガリーで勤務し、健康上の理由で陸軍省（ウィーン）へ移る",
+   "start": "1915",
+   "end": "1916",
+   "kind": "旅行・滞在",
+   "url": "https://austria-forum.org/af/AEIOU/Berg,_Alban",
+   "source_title": "Österreich-Lexikon AEIOU「Berg, Alban」（Austria-Forum）",
+   "unverified": true,
+   "note": "AEIOU「Von 1915 bis 1918 diente Berg in der österreichischen Armee」と、初めハンガリー、のち陸軍省と記す。ハンガリーにいた期間と町の名は未確認（終わり1916は置き値）"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "陸軍省に勤務（〜1918）。以後は作曲の個人教師。秋から春をウィーンで過ごす。トラウトマンスドルフガッセ27番地",
+   "start": "1916",
+   "end": "1935-12-24",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_B/Berg_Alban.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Berg, Alban」",
+   "unverified": false,
+   "note": "Musiklexikon：1911年から没までウィーンに住み、夏はケルンテンとシュタイアーマルクで過ごす。没地はウィーン（敗血症）"
+  },
+  {
+   "city": "シーフリング・アム・ヴェルターゼー",
+   "country": "オーストリア",
+   "detail": "アウエンの「ヴァルトハウス」（ケルンテン州）。夏の作曲の住まい。《ルル》《ヴァイオリン協奏曲》を作曲",
+   "start": "1932",
+   "end": "1935",
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_B/Berg_Alban.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Berg, Alban」",
+   "unverified": true,
+   "note": "Musiklexikon はケルンテンとシュタイアーマルクの夏の住まいを記すのみ。ヴァルトハウスの取得年1932と町名は手がかり（未確認）"
+  }
+ ],
+ "notes": [
+  "夏の滞在（シュタイアーマルク州トラハッテンの妻の実家、ケルンテン州オシアッハ湖畔の母の地所ベルクホーフ）は毎年1か月以上と考えられるが、年ごとの期間が出典で確かめられないため行にしない（Musiklexikon は夏の住まいの存在のみ記す）",
+  "兵役中のハンガリーの勤務地と期間は未確認"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "ユリウス・エプシュタイン",
+ "born": "1832-08-07",
+ "died": "1926-03-02",
+ "stays": [
+  {
+   "city": "ザグレブ",
+   "country": "クロアチア",
+   "detail": "ドイツ名アグラム。大聖堂の聖歌隊長に最初の教育を受ける。当時オーストリア帝国",
+   "start": "1832-08-07",
+   "end": "1850",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_E/Epstein_Julius.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Epstein, Familie」（Julius の項）",
+   "unverified": false,
+   "note": "生年月日・生地は Oesterreichisches Musiklexikon online と Mahler Foundation で一致。終わりはウィーン移住（1850）"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "1862年にフィガロハウス（シューラー通り8番地／ドーム小路5番地）。1926年は第3区エルツェルガッセ10番地",
+   "start": "1850",
+   "end": "1926-03-02",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_E/Epstein_Julius.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Epstein, Familie」（Julius の項）",
+   "unverified": false,
+   "note": "ÖML「Agram, dann ab 1850 Wien」。住所は Mahler Foundation。没日・没地は ÖML。Mahler Foundation は享年を93とし、訃報（1926-03-05）は94とする"
+  }
+ ],
+ "notes": [
+  "演奏旅行の長期滞在は出典に記載がない"
+ ]
+}

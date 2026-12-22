@@ -1,0 +1,166 @@
+{
+ "name": "アントン・ルビンシテイン",
+ "born": "1829-11-28",
+ "died": "1894-11-20",
+ "stays": [
+  {
+   "city": "ヴィフヴァチンツィ",
+   "country": "モルドバ",
+   "detail": "現オファティンツィ（ÖML）。ポドリア・ベッサラビア地方の村。当時ロシア帝国",
+   "start": "1829-11-28",
+   "end": "1834",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": false,
+   "note": "生年月日は新暦（旧暦 1829-11-16）。ÖML とブリタニカ国際大百科事典（コトバンク）で一致。終わりはモスクワ移住（1834、Jewish Encyclopedia）"
+  },
+  {
+   "city": "モスクワ",
+   "country": "ロシア",
+   "detail": "A. ヴィロワンにピアノを学ぶ。1839年に初の公開演奏",
+   "start": "1834",
+   "end": "1840",
+   "kind": "居住",
+   "url": "https://www.jewishencyclopedia.com/articles/12921-rubinstein-anton-grigoryevich",
+   "source_title": "Jewish Encyclopedia (1906)「Rubinstein, Anton Grigoryevich」",
+   "unverified": false,
+   "note": "Jewish Encyclopedia「1834 ... removed to Moscow」。マイペディアは「生後すぐにモスクワへ移住」と書き、年が食い違う"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "パリ（1841年にショパンを訪問、リストと知り合う）、ドイツ、オランダ、スカンディナヴィア、ロンドン（1842年にメンデルスゾーンと会う）",
+   "start": "1840",
+   "end": "1843",
+   "kind": "旅行・滞在",
+   "url": "https://www.jewishencyclopedia.com/articles/12921-rubinstein-anton-grigoryevich",
+   "source_title": "Jewish Encyclopedia (1906)「Rubinstein, Anton Grigoryevich」",
+   "unverified": false,
+   "note": "Larousse は「1840年から」、Jewish Encyclopedia は「1841年」に旅行開始と書く。都市ごとの滞在期間は出典になし。1843年にロシアへ戻る"
+  },
+  {
+   "city": "モスクワ",
+   "country": "ロシア",
+   "detail": "ロシアへの帰国",
+   "start": "1843",
+   "end": "1844",
+   "kind": "居住",
+   "url": "https://www.jewishencyclopedia.com/articles/12921-rubinstein-anton-grigoryevich",
+   "source_title": "Jewish Encyclopedia (1906)「Rubinstein, Anton Grigoryevich」",
+   "unverified": true,
+   "note": "「return to Russia in 1843」の記載のみで、都市は記載なし。手がかりとして家族の住むモスクワを置いた"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "S. デーンに作曲・理論を学ぶ。当時プロイセン王国",
+   "start": "1844",
+   "end": "1846",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": false,
+   "note": "ÖML「1844–46 studierte er in Berlin bei Siegfried Dehn」"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "ピアノ教師として暮らす（プレスブルクとも）。リストの訪問を受ける",
+   "start": "1846",
+   "end": "1848",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": false,
+   "note": "ÖML「1846–48 lebte er als Klavierlehrer in Wien und Pressburg」。Jewish Encyclopedia は1847年にベルリンへ戻ったと書く"
+  },
+  {
+   "city": "サンクトペテルブルク",
+   "country": "ロシア",
+   "detail": "エレナ・パヴロヴナ大公妃の庇護。1852年に歌劇『ドミトリー・ドンスコイ』初演",
+   "start": "1848",
+   "end": "1854",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": false,
+   "note": "ÖML・ブリタニカ国際大百科事典（コトバンク）とも1848年帰国"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "大公妃の派遣によるヨーロッパの演奏旅行。1854年ヴァイマルで歌劇『シベリアの狩人』初演",
+   "start": "1854",
+   "end": "1858",
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": false,
+   "note": "ÖML「1854 auf eine mehrjährige Konzertreise」。終わりは宮廷ピアニスト任命（1858、Jewish Encyclopedia）。都市ごとの滞在期間は出典になし"
+  },
+  {
+   "city": "サンクトペテルブルク",
+   "country": "ロシア",
+   "detail": "1859年ロシア音楽協会、1862年音楽院を創設し院長（〜1867、1887〜1891）",
+   "start": "1858",
+   "end": "1891",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%83%AB%E3%83%93%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A4%E3%83%B3-3188915",
+   "source_title": "ブリタニカ国際大百科事典 小項目事典「ルビンシテイン」（コトバンク）",
+   "unverified": false,
+   "note": "ブリタニカ国際大百科事典「外国滞在を除き，ペテルブルグに定住」。1867〜1887年は演奏旅行が多い（Larousse）。終わりは音楽院を去った年（Larousse「1891」、Jewish Encyclopedia は1890）"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "フィルハーモニー演奏会を指揮",
+   "start": "1871",
+   "end": "1872",
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": true,
+   "note": "ÖML「1871/72 dirigierte er die Philharmonischen Konzerte」。滞在の月・期間は出典になし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "アメリカ（H. ヴィエニャフスキと）",
+   "start": "1872",
+   "end": "1873",
+   "kind": "旅行・滞在",
+   "url": "https://www.jewishencyclopedia.com/articles/12921-rubinstein-anton-grigoryevich",
+   "source_title": "Jewish Encyclopedia (1906)「Rubinstein, Anton Grigoryevich」",
+   "unverified": false,
+   "note": "Jewish Encyclopedia「toured America in 1872 and 1873」。月は出典になし"
+  },
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "晩年の住まい（ベルリンにも）",
+   "start": "1891",
+   "end": "1894",
+   "kind": "居住",
+   "url": "https://www.larousse.fr/encyclopedie/musdico/Rubinstein/169948",
+   "source_title": "Larousse, Dictionnaire de la musique「Rubinstein」",
+   "unverified": true,
+   "note": "Larousse「Dresde jusqu'en 1894」、Jewish Encyclopedia「lived in Berlin and Dresden」。開始は音楽院を去った年（1891）を置いた"
+  },
+  {
+   "city": "ペテルゴフ",
+   "country": "ロシア",
+   "detail": "サンクトペテルブルク近郊の別荘で没",
+   "start": "1894",
+   "end": "1894-11-20",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Rubinstein_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Rubinstein, Anton Grigorjewitsch」（A. Rausch）",
+   "unverified": true,
+   "note": "没日は新暦（旧暦 1894-11-08）・没地は ÖML・Jewish Encyclopedia・ブリタニカで一致。ロシアへ戻った月は出典になし"
+  }
+ ],
+ "notes": [
+  "1867〜1887年の演奏旅行（1885〜87年の歴史的演奏会：ベルリン、ロンドン、パリ、ウィーン、ペテルブルク、モスクワ）は1か月以上の滞在都市を出典で確かめられず、拠点のサンクトペテルブルクの居住を続けた"
+ ]
+}

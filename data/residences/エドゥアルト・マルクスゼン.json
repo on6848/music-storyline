@@ -1,0 +1,47 @@
+{
+ "name": "エドゥアルト・マルクスゼン",
+ "born": "1806-07-23",
+ "died": "1887-11-18",
+ "stays": [
+  {
+   "city": "ニーンシュテッテン",
+   "country": "ドイツ",
+   "detail": "生地。父は村のオルガン奏者・学校教師。19歳からハンブルクのクラージングに通って学ぶ",
+   "start": "1806-07-23",
+   "end": "1830",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz58862.html",
+   "source_title": "Carl Krebs「Marxsen, Eduard」Allgemeine Deutsche Biographie 52（1906）, S. 224–225（Deutsche Biographie）",
+   "unverified": false,
+   "note": "ADB「ニーンシュテッテン（アルトナ近郊）で1806年7月23日生まれ」。当時はデンマーク王の治めるホルシュタイン公国。"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "ザイフリートに理論、ボックレットにピアノを学ぶ",
+   "start": "1830",
+   "end": "1833",
+   "kind": "旅行・滞在",
+   "url": "https://www.gutenberg.org/ebooks/40643",
+   "source_title": "Florence May『The Life of Johannes Brahms』第1巻、London: Edward Arnold, 1905（Project Gutenberg #40643）",
+   "unverified": true,
+   "note": "ADB・Baker's とも1830年にウィーンへ行ったと書く。Florence May は「2〜3年の不在の後にアルトナへ戻った」と書き、戻った年は書かない。1833年11月19日にハンブルクで初めて公に演奏したことから終わりを1833年とした。"
+  },
+  {
+   "city": "アルトナ",
+   "country": "ドイツ",
+   "detail": "ピアノ教師・作曲家。1843年からブラームスを教える",
+   "start": "1833",
+   "end": "1887-11-18",
+   "kind": "居住",
+   "url": "https://www.gutenberg.org/ebooks/40643",
+   "source_title": "Florence May『The Life of Johannes Brahms』第1巻、London: Edward Arnold, 1905（Project Gutenberg #40643）",
+   "unverified": true,
+   "note": "Florence May はウィーンからアルトナへ戻ったと書き、コッセルがブラームスをアルトナのマルクスゼンへ連れて行った（1843年）と書く。ADB は「ハンブルクにピアノ教師として住んだ」、Baker's は「1834年にハンブルクに住んだ」と書き、都市と年が食い違う。没地は Baker's がアルトナ（1887年11月18日）。当時アルトナはハンブルクの隣の独立の町（1864年までデンマーク領、1867年からプロイセン領）。"
+  }
+ ],
+ "notes": [
+  "没年は Baker's が1887年11月18日、Deutsche Biographie の索引が1883年と書き、食い違う（ADB の本文には没年がない）。",
+  "1833年以降の住まいをアルトナとハンブルクのどちらとするかは出典で食い違う。"
+ ]
+}

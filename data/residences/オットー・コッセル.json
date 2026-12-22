@@ -1,0 +1,23 @@
+{
+ "name": "オットー・コッセル",
+ "born": "1813",
+ "died": "1865",
+ "stays": [
+  {
+   "city": "ハンブルク",
+   "country": "ドイツ",
+   "detail": "ピアノ教師。シュタインダム7番地、約1年後にブラームス家が出たウルリクス通りの部屋へ移る",
+   "start": "1840",
+   "end": "1865",
+   "kind": "居住",
+   "url": "https://www.gutenberg.org/ebooks/40643",
+   "source_title": "Florence May『The Life of Johannes Brahms』第1巻、London: Edward Arnold, 1905（Project Gutenberg #40643）",
+   "unverified": true,
+   "note": "出典は1840〜41年の冬にブラームスが入門したことと、1865年に52歳で没したことのみを書く。1840年より前の居所、生地、没地は書かれていない。生年1813年は没年と享年からの置き値。 出典は「ハンブルクの若いピアニスト（a young pianist of Hamburg）」と書くが、ハンブルク生まれかは明記しない。"
+  }
+ ],
+ "notes": [
+  "本名 Otto Friedrich Willibald Cossel（Florence May）。生没地・生年月日を書いた出典は見つからなかった（Brahms-Institut、Deutsche Biographie を探したが項目なし）。",
+  "1840年より前の居住は不明。"
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "name": "エドゥアルト・レメーニ",
+ "born": "1828-01-17",
+ "died": "1898-05-15",
+ "stays": [
+  {
+   "city": "ミシュコルツ",
+   "country": "ハンガリー",
+   "detail": "生地。最初の教育はエゲルで受ける",
+   "start": "1828-01-17",
+   "end": "1842",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": true,
+   "note": "生地と1842年のウィーン入学のみ出典にあり。エゲルでの期間は不明"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "楽友協会音楽院でベームに師事",
+   "start": "1842",
+   "end": "1845",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ブダペスト",
+   "country": "ハンガリー",
+   "detail": "ペストでデビュー（1846）",
+   "start": "1846",
+   "end": "1847",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-hoffmann-ede-eduard",
+   "source_title": "The Concise Oxford Dictionary of Music「Reményi (Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": true,
+   "note": "1846年のペストでのデビューのみ出典にあり。1847年にハンガリーを出たのは Liszt 記念館の論文"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "1848年に成功を収める",
+   "start": "1848",
+   "end": "1848",
+   "kind": "旅行・滞在",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-hoffmann-ede-eduard",
+   "source_title": "The Concise Oxford Dictionary of Music「Reményi (Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": true,
+   "note": "滞在の期間の記載なし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "ハンガリー",
+   "detail": "1848〜49年のハンガリー独立戦争で革命軍（クラプカ、ゲルゲイ）に従う。1849-05 デブレツェンで演奏会",
+   "start": "1848",
+   "end": "1849-10",
+   "kind": "旅行・滞在",
+   "url": "https://lisztmuseum.hu/data/articles/125/1256/article-125640/zak_tanulmany_2023_bld.pdf",
+   "source_title": "Bokor Lilla Dóra「Egy bőröndnyi emlék Reményi Edéről」（Liszt Ferenc Emlékmúzeum és Kutatóközpont, 2023, PDF）",
+   "unverified": true,
+   "note": "帰国の時期は出典で確かめられない。1849-10-05 にウィーン経由で国外へ逃れる"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "亡命。イギリス、アメリカ（9か月）、パリ、ハンブルクを転々とする",
+   "start": "1849-10",
+   "end": "1852",
+   "kind": "旅行・滞在",
+   "url": "https://lisztmuseum.hu/data/articles/125/1256/article-125640/zak_tanulmany_2023_bld.pdf",
+   "source_title": "Bokor Lilla Dóra「Egy bőröndnyi emlék Reményi Edéről」（Liszt Ferenc Emlékmúzeum és Kutatóközpont, 2023, PDF）",
+   "unverified": false,
+   "note": "各地の期間は出典になし。Concise Oxford は「1848–52 USA」とする"
+  },
+  {
+   "city": "ハンブルク",
+   "country": "ドイツ",
+   "detail": "1852年末に演奏会。1853年春までハンブルクにいる",
+   "start": "1852-12",
+   "end": "1853-04",
+   "kind": "旅行・滞在",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, Vol. 1（Edward Arnold, 1905; Project Gutenberg）",
+   "unverified": true,
+   "note": "Florence May は「close of 1852」「spring of 1853」。月は概数"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "ドイツ",
+   "detail": "ブラームスと演奏旅行（ヴィンゼン、リューネブルク、ツェレ、ハノーファー）",
+   "start": "1853-04",
+   "end": "1853-06",
+   "kind": "旅行・滞在",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, Vol. 1（Edward Arnold, 1905; Project Gutenberg）",
+   "unverified": true,
+   "note": "月は概数"
+  },
+  {
+   "city": "ヴァイマル",
+   "country": "ドイツ",
+   "detail": "リストの客としてアルテンブルクに滞在（中断を含む）",
+   "start": "1853-06",
+   "end": "1854-05",
+   "kind": "旅行・滞在",
+   "url": "https://lisztmuseum.hu/data/articles/125/1256/article-125640/zak_tanulmany_2023_bld.pdf",
+   "source_title": "Bokor Lilla Dóra「Egy bőröndnyi emlék Reményi Edéről」（Liszt Ferenc Emlékmúzeum és Kutatóközpont, 2023, PDF）",
+   "unverified": false,
+   "note": "1853-10 にバーゼル、1854-01 からヴィースバーデン・マインツにも滞在"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "ヴィクトリア女王の独奏ヴァイオリン奏者（1854〜59）",
+   "start": "1854",
+   "end": "1860",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": false,
+   "note": "1860年の恩赦でハンガリーに帰国"
+  },
+  {
+   "city": "ブダペスト",
+   "country": "ハンガリー",
+   "detail": "帰国。オーストリア宮廷の独奏ヴァイオリン奏者。1865年にパリ・ドイツ・ベルギー・オランダを演奏旅行",
+   "start": "1860",
+   "end": "1877",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": true,
+   "note": "ハンガリー内の都市は出典で確かめていない（ペストと推定）。終わりは1877年のロンドン行き"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "",
+   "start": "1877",
+   "end": "1878",
+   "kind": "旅行・滞在",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": true,
+   "note": "期間の記載なし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "アメリカ",
+   "detail": "アメリカ・カナダ・メキシコ（1878〜）、1886年から世界一周（日本、中国、南アフリカ）。1898-05-15 サンフランシスコのオーフィアム劇場で演奏中に倒れ死去",
+   "start": "1878",
+   "end": "1898-05-15",
+   "kind": "旅行・滞在",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
+   "unverified": false,
+   "note": "Liszt 記念館の論文は1890年代にハンガリーに長く滞在したと書く（期間は不明）"
+  }
+ ],
+ "notes": [
+  "生年は Baker's と Concise Oxford が1828年、Florence May は1830年とする",
+  "本名 Hoffmann",
+  "1860〜1877年のハンガリーでの住所・期間は確かめられなかった"
+ ]
+}

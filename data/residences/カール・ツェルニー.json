@@ -1,0 +1,47 @@
+{
+ "name": "カール・ツェルニー",
+ "born": "1791-02-20",
+ "died": "1857-07-15",
+ "stays": [
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "生地。父ヴェンツェルは1786年からウィーンでピアノ教師",
+   "start": "1791-02-20",
+   "end": "1791",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz45682.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Czerny, Karl」",
+   "unverified": false,
+   "note": "生日は NDB が2月20日、ADB が2月21日。数か月後に一家でポーランドへ移る（ADB）"
+  },
+  {
+   "city": "ポーランドの都市（不明）",
+   "country": "ポーランド",
+   "detail": "一家でポーランドに住む",
+   "start": "1791",
+   "end": "1795",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz45682.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Czerny, Karl」",
+   "unverified": true,
+   "note": "ADB は「誕生の数か月後にポーランドへ移り、約4歳でウィーンへ戻った」と書く。都市名と年は記載なし。1795年は4歳からの置き値"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "両親と同居（母は1828年、父は1832年没）。1800年頃ベートーヴェンに入門。1816〜1823年、両親の家の日曜の弟子演奏会にベートーヴェンが来る。1819年（NDB）からリストを教える。生涯独身",
+   "start": "1795",
+   "end": "1857-07-15",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz45682.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Czerny, Karl」",
+   "unverified": false,
+   "note": "没日は NDB・ADB とも7月15日。1836年ライプツィヒ、1837年パリとロンドン、1846年ロンバルディアに旅行（ADB）。期間の記載がなく行にしていない"
+  }
+ ],
+ "notes": [
+  "ADB：1804年に計画した演奏旅行は政情で中止。1840年代半ばからウィーンを離れなかった",
+  "コトバンク（日本大百科全書・世界大百科事典など）も生没年1791〜1857年（https://kotobank.jp/word/%E3%81%A1%E3%81%88%E3%82%8B%E3%81%AB%E3%83%BC-3158834）。ブリタニカ国際大百科事典 小項目事典は1791年2月20日〜1857年7月15日"
+ ]
+}

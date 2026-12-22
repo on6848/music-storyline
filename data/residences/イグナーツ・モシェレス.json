@@ -1,0 +1,168 @@
+{
+ "name": "イグナーツ・モシェレス",
+ "born": "1794-05-23",
+ "died": "1870-03-10",
+ "stays": [
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "生地。1804年からディオニス・ヴェーバーにピアノを学ぶ",
+   "start": "1794-05-23",
+   "end": "1808",
+   "kind": "居住",
+   "url": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/2922_Ignaz_Moscheles_(1794-1870).pdf",
+   "source_title": "Lucas Böhme「Moscheles, Ignaz (Isack)」Sächsische Biografie（Institut für Sächsische Geschichte und Volkskunde）",
+   "unverified": false,
+   "note": "Sächsische Biografie と NDB が1794年5月23日生まれと書く。本人の手記（Life of Moscheles 第1巻 p.1）は5月30日と書き、食い違う。当時はボヘミア王国（ハプスブルク君主国）。父の死（1808年）の後にウィーンへ移る。"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "アルブレヒツベルガーに理論、サリエリに師事。ベートーヴェン『フィデリオ』のピアノ編曲（1814年）",
+   "start": "1808",
+   "end": "1816",
+   "kind": "居住",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 p.27「1816年の秋にウィーンを去り、プラハ経由でライプツィヒへ」。アルブレヒツベルガーの修了証は「ウィーン、1808年9月28日」付。NDB は「1808年から12年間ウィーンに住んだ」と書き、終わりが1820年になり食い違う。"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "ライプツィヒ、ドレスデン、ミュンヘン、アムステルダム、ハーグ、ブリュッセルなど",
+   "start": "1816",
+   "end": "1820-12-29",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 第3章（1816〜1821年）。各都市の滞在期間は書かれていない。ト短調協奏曲をアムステルダムで書き始め、1817年8月4日に完成。拠点の都市は書かれていない。"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "オテル・ド・ブルターニュ。シュポーアと会う",
+   "start": "1820-12-29",
+   "end": "1821-05-23",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 p.37–52「12月29日にパリに着いた」「5月23日にパリを去った」。年は書かれていないが、第3章（1816〜1821年）の末尾、第4章（1821年）の前にあり、1820年12月29日とした。"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "1821年5月28日にチャリング・クロスのゴールデン・クロス・ホテルに着く。1821〜22年の冬はパリ、ヴェルサイユ、ルーアンで演奏し、1822年1月中旬にイングランドへ戻る",
+   "start": "1821-05-28",
+   "end": "1823-08",
+   "kind": "居住",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 第4〜6章。1823年8月に大陸への旅に出る。"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "フランス、フランクフルト、ミュンヘン、ウィーン、プラハ、ドレスデン、ライプツィヒ、ベルリン、マクデブルク、ハノーファー、ハンブルク、パリ",
+   "start": "1823-08",
+   "end": "1825-05-02",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 第6〜8章。1か月以上の滞在は別の行に書いた。"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "病の治療のためウィーンへ戻り、演奏会を開く。ベートーヴェンとサリエリを訪ねる",
+   "start": "1823-10",
+   "end": "1824-01",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": true,
+   "note": "ミュンヘンの宮廷で10月4日に演奏した後にウィーンへ戻り、ヴェーバー『オイリアンテ』の稽古の時期（初演1823年10月25日）に滞在。到着の月は出典になく推定。1824年1月1日に別れの訪問をしてプラハへ。"
+  },
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "4か月病に伏す。5月にレドゥーテンザールの開場の演奏会",
+   "start": "1824-01",
+   "end": "1824-10",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": true,
+   "note": "Life of Moscheles 第1巻 第7章。到着は1824年1月初め。ドレスデンを経て10月8日にライプツィヒへ。プラハを発った月は書かれていない。"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "メンデルスゾーン家と交わり、フェリックスにレッスン",
+   "start": "1824-10-31",
+   "end": "1824-12-15",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 p.98–103。当時はプロイセン王国。"
+  },
+  {
+   "city": "ハンブルク",
+   "country": "ドイツ",
+   "detail": "1825年3月1日にシャルロッテ・エムデンと結婚。ハンブルク、リューネブルク、アルトナで演奏会",
+   "start": "1825-01-16",
+   "end": "1825-03",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": true,
+   "note": "Life of Moscheles 第1巻 p.104–105「1月16日にハンブルクに着いた」「3月1日に結婚した」。3月28日にはパリで王立音楽アカデミーと契約しており、ハンブルクを発った日は書かれていない（終わりの月は推定）。"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "ノートン・ストリート77番地など。ロイヤル・アカデミー・オヴ・ミュージックのピアノ教授、1832年からフィルハーモニック協会の共同監督",
+   "start": "1825-05-02",
+   "end": "1846-09",
+   "kind": "居住",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第1巻 p.106「1825年5月2日に妻とロンドンに着いた」。NDB はロンドンとの別れを1846年9月15日と書く。"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "レオの家でショパンと会う。サン＝クルーの宮廷で演奏",
+   "start": "1839",
+   "end": "1839",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/lifeofmoschelesw02mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第2巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第2巻 第4章「ブローニュの後、2か月パリに滞在」。1839年10月30日付の手紙がある。月は書かれていない。"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "ライプツィヒ音楽院のピアノ教授。最後の住まいはドレスデナー・シュトラーセ",
+   "start": "1846-10-21",
+   "end": "1870-03-10",
+   "kind": "居住",
+   "url": "https://archive.org/details/lifeofmoschelesw02mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第2巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "Life of Moscheles 第2巻 p.161「10月21日にライプツィヒに着いた」。Sächsische Biografie は「10月からライプツィヒに住み、ドレスデナー・シュトラーセの住まいで没した」と書く。当時はザクセン王国。1868年にロンドン、1869年にベオグラードに長く滞在（期間の記載なし）。"
+  }
+ ],
+ "notes": [
+  "生日は Sächsische Biografie・NDB が5月23日、本人の手記が5月30日と書く。",
+  "ウィーンを去った年は Life of Moscheles が1816年秋、NDB が1820年（12年間）と書き、食い違う。",
+  "1853年のイタリア旅行（ヴェネツィア滞在）、1844年のウィーン訪問などは期間が書かれていないので行にしていない。"
+ ]
+}

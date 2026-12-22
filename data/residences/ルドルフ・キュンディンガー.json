@@ -1,0 +1,35 @@
+{
+ "name": "ルドルフ・キュンディンガー",
+ "born": "1832-05-02",
+ "died": "1913-02-09",
+ "stays": [
+  {
+   "city": "ネルトリンゲン",
+   "country": "ドイツ",
+   "detail": "生地",
+   "start": "1832-05-02",
+   "end": "1850",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/gnd133698807.html",
+   "source_title": "Deutsche Biographie「Kündinger, Rudolph」（索引の項、GND 133698807）",
+   "unverified": true,
+   "note": "Deutsche Biographie の索引は1832年5月2日ネルトリンゲン生まれと書く。チャイコフスキーの自伝は「ニュルンベルク生まれ」と書き、食い違う。ロシアへ移った年は Tchaikovsky Research が「1850年代から」と書くのみで、1850年は手がかり（旧い人名事典の写し）の値。当時はバイエルン王国。"
+  },
+  {
+   "city": "サンクトペテルブルク",
+   "country": "ロシア",
+   "detail": "ピアニスト・ピアノ教師。1857年ごろからチャイコフスキーに毎週日曜にレッスン。1879年からサンクトペテルブルク音楽院の教授",
+   "start": "1850",
+   "end": "1913-02-09",
+   "kind": "居住",
+   "url": "https://en.tchaikovsky-research.net/pages/Autobiography",
+   "source_title": "Tchaikovsky Research「Autobiography」（チャイコフスキーの1889年の自伝と注）",
+   "unverified": true,
+   "note": "始まりの年は未確認（1850年代）。Erik-Amburger-Datenbank はサンクトペテルブルクで1913年1月27日（ユリウス暦、グレゴリオ暦の2月9日）没、1863年と1875年の結婚を記録する。"
+  }
+ ],
+ "notes": [
+  "生地は Deutsche Biographie の索引がネルトリンゲン、チャイコフスキーの自伝がニュルンベルク。",
+  "ロシアへ移った年は出典で確かめられなかった。"
+ ]
+}

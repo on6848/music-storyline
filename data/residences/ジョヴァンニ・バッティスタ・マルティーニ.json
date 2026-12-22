@@ -1,0 +1,48 @@
+{
+ "name": "ジョヴァンニ・バッティスタ・マルティーニ",
+ "born": "1706-04-24",
+ "died": "1784",
+ "stays": [
+  {
+   "city": "ボローニャ",
+   "country": "イタリア",
+   "detail": "生地。父アントニオ・マリアに音楽を学ぶ（当時は教皇領）",
+   "start": "1706-04-24",
+   "end": "1722",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/martini-giovanni-battista",
+   "source_title": "New Catholic Encyclopedia「Martini, Giovanni Battista」（Encyclopedia.com 収録）",
+   "unverified": false,
+   "note": "New Catholic Encyclopedia：1706-04-24 ボローニャ生。Grove（1880）は4月25日とする"
+  },
+  {
+   "city": "ルーゴ",
+   "country": "イタリア",
+   "detail": "フランシスコ会（コンヴェンツアル会）の修練院（ルーゴ・ディ・ロマーニャ）",
+   "start": "1722",
+   "end": "1725",
+   "kind": "居住",
+   "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Martini,_Giovanni",
+   "source_title": "G. Grove (ed.), A Dictionary of Music and Musicians, vol. 2 (1880)「Martini, Giovanni Battista」（F. Gehring、Wikisource の翻刻）",
+   "unverified": false,
+   "note": "Grove：修練期を『the Franciscan convent at Lago』で過ごし、1722-09-11に叙階、1725年にボローニャへ戻る。New Catholic Encyclopedia は修道院の地名を『Lugo di Romagna』、修道会入会を1722年、叙階を1723年とする"
+  },
+  {
+   "city": "ボローニャ",
+   "country": "イタリア",
+   "detail": "サン・フランチェスコ教会の楽長。作曲・理論の教師、アッカデミア・フィラルモニカの会員。没地",
+   "start": "1725",
+   "end": "1784",
+   "kind": "居住",
+   "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Martini,_Giovanni",
+   "source_title": "G. Grove (ed.), A Dictionary of Music and Musicians, vol. 2 (1880)「Martini, Giovanni Battista」（F. Gehring、Wikisource の翻刻）",
+   "unverified": false,
+   "note": "Grove：『returning to Bologna in 1725 became maestro di capella of the church of San Francesco』。没日は Grove が『1784年10月3日（Moreschi ほか）、8月4日（Fantuzzi）』と両説を挙げ、New Catholic Encyclopedia は1784-10-04。終わりは年までに留める"
+  }
+ ],
+ "notes": [
+  "没日の食い違い：Grove は1784-10-03 または 1784-08-04、New Catholic Encyclopedia は1784-10-04。手がかり（Wikipedia 系）は1784-08-03。died は年のみ書いた。",
+  "生日の食い違い：New Catholic Encyclopedia 1706-04-24、Grove 1706-04-25。",
+  "Treccani（Dizionario Biografico）は本文を取得できず出典にしていない。"
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "name": "アドルフ・ブロツキー",
+ "born": "1851-04-02",
+ "died": "1929-01-22",
+ "stays": [
+  {
+   "city": "タガンログ",
+   "country": "ロシア",
+   "detail": "生地（アゾフ海沿岸）",
+   "start": "1851-04-02",
+   "end": "1858",
+   "kind": "居住",
+   "url": "https://en.tchaikovsky-research.net/pages/Adolph_Brodsky",
+   "source_title": "Tchaikovsky Research「Adolph Brodsky」",
+   "unverified": true,
+   "note": "生地は Tchaikovsky Research と Anna Brodsky の回想録。母の死（6〜7歳）の後に父がヘルソンへ移ったと回想録にあるが、年の記載なし"
+  },
+  {
+   "city": "オデッサ",
+   "country": "ウクライナ",
+   "detail": "父はヘルソンの製粉所の支配人となり、本人はオデッサの歌劇場の楽団長の家に預けられる。9歳で歌劇場で初の演奏会",
+   "start": "1858",
+   "end": "1861",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "年は回想録の年齢（9歳で演奏会、10歳でウィーン）からの概算"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "10歳でウィーンへ。音楽院でヨーゼフ・ヘルメスベルガー（子）に師事し、その家に住む。16歳で宮廷の管弦楽団に入団、ヘルメスベルガー＝ポッパー四重奏団の第2ヴァイオリン",
+   "start": "1861",
+   "end": "1875",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "ウィーンを離れた年は出典になし。その後モスクワ着任（1875）までロシア各地（オデッサ、ヘルソン、クリミア、カフカス、バクー）を演奏旅行したと回想録にある"
+  },
+  {
+   "city": "モスクワ",
+   "country": "ロシア",
+   "detail": "モスクワ音楽院の講師（助教授）",
+   "start": "1875",
+   "end": "1878",
+   "kind": "居住",
+   "url": "https://en.tchaikovsky-research.net/pages/Adolph_Brodsky",
+   "source_title": "Tchaikovsky Research「Adolph Brodsky」",
+   "unverified": false,
+   "note": "回想録は「24歳で就任、数年勤めた」"
+  },
+  {
+   "city": "クリミア",
+   "country": "ウクライナ",
+   "detail": "辞職後、冬のあいだシャイハサンの領地に一人でこもって練習",
+   "start": "1878",
+   "end": "1879",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "年の記載なし。順序は回想録による"
+  },
+  {
+   "city": "キエフ",
+   "country": "ウクライナ",
+   "detail": "キエフを拠点とする。カフカスへの演奏旅行、パリ滞在をはさむ。1880-05-13（ユリウス暦4月30日）にセヴァストポリでアンナと結婚（回想録）",
+   "start": "1879",
+   "end": "1881",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "結婚の年は回想録が1880年、Tchaikovsky Research が1882年とする"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "1881年秋にロシアを出て再びウィーンへ。1881年にチャイコフスキーのヴァイオリン協奏曲をウィーンで演奏",
+   "start": "1881",
+   "end": "1882",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": false,
+   "note": "1881年秋から。1882年春にロンドンへ"
+  },
+  {
+   "city": "ロンドン",
+   "country": "イギリス",
+   "detail": "音楽シーズンのはじめ",
+   "start": "1882",
+   "end": "1882",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "1882年春。期間の記載なし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "ドイツ",
+   "detail": "ヴェルター湖での夏、モスクワの博覧会（1882-07〜08）でチャイコフスキーの協奏曲を演奏した後、ドイツ各地を演奏旅行",
+   "start": "1882",
+   "end": "1883",
+   "kind": "旅行・滞在",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "月の記載なし"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "ライプツィヒ音楽院の教授。ブロツキー四重奏団を結成（初演奏会1884-02-06）",
+   "start": "1883",
+   "end": "1891-09",
+   "kind": "居住",
+   "url": "https://en.tchaikovsky-research.net/pages/Adolph_Brodsky",
+   "source_title": "Tchaikovsky Research「Adolph Brodsky」",
+   "unverified": false,
+   "note": "1891年9月にハンブルクから出航（回想録）"
+  },
+  {
+   "city": "ニューヨーク",
+   "country": "アメリカ",
+   "detail": "ダムロッシュのニューヨーク交響楽団の第1ヴァイオリン",
+   "start": "1891-09",
+   "end": "1895",
+   "kind": "居住",
+   "url": "https://en.tchaikovsky-research.net/pages/Adolph_Brodsky",
+   "source_title": "Tchaikovsky Research「Adolph Brodsky」",
+   "unverified": false,
+   "note": "楽団は1891–1894。ヨーロッパに戻ったのは1895年（Tchaikovsky Research、回想録とも）"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "帰国後にベルリンで住まいを借り、独奏者としてドイツ・ロシアで演奏",
+   "start": "1895",
+   "end": "1895",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofr00broduoft",
+   "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
+   "unverified": true,
+   "note": "回想録では「その冬」をベルリンで過ごしてからマンチェスターへ移る。Tchaikovsky Research は1895年にマンチェスターの職に就くと書く。期間は確かめられない"
+  },
+  {
+   "city": "マンチェスター",
+   "country": "イギリス",
+   "detail": "王立マンチェスター音楽大学の教員、のち校長。ハレ管弦楽団のリーダー",
+   "start": "1895",
+   "end": "1929-01-22",
+   "kind": "居住",
+   "url": "https://en.tchaikovsky-research.net/pages/Adolph_Brodsky",
+   "source_title": "Tchaikovsky Research「Adolph Brodsky」",
+   "unverified": false,
+   "note": ""
+  }
+ ],
+ "notes": [
+  "誕生日はグレゴリオ暦1851-04-02（ユリウス暦3月21日）",
+  "1906年夏にベルゲンのグリーグ家（トロルドハウゲン）を訪問（数日の滞在のため居住には入れない）",
+  "1858〜1881年の年は回想録の年齢・順序からの概算が多い"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "name": "アンドレ・ジェダルジュ",
+ "born": "1856-12-27",
+ "died": "1926-02-05",
+ "stays": [
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "生地（旧7区）。28歳でパリ音楽院に入りギローに学ぶ。1905年から音楽院の対位法・フーガの教授",
+   "start": "1856-12-27",
+   "end": "1926",
+   "kind": "居住",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb148003107",
+   "source_title": "BnF（フランス国立図書館）典拠レコード「Gedalge, André (1856-1926)」",
+   "unverified": true,
+   "note": "誕生日・生地は BnF。在学と教職は Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/gedalge-andre）。パリを離れた時期は出典になし（終わりは没年を置いた）"
+  },
+  {
+   "city": "シェシー",
+   "country": "フランス",
+   "detail": "没地（セーヌ＝エ＝マルヌ県）",
+   "start": "1926",
+   "end": "1926-02-05",
+   "kind": "居住",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb148003107",
+   "source_title": "BnF（フランス国立図書館）典拠レコード「Gedalge, André (1856-1926)」",
+   "unverified": true,
+   "note": "没地・没日は BnF・Baker's。シェシーに住み始めた年は出典になし（手がかり：第一次世界大戦前にシェシーの村長、英語版ウィキペディア）"
+  }
+ ],
+ "notes": [
+  "シェシーへの転居の時期が出典で確かめられず、パリとシェシーの境の年は未確認。"
+ ]
+}

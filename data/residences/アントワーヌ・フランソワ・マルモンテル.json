@@ -1,0 +1,36 @@
+{
+ "name": "アントワーヌ・フランソワ・マルモンテル",
+ "born": "1816-07-16",
+ "died": "1898-01-16",
+ "stays": [
+  {
+   "city": "クレルモン＝フェラン",
+   "country": "フランス",
+   "detail": "生地（ピュイ＝ド＝ドーム県）",
+   "start": "1816-07-16",
+   "end": "1827",
+   "kind": "居住",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb13990512c",
+   "source_title": "BnF（フランス国立図書館）典拠レコード「Marmontel, Antoine (1816-1898)」",
+   "unverified": false,
+   "note": "誕生日・生地は BnF。転出の年は、パリ音楽院の入学（1827）による（ピティナ・ピアノ曲事典 https://enc.piano.or.jp/en/persons/681）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1827年にパリ音楽院に入学、1837年からソルフェージュ、1848〜1887年ピアノの教授。9区で死去",
+   "start": "1827",
+   "end": "1898-01-16",
+   "kind": "居住",
+   "url": "https://enc.piano.or.jp/en/persons/681",
+   "source_title": "ピティナ・ピアノ曲事典（全日本ピアノ指導者協会）「Marmontel, Antoine François」",
+   "unverified": false,
+   "note": "入学の年はピティナ・ピアノ曲事典。教職の年と没年月日は Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/marmontel-antoine-francois）と BnF。没地は BnF（パリ9区）"
+  }
+ ],
+ "notes": [
+  "誕生日は BnF・Baker's が1816-07-16、IdRef（https://www.idref.fr/078531799）が1816-07-18と食い違う。BnF を採った。",
+  "没日は BnF・IdRef が1898-01-16、Baker's が1898-01-17と食い違う。BnF を採った。",
+  "パリ以外での1か月以上の滞在は出典で見つからなかった。"
+ ]
+}

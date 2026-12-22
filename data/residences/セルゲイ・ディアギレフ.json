@@ -1,0 +1,72 @@
+{
+ "name": "セルゲイ・ディアギレフ",
+ "born": "1872-03-31",
+ "died": "1929-08-19",
+ "stays": [
+  {
+   "city": "セリシチ",
+   "country": "ロシア",
+   "detail": "ノヴゴロド県。将校の父の任地で生まれる（ユリウス暦1872-03-19）。当時はロシア帝国",
+   "start": "1872-03-31",
+   "end": null,
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%83%87%E3%82%A3%E3%82%A2%E3%82%AE%E3%83%AC%E3%83%95-3160096",
+   "source_title": "ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典・日本大百科全書「ディアギレフ」（コトバンク）",
+   "unverified": true,
+   "note": "ブリタニカ小項目「[生]1872.3.31. ロシア帝国，ノブゴロド」。日本大百科全書「3月19日、ノブゴロドの貴族の家に生まれる」（ユリウス暦）。村名セリシチと、離れた年は手がかり（未確認）。少年期（〜1890年）はペルミで過ごしたとされるが、開いて確かめた出典に記載がなく行にしない（notes）"
+  },
+  {
+   "city": "サンクトペテルブルク",
+   "country": "ロシア",
+   "detail": "大学で法学を学び、音楽院でも学ぶ（ブリタニカ小項目：1892年同地の音楽学校を卒業）。1898〜1904年『芸術世界』、1899〜1901年マリインスキー劇場（帝室劇場）の監督助手",
+   "start": "1890",
+   "end": "1914",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%83%87%E3%82%A3%E3%82%A2%E3%82%AE%E3%83%AC%E3%83%95-3160096",
+   "source_title": "ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典・日本大百科全書「ディアギレフ」（コトバンク）",
+   "unverified": true,
+   "note": "世界大百科事典「大学教育のためにペテルブルグに行き」。始まり1890は手がかり。終わりは SNL「Under første verdenskrig brøt Djagilev forbindelsen med Russland」からの置き値"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1906年ロシア美術展、1907年音楽会、1908年《ボリス・ゴドゥノフ》、1909年からバレエ・リュスの毎年の公演",
+   "start": "1906",
+   "end": "1914",
+   "kind": "旅行・滞在",
+   "url": "https://kotobank.jp/word/%E3%83%87%E3%82%A3%E3%82%A2%E3%82%AE%E3%83%AC%E3%83%95-3160096",
+   "source_title": "ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典・日本大百科全書「ディアギレフ」（コトバンク）",
+   "unverified": true,
+   "note": "世界大百科事典「1906年絵画展，07年音楽会をパリで開催，翌08年…《ボリス・ゴドゥノフ》」。毎年の滞在期間は出典になし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "第一次世界大戦でロシアとの縁が切れ、バレエ・リュスとともにヨーロッパ各地・南北アメリカを巡る（パリ、ロンドン、ローマ、マドリード、ニューヨークほか）",
+   "start": "1914",
+   "end": "1923",
+   "kind": "旅行・滞在",
+   "url": "https://snl.no/Sergej_Djagilev",
+   "source_title": "Store norske leksikon「Sergej Djagilev」",
+   "unverified": true,
+   "note": "SNL「Verken han eller ensemblet vendte siden tilbake」。Encyclopedia of Modern Europe（Encyclopedia.com）「traveled the globe with his Diaghilev Ballet」。年ごとの拠点は未確認"
+  },
+  {
+   "city": "モンテカルロ",
+   "country": "モナコ",
+   "detail": "バレエ・リュスの本拠（冬・春のシーズン、歌劇場のバレエも務める）",
+   "start": "1923",
+   "end": "1929",
+   "kind": "居住",
+   "url": "https://collections.vam.ac.uk/item/O1487246",
+   "source_title": "Victoria and Albert Museum, Collections: Théâtre de Monte-Carlo poster（解説）",
+   "unverified": true,
+   "note": "V&A「During the 1920s the Ballets Russes was in residence in Monte Carlo」と1923年の公演を記す。SNL「Kompaniets base ble etterhvert Monte Carlo」。始まりの年は置き値。夏はパリ・ロンドンの公演"
+  }
+ ],
+ "notes": [
+  "没地はヴェネツィア（1929-08-19、日本大百科全書・ブリタニカ小項目）。夏の休暇中の短い滞在のため行にしない",
+  "少年期のペルミの居住（手がかり：1879年または1883年〜1890年、祖父の家、現在の第11ギムナジウム）は、大ロシア百科事典・ペルミの記念館のページに接続できず未確認のため行にしない。1872〜1890年は空白",
+  "1914〜1923年は拠点の都市が出典で確かめられない"
+ ]
+}

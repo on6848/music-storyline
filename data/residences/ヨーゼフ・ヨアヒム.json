@@ -1,0 +1,108 @@
+{
+ "name": "ヨーゼフ・ヨアヒム",
+ "born": "1831-06-28",
+ "died": "1907-08-15",
+ "stays": [
+  {
+   "city": "キットゼー",
+   "country": "オーストリア",
+   "detail": "生地（当時ハンガリー王国、ハンガリー名 Köpcsény。1921年からブルゲンラント）",
+   "start": "1831-06-28",
+   "end": "1833",
+   "kind": "居住",
+   "url": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/24653_Joseph_Joachim_(1831-1907).pdf",
+   "source_title": "Sächsische Biografie「Joachim, Joseph」（Institut für Sächsische Geschichte und Volkskunde、PDF）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ブダペスト",
+   "country": "ハンガリー",
+   "detail": "ペスト（1873年にブダと合併）。1836年からセルヴァチンスキに習う",
+   "start": "1833",
+   "end": "1839",
+   "kind": "居住",
+   "url": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/24653_Joseph_Joachim_(1831-1907).pdf",
+   "source_title": "Sächsische Biografie「Joachim, Joseph」（Institut für Sächsische Geschichte und Volkskunde、PDF）",
+   "unverified": false,
+   "note": "NDB は移住の年を書かず、ウィーン行きを1839年とする"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "音楽院でベーム、ヘルメスベルガー（父）に師事",
+   "start": "1839",
+   "end": "1843",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz37284.html",
+   "source_title": "Werner Bollert「Joachim, Joseph」Neue Deutsche Biographie 10 (1974), S. 440–441（Deutsche Biographie）",
+   "unverified": false,
+   "note": "Sächsische Biografie は「1830年代の終わり」"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "音楽院（1843）、ゲヴァントハウスでの初出演（1843-08）、のちコンサートマスター",
+   "start": "1843",
+   "end": "1850",
+   "kind": "居住",
+   "url": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/24653_Joseph_Joachim_(1831-1907).pdf",
+   "source_title": "Sächsische Biografie「Joachim, Joseph」（Institut für Sächsische Geschichte und Volkskunde、PDF）",
+   "unverified": false,
+   "note": "NDB はヴァイマル着任を1849/50、ニッポニカは1849年とする。1844年にロンドンでも演奏（滞在期間は出典になし）"
+  },
+  {
+   "city": "ヴァイマル",
+   "country": "ドイツ",
+   "detail": "リストのもとで宮廷楽団のコンサートマスター",
+   "start": "1850",
+   "end": "1853",
+   "kind": "居住",
+   "url": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/24653_Joseph_Joachim_(1831-1907).pdf",
+   "source_title": "Sächsische Biografie「Joachim, Joseph」（Institut für Sächsische Geschichte und Volkskunde、PDF）",
+   "unverified": false,
+   "note": "着任年は出典で1849と1850に分かれる"
+  },
+  {
+   "city": "ハノーファー",
+   "country": "ドイツ",
+   "detail": "宮廷のコンサートマスター・独奏者・指揮者",
+   "start": "1853",
+   "end": "1868",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz37284.html",
+   "source_title": "Werner Bollert「Joachim, Joseph」Neue Deutsche Biographie 10 (1974), S. 440–441（Deutsche Biographie）",
+   "unverified": false,
+   "note": "終わりは1868年秋（ベルリンへ移住）"
+  },
+  {
+   "city": "ゲッティンゲン",
+   "country": "ドイツ",
+   "detail": "1853年夏、大学の講義を聴くため滞在。7〜8月にブラームスが合流",
+   "start": "1853",
+   "end": "1853",
+   "kind": "旅行・滞在",
+   "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+   "source_title": "Florence May, The Life of Johannes Brahms, Vol. 1（Edward Arnold, 1905; Project Gutenberg）",
+   "unverified": true,
+   "note": "月の記載は「夏」のみ"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "高等音楽学校の初代校長。没したのはシャルロッテンブルク区クアフュルステンダムの住居",
+   "start": "1868",
+   "end": "1907-08-15",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz37284.html",
+   "source_title": "Werner Bollert「Joachim, Joseph」Neue Deutsche Biographie 10 (1974), S. 440–441（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB は1868年秋に移住と書く"
+  }
+ ],
+ "notes": [
+  "誕生日は1831-06-28が通説だが、BLKÖ（1863）は7月15日とする（手がかりの段階で確認、出典にしていない）",
+  "1862年以降の毎年のイギリス演奏旅行などの長期滞在は、期間を確かめられる出典がなく書いていない",
+  "1868年秋から1907年までの演奏旅行での長期滞在は書いていない"
+ ]
+}

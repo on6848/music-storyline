@@ -1,0 +1,107 @@
+{
+ "name": "ジャン＝フランソワ・ル・シュール",
+ "born": "1760-02-15",
+ "died": "1837-10-06",
+ "stays": [
+  {
+   "city": "ドリュカ",
+   "country": "フランス",
+   "detail": "ドリュカ＝プレシエル（アブヴィル近郊、ソンム県）の貧しい農家に誕生",
+   "start": "1760-02-15",
+   "end": "1767",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": true,
+   "note": "終わりはアブヴィルの聖歌隊学校に入った年からの置き値（生家を離れた年は出典になし）"
+  },
+  {
+   "city": "アブヴィル",
+   "country": "フランス",
+   "detail": "聖歌隊学校（メトリーズ）",
+   "start": "1767",
+   "end": "1770",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": "「Abbeville (1767-1770)」"
+  },
+  {
+   "city": "アミアン",
+   "country": "フランス",
+   "detail": "大聖堂の聖歌隊学校",
+   "start": "1770",
+   "end": "1776",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": "「Amiens (1770-1776)」"
+  },
+  {
+   "city": "セー",
+   "country": "フランス",
+   "detail": "大聖堂の楽長（maître de chapelle）",
+   "start": "1778",
+   "end": "1779",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": "就任1778。終わりは次の任地ディジョンの年"
+  },
+  {
+   "city": "ディジョン",
+   "country": "フランス",
+   "detail": "楽長",
+   "start": "1779",
+   "end": "1782",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ル・マン",
+   "country": "フランス",
+   "detail": "楽長",
+   "start": "1782",
+   "end": "1783",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "トゥール",
+   "country": "フランス",
+   "detail": "楽長",
+   "start": "1783",
+   "end": "1784",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1784年サン＝ジノサン教会の聖歌隊長、1786-1787年ノートルダム大聖堂の楽長、1795年から音楽院、1804年からテュイルリー宮の礼拝堂楽長、1817年から音楽院の作曲教授。没後ペール＝ラシェーズ墓地に葬られる",
+   "start": "1784",
+   "end": "1837-10-06",
+   "kind": "居住",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」M. Allégret（Revue du Souvenir Napoléonien 450, 2004）",
+   "unverified": false,
+   "note": "没日・パリ没は同出典「6 octobre 1837, à Paris」。1788-1792年に後援者の領地（シャンパーニュ）へ退いたという説は手がかりのみで未確認"
+  }
+ ],
+ "notes": [
+  "1776-1778年（アミアンの後、セー就任まで）の居住地は出典になく空白。",
+  "Concise Oxford はノートルダムの職の終わりを1788年の解任とし、Fondation Napoléon は1787年秋の辞任とする（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/le-sueur-jean-francois）。"
+ ]
+}

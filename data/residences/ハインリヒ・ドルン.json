@@ -1,0 +1,107 @@
+{
+ "name": "ハインリヒ・ドルン",
+ "born": "1804-11-14",
+ "died": "1892-01-10",
+ "stays": [
+  {
+   "city": "ケーニヒスベルク",
+   "country": "ロシア",
+   "detail": "生地（当時はプロイセン王国。現カリーニングラード）。大学で法学を学び1823年に修了",
+   "start": "1804-11-14",
+   "end": "1823",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": false,
+   "note": "生年は NDB・ADB が1804年、Baker's が1800年（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dorn-heinrich-ludwig-egmont）"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "旅行（ライプツィヒ、ドレスデン、プラハ、ウィーン）ののちベルリンに定住し、ルートヴィヒ・ベルガー、ツェルター、ベルンハルト・クラインに学ぶ。1826年に歌劇『ローランの従者』がケーニヒシュテッター劇場で上演",
+   "start": "1823",
+   "end": "1826",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": true,
+   "note": "始まり・終わりの年は記載なし。1823年の修了と1826年の上演から置いた値"
+  },
+  {
+   "city": "フランクフルト・アム・マイン",
+   "country": "ドイツ",
+   "detail": "シュテーペルのロジエ式ピアノ教習所で教える",
+   "start": "1826",
+   "end": "1828",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": true,
+   "note": "ADB は年を書かない。1826年のベルリン上演と1828年のケーニヒスベルク着任の間に置いた値"
+  },
+  {
+   "city": "ケーニヒスベルク",
+   "country": "ロシア",
+   "detail": "劇場の楽長（音楽監督）",
+   "start": "1828",
+   "end": "1829",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "劇場の音楽監督。ヴィーク家に出入りし、シューマンを教える",
+   "start": "1829",
+   "end": "1832",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "リガ",
+   "country": "ラトビア",
+   "detail": "劇場の楽長、のち聖ペテロ教会の音楽監督。1836年にバルト諸州で初の音楽祭。1839年にワーグナーの後任として劇場を再び指揮（当時はロシア帝国）",
+   "start": "1832",
+   "end": "1843",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dorn-heinrich-ludwig-egmont",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Dorn, Heinrich (Ludwig Egmont)」（encyclopedia.com）",
+   "unverified": false,
+   "note": "1832年に短期間ハンブルクの劇場でクレープスの代理（ADB、期間は記載なし）。リガ着任の年は Baker's が1832年、ADB は「1832年のハンブルクの後」と書く"
+  },
+  {
+   "city": "ケルン",
+   "country": "ドイツ",
+   "detail": "劇場楽長・市の音楽監督（クロイツァーの後任）。1844〜47年に下ライン音楽祭を指揮、1845年にライン音楽学校を創設",
+   "start": "1843",
+   "end": "1849",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "宮廷歌劇場の楽長（タウベルトと並ぶ、ニコライの後任）。1869年1月1日に解任後は教師・批評家",
+   "start": "1849",
+   "end": "1892-01-10",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz11705.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
+   "unverified": false,
+   "note": ""
+  }
+ ],
+ "notes": [
+  "自伝『Aus meinem Leben』（1870〜79年）が詳しいが未見",
+  "1823〜1828年のベルリン・フランクフルトの期間は年の記載がなく、置き値（unverified）"
+ ]
+}

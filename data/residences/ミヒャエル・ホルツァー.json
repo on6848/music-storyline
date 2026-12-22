@@ -1,0 +1,22 @@
+{
+ "name": "ミヒャエル・ホルツァー",
+ "born": "1772-03-28",
+ "died": "1826-04-23",
+ "stays": [
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "リヒテンタール（現9区。当時はウィーンの市外区）で誕生・在職・死去。1794年からリヒテンタール教区教会の合唱長（Regens chori）",
+   "start": "1772-03-28",
+   "end": "1826-04-23",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_H/Holzer_Michael.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Holzer, Michael」",
+   "unverified": false,
+   "note": "ÖML「28.3.1772 Lichtental (Wien IX)」、没 23.4.1826 リヒテンタール。ほかの居住地は出典に書かれない"
+  }
+ ],
+ "notes": [
+  "記録の少ない教会音楽家。ÖML のほかに独立の伝記資料は見つからなかった。リヒテンタール外の居住は確かめられない（出典は誕生・在職・死去の地のみ書く）。"
+ ]
+}

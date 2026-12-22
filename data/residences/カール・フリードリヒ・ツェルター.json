@@ -1,0 +1,23 @@
+{
+ "name": "カール・フリードリヒ・ツェルター",
+ "born": "1758-12-11",
+ "died": "1832-05-15",
+ "stays": [
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "石工の子として誕生。家業の建築業のかたわら音楽を学ぶ。1800年からジングアカデミーの指揮者。ゾフィー教会墓地に葬られる。当時はプロイセン王国",
+   "start": "1758-12-11",
+   "end": "1832-05-15",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118636421.html",
+   "source_title": "Neue Deutsche Biographie 28 (2024)「Zelter, Carl Friedrich」M. Brück／ADB 45 (1900) R. Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "生没ともベルリン。ブリタニカ国際大百科事典 小項目事典（コトバンク https://kotobank.jp/word/%E3%81%A4%E3%81%88%E3%82%8B%E3%81%9F%E3%83%BC-3159443）も「[生]1758.12.11. ベルリン」「[没]1832.5.15. ベルリン」"
+  }
+ ],
+ "notes": [
+  "ヴァイマルのゲーテ訪問（1802年から1832年まで複数回）は期間が出典になく、1か月以上の滞在か確かめられないため行にしない。",
+  "1819年のウィーン旅行は手がかり（Wikipedia）のみで、出典（NDB・ADB）には書かれないため未確認。"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "name": "エルネスト・ギロー",
+ "born": "1837-06-23",
+ "died": "1892-05-06",
+ "stays": [
+  {
+   "city": "ニューオーリンズ",
+   "country": "アメリカ",
+   "detail": "生地（ルイジアナ州）。父ジャン＝バティスト・ギローに学び、1853年4月に歌劇『ダヴィッド』を上演",
+   "start": "1837-06-23",
+   "end": "1853",
+   "kind": "居住",
+   "url": "https://repository.lsu.edu/gradschool_disstheses/4959",
+   "source_title": "Daniel O. Weilbaecher『Ernest Guiraud: A Biography and Catalogue of Works』ルイジアナ州立大学 博士論文、1990（要旨）",
+   "unverified": false,
+   "note": "誕生日・生地は BnF（https://catalogue.bnf.fr/ark:/12148/cb148025499）。転出は要旨の「同じ年（1853）の後にパリ音楽院に入学」による。月は未記載"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1853年パリ音楽院に入学（ピアノ：マルモンテル、和声：バルブロー、作曲：アレヴィ）。1876年から音楽院の教授。パリで死去",
+   "start": "1853",
+   "end": "1892-05-06",
+   "kind": "居住",
+   "url": "https://repository.lsu.edu/gradschool_disstheses/4959",
+   "source_title": "Daniel O. Weilbaecher『Ernest Guiraud: A Biography and Catalogue of Works』ルイジアナ州立大学 博士論文、1990（要旨）",
+   "unverified": false,
+   "note": "没年月日と没地は BnF・Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/guiraud-ernest）"
+  },
+  {
+   "city": "ローマ",
+   "country": "イタリア",
+   "detail": "1859年ローマ大賞。在ローマ・フランス・アカデミー（ヴィラ・メディチ）の給費生",
+   "start": "1860",
+   "end": "1862",
+   "kind": "旅行・滞在",
+   "url": "https://repository.lsu.edu/gradschool_disstheses/4959",
+   "source_title": "Daniel O. Weilbaecher『Ernest Guiraud: A Biography and Catalogue of Works』ルイジアナ州立大学 博士論文、1990（要旨）",
+   "unverified": false,
+   "note": "要旨は「1860〜1862年の3年間イタリア」。Villa Medici の頁（https://villamedici.it/en/resident/ernest-guiraud/）は給費生の期間を1860-1861、Baker's は「ローマで4年」と書き、食い違う"
+  }
+ ],
+ "notes": [
+  "イタリア滞在の長さが出典で食い違う（Weilbaecher 1860〜1862、Villa Medici 1860〜1861、Baker's 4年）。",
+  "誕生日は BnF・Baker's が6月23日。手がかり（検索結果）に6月26日とするものがある。"
+ ]
+}

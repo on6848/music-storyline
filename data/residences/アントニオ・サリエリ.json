@@ -1,0 +1,84 @@
+{
+ "name": "アントニオ・サリエリ",
+ "born": "1750-08-18",
+ "died": "1825-05-07",
+ "stays": [
+  {
+   "city": "レニャーゴ",
+   "country": "イタリア",
+   "detail": "ヴェネト。当時はヴェネツィア共和国。兄フランチェスコ・アントニオと町のオルガン奏者シモーニに学ぶ",
+   "start": "1750-08-18",
+   "end": "1765",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Salieri_Antonio.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Salieri, Antonio」",
+   "unverified": false,
+   "note": "生没は NDB と同じ（1750-08-18 レニャーゴ生）。ADB は誕生日を8月19日とする。レニャーゴを離れた年は出典になく、ヴェネツィアで学んだ年（1765）を終わりに置いた"
+  },
+  {
+   "city": "ヴェネツィア",
+   "country": "イタリア",
+   "detail": "父の死後、貴族ジョヴァンニ・モチェニーゴに伴われヴェネツィアへ。パチーニとペシェッティに学び、ガスマンに見いだされる",
+   "start": "1765",
+   "end": "1766-06",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Salieri_Antonio.xml",
+   "source_title": "Oesterreichisches Musiklexikon online（オーストリア科学アカデミー）「Salieri, Antonio」",
+   "unverified": false,
+   "note": "ÖML「1765 in Venedig」。ADB はモチェニーゴの件を記す（https://www.deutsche-biographie.de/sfz77609.html）。パドヴァ滞在の説は未確認"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "ガスマンの弟子として到着。住所はゲットヴァイハーガッセ1番地、ザイラーガッセ12番地、シュピーゲルガッセ（死去の家。ÖML は11番地、Wien Geschichte Wiki は17番地）。当時はハプスブルク君主国の首都",
+   "start": "1766-06-15",
+   "end": "1825-05-07",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz77609.html",
+   "source_title": "Allgemeine Deutsche Biographie 30 (1890)「Salieri, Antonio」M. Dietz（Deutsche Biographie）",
+   "unverified": false,
+   "note": "ADB「am 15. Juni 1766 ankam」。没日とウィーン没は NDB・ÖML。住所は Wien Geschichte Wiki（https://www.geschichtewiki.wien.gv.at/Antonio_Salieri）と ÖML。住所ごとの年は出典になし"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "イタリア",
+   "detail": "ヨーゼフ2世の許しを得てイタリアへ。ミラノ・ヴェネツィア・ローマでオペラを作曲・上演（拠点のウィーンの住まいは保つ）",
+   "start": "1778",
+   "end": "1780",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz77609.html",
+   "source_title": "Allgemeine Deutsche Biographie 30 (1890)「Salieri, Antonio」M. Dietz（Deutsche Biographie）",
+   "unverified": false,
+   "note": "ADB「reiste er 1778 nach Italien」、約2年の不在。都市ごとの期間は出典になし。ÖML・Wien Geschichte Wiki も1778-80年"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "オペラ『レ・ダナイード』の上演（1784-04-26初演）",
+   "start": "1784-01",
+   "end": "1784",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz77609.html",
+   "source_title": "Allgemeine Deutsche Biographie 30 (1890)「Salieri, Antonio」M. Dietz（Deutsche Biographie）",
+   "unverified": true,
+   "note": "ADB「Anfangs Jänner 1784」到着。帰路の日付は出典になし（初演後にウィーンへ戻ったとして終わりを1784とした。未確認）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "『レ・ゾラース』（1786）と『タラール』（1787-06-08初演）の上演",
+   "start": "1786-08",
+   "end": "1787",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz77609.html",
+   "source_title": "Allgemeine Deutsche Biographie 30 (1890)「Salieri, Antonio」M. Dietz（Deutsche Biographie）",
+   "unverified": true,
+   "note": "ADB「Anfangs August 1786」到着、『タラール』初演1787-06-08。出発の日付は出典になし（未確認）。ÖML は「1786/87 Paris」"
+  }
+ ],
+ "notes": [
+  "誕生日：NDB・ÖML・Wien Geschichte Wiki は1750-08-18、ADB は8月19日。",
+  "1790年のフランクフルト（レオポルト2世の戴冠）は1か月未満とみて行にしない（期間は出典になし）。",
+  "パリ滞在の終わりの日付は未確認。ADB は「3回の短いパリ滞在」と書く。"
+ ]
+}

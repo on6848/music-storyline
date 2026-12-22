@@ -1,0 +1,47 @@
+{
+ "name": "ヴォイチェフ・ジヴニー",
+ "born": "1756-05-13",
+ "died": "1842-02-21",
+ "stays": [
+  {
+   "city": "ムシェノ",
+   "country": "チェコ",
+   "detail": "ボヘミアで誕生。父はフルート奏者。オルガン奏者クハシュ（J. K. Kuchař）に学ぶ",
+   "start": "1756-05-13",
+   "end": "1790",
+   "kind": "居住",
+   "url": "https://polskabibliotekamuzyczna.pl/encyklopedia/zywny/?lang=en",
+   "source_title": "Polska Biblioteka Muzyczna（PWM）百科「Żywny, Wojciech」B. Chmara-Żaczkiewicz",
+   "unverified": true,
+   "note": "出典は出生地を「チェコ」とのみ書く（ムシェノは手がかりの値、未確認）。誕生日も1756-05-13または1760-04-07の両説。終わりはポーランドに来た年「around 1790」"
+  },
+  {
+   "city": "ジェレチン",
+   "country": "ベラルーシ",
+   "detail": "スウォニム近郊。サピェハ公家の宮廷ピアニスト・音楽教師。当時はポーランド・リトアニア共和国",
+   "start": "1790",
+   "end": "1795",
+   "kind": "居住",
+   "url": "https://polskabibliotekamuzyczna.pl/encyklopedia/zywny/?lang=en",
+   "source_title": "Polska Biblioteka Muzyczna（PWM）百科「Żywny, Wojciech」B. Chmara-Żaczkiewicz",
+   "unverified": true,
+   "note": "出典は在職の年を書かない。始まりは「around 1790」、終わりはワルシャワ移住（ポーランド分割の後）からの置き値（第3次分割1795年）"
+  },
+  {
+   "city": "ワルシャワ",
+   "country": "ポーランド",
+   "detail": "ピアノ教師。死去までクラクフ郊外通り（カルメル会教会の向かい、NIFC では19番地）に住む。ベルナルディン会教会で葬儀、ポヴォンズキ墓地に葬られる",
+   "start": "1795",
+   "end": "1842-02-21",
+   "kind": "居住",
+   "url": "https://polskabibliotekamuzyczna.pl/encyklopedia/zywny/?lang=en",
+   "source_title": "Polska Biblioteka Muzyczna（PWM）百科「Żywny, Wojciech」B. Chmara-Żaczkiewicz",
+   "unverified": true,
+   "note": "出典は「ポーランド分割の後」に定住と書き、年を書かない（始まりは置き値）。没日は21日（20日の可能性も）。NIFC（https://greatcomposers.nifc.pl/en/chopin/catalogs/persons/6302_wojciech-zywny）は「生涯の大半をワルシャワで過ごした」と書く"
+  }
+ ],
+ "notes": [
+  "生年は1756年と1760年の両説（PBM・NIFC とも両方を挙げる）。",
+  "1790年以前のボヘミアでの居住地とサピェハ家での在職期間は出典で確かめられない。"
+ ]
+}

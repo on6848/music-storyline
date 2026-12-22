@@ -1,0 +1,131 @@
+{
+ "name": "アントン・シンドラー",
+ "born": "1795-06-13",
+ "died": "1864-01-16",
+ "stays": [
+  {
+   "city": "メドロフ",
+   "country": "チェコ",
+   "detail": "生地メードル（Meedl）。父ヨーゼフ（教師）から音楽を学ぶ。当時はモラヴィア（オーストリア帝国）",
+   "start": "1795-06-13",
+   "end": null,
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": true,
+   "note": "生地を離れた年は出典になし"
+  },
+  {
+   "city": "オロモウツ",
+   "country": "チェコ",
+   "detail": "オルミュッツ（Olmütz）で少年聖歌隊員。1812年にカジノ協会の管弦楽団のヴァイオリン奏者",
+   "start": null,
+   "end": "1813",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": true,
+   "note": "聖歌隊員になった年は出典になし。終わりは1813/14年のウィーンでの哲学の学業からの置き値"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "1813/14年に哲学を学ぶ。1817〜22年に弁護士事務所で働く。1814年にベートーヴェンと知り合い、1819/20年から無給の秘書。1822年ヨーゼフシュタット劇場の第1ヴァイオリン奏者・指揮者、1825年ケルントナートーア劇場の楽長、1829年同劇場の歌唱学校で美学の教師",
+   "start": "1813",
+   "end": "1831",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": false,
+   "note": "始まりは「1813/14」。1827年はペシュトで音楽教師をしたらしい（下の行）"
+  },
+  {
+   "city": "ペシュト",
+   "country": "ハンガリー",
+   "detail": "音楽教師（「wahrscheinlich」）。当時はハンガリー王国の独立した町（1873年にブダペストへ合併）",
+   "start": "1827",
+   "end": "1829",
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": true,
+   "note": "出典は「1827 wahrscheinlich Musiklehrer in Pest」のみで、期間は未確認。1829年にはウィーンに戻っている"
+  },
+  {
+   "city": "ミュンスター",
+   "country": "ドイツ",
+   "detail": "音楽監督。当時はプロイセン王国",
+   "start": "1831",
+   "end": "1835",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "アーヘン",
+   "country": "ドイツ",
+   "detail": "市の音楽監督、個人教師。当時はプロイセン王国",
+   "start": "1835",
+   "end": "1842",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": false,
+   "note": "1840年代初めにパリとベルリンへ長い旅行（期間は出典になし）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "長期の旅行（ベルリンにも）",
+   "start": "1841",
+   "end": null,
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": true,
+   "note": "出典は「Anfang der 1840er Jahre」の長い旅行とのみ記す。年と期間は未確認（1841は置き値）。終了の記載なし"
+  },
+  {
+   "city": "ミュンスター",
+   "country": "ドイツ",
+   "detail": "",
+   "start": "1842",
+   "end": "1848",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "フランクフルト",
+   "country": "ドイツ",
+   "detail": "当時は自由都市フランクフルト",
+   "start": "1848",
+   "end": "1856",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ボッケンハイム",
+   "country": "ドイツ",
+   "detail": "音楽教師・著述家。当時はヘッセン選帝侯国の独立した町（1895年にフランクフルトへ合併）",
+   "start": "1856",
+   "end": "1864-01-16",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_S/Schindler_Anton.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Schindler, Anton Felix」",
+   "unverified": false,
+   "note": "没地"
+  }
+ ],
+ "notes": [
+  "生地から離れた年と、オロモウツに移った年は出典になし（Oesterreichisches Musiklexikon）",
+  "1840年代初めのパリ・ベルリン旅行の期間は未確認"
+ ]
+}

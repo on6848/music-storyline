@@ -2,7 +2,7 @@
 <html lang="ja">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>西洋音楽史の作曲家の関係：セッションの定義を切り替える Storyline 可視化</title>
+<title>西洋音楽史の人物の関係：セッションの定義を切り替える Storyline 可視化</title>
 <style>
   body { margin: 0 auto; padding: 40px 28px 80px; max-width: 1400px; background: #fff; color: #1F2933;
          font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif; line-height: 1.75; word-break: keep-all; }
@@ -106,14 +106,14 @@
   .unv { color: #B42318; font-weight: 700; display: inline-flex; align-items: center; gap: 4px; }
   .warn { width: 15px; height: 15px; stroke: #B42318; fill: none; stroke-width: 2; }
   ol.refs { font-size: 13px; padding-left: 0; list-style: none; word-break: break-all; }
-  #mapbtn, label:has(#thick), label:has(#indep), label:has(#omethod) { display: none; }
+  #mapbtn, label:has(#indep), label:has(#omethod) { display: none; }
 </style>
 
 <header>
   <svg viewBox="0 0 40 40"><path d="M15 30V8l18-4v22"/><path d="M15 15l18-4"/><ellipse cx="10.5" cy="30" rx="4.5" ry="3.5"/><ellipse cx="28.5" cy="26" rx="4.5" ry="3.5"/></svg>
-  <h1>西洋音楽史の作曲家<span id="nline"></span>人の関係</h1>
+  <h1>西洋音楽史の<span id="nline"></span>人の関係</h1>
 </header>
-<p class="lead">同じ作曲家でも、セッションの定義（居住地・師弟・交流・職と学校・時代様式）を切り替えると、束になる線の組が変わる。</p>
+<p class="lead">同じ人物でも、セッションの定義（居住地・師弟・交流・職と学校・時代様式）を切り替えると、束になる線の組が変わる。</p>
 
 <div class="bar">
   <div class="row">
@@ -125,7 +125,7 @@
   </div>
   <div class="row sub">
     <span id="reldesc"></span>
-    <label><input type="checkbox" id="thick" checked> 線の太さを営業キロにする</label>
+    <label title="Pantheon（Yu et al. 2016）の歴史的人気指数 HPI。段の境目は、収録された人物の HPI の三分位点"><input type="checkbox" id="thick" checked> 線の太さを重要度にする</label>
     <label title="1社が同じ時刻に複数のセッションに属するとき、線を枝に分けて各セッションに入れる（Di Giacomo et al. 2020）"><input type="checkbox" id="branch" checked> 枝分かれ</label>
     <label title="法人別の構造（合併していた期間の束、親子の線を隣に置く並び、吸収・分割で親の線へ寄る曲線、法人別の並び）を使わず、選んだ定義の関係だけで図を作る"><input type="checkbox" id="indep" checked> 法人別を使わずに作る</label>
     <label title="図を切り替えたときに同じ会社を追いやすくするため、図どうしの行の順を近づける方式">並びの方式
@@ -148,16 +148,16 @@
   <p id="loading" class="note-p">図を描いています…</p>
   <svg id="fig" xmlns="http://www.w3.org/2000/svg"></svg>
   <div class="legend" id="legend"></div>
-  <figcaption>図1　西洋音楽史の作曲家の Storyline 可視化（1685〜1971年）</figcaption>
+  <figcaption>図1　西洋音楽史の人物の Storyline 可視化（1663〜1971年）</figcaption>
 </figure>
 <p class="note-p unvp" id="nodate"></p>
 <p class="note-p">※ 線の色は、人物を区別するための色である（生年の順に色相を割り当てた）。色に意味はない。</p>
 
 <h2><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>セッションの定義の比較</h2>
-<p>表3は、セッションの定義ごとに、線がどの程度集まり、どの程度入れ替わるかを比べた表である。母数は図の全ての線（<span id="nline2"></span>本）である。交差の数は、その定義で図を描いたときに、2本の線の上下が入れ替わった回数である。「発見的な並び」は、同じセッションの線を隣に置き、加入が早い線を中心に置く規則による並びである。「探索後の並び」は、発見的な並びを初期値に、交差の数が減る入れ替えを繰り返した並びである。</p>
+<p>表3は、セッションの定義ごとに、線がどの程度集まり、どの程度入れ替わるかを比べた表である。母数は図の全ての線（<span id="nline2"></span>本）である。交差の数は、その定義で図を描いたときに、2本の線の上下が入れ替わった回数である。集まりの上下の順は、交差の数が最少になるように整数計画で求めている。ただし「記録に残る交流」の順は暫定であり、最少とは未証明である。1人が同じ年に複数の集まりに属する場合は、最も長く属する集まりに置いている。</p>
 <table>
   <caption>表3　セッションの定義ごとの指標</caption>
-  <thead><tr><th>セッションの定義</th><th class="num">セッションの数</th><th class="num">1度でもセッションに入る線の割合</th><th class="num">途中から加入した件数</th><th class="num">離脱した件数</th><th class="num">同時に属する線の最大の数</th><th class="num">セッションに入らない線の割合</th><th class="num">交差の数（発見的な並び）</th><th class="num">交差の数（探索後の並び）</th></tr></thead>
+  <thead><tr><th>セッションの定義</th><th class="num">セッションの数</th><th class="num">1度でもセッションに入る線の割合</th><th class="num">途中から加入した件数</th><th class="num">離脱した件数</th><th class="num">同時に属する線の最大の数</th><th class="num">セッションに入らない線の割合</th><th class="num">交差の数</th></tr></thead>
   <tbody id="metrics"></tbody>
 </table>
 
@@ -180,11 +180,11 @@
 <ul class="refs" id="relrefs"></ul>
 </details>
 
-<script src="data.js?v=1797874666" defer></script>
-<script src="data-relations.js?v=1797874666" defer></script>
-<script src="data-stub.js?v=1797874666" defer></script>
-<script src="data-lanes.js?v=1797874666" defer></script>
-<script src="data-order-indep.js?v=1797874666" defer></script>
-<script src="app.js?v=1797874666" defer></script>
+<script src="data.js?v=1797933304" defer></script>
+<script src="data-relations.js?v=1797933304" defer></script>
+<script src="data-stub.js?v=1797933304" defer></script>
+<script src="data-lanes.js?v=1797933304" defer></script>
+<script src="data-order-indep.js?v=1797933304" defer></script>
+<script src="app.js?v=1797933304" defer></script>
 
 </html>

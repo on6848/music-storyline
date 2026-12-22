@@ -1,0 +1,167 @@
+{
+ "name": "エドヴァルド・グリーグ",
+ "born": "1843-06-15",
+ "died": "1907-09-04",
+ "stays": [
+  {
+   "city": "ベルゲン",
+   "country": "ノルウェー",
+   "detail": "生家はノールネスのストランガーテン152番地",
+   "start": "1843-06-15",
+   "end": "1858-09",
+   "kind": "居住",
+   "url": "https://www.kodebergen.no/en/collections/edvard-grieg",
+   "source_title": "KODE（ベルゲン美術館・作曲家記念館、トロルドハウゲンを運営）「Edvard Grieg」",
+   "unverified": false,
+   "note": "1858-09-16 に船でハンブルク経由ライプツィヒへ（NIFC）"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "ライプツィヒ音楽院（1858-10-06 入学）",
+   "start": "1858-09",
+   "end": "1862",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": false,
+   "note": "1860年春に肺の病気。1862年春にベルゲンへ戻る"
+  },
+  {
+   "city": "ベルゲン",
+   "country": "ノルウェー",
+   "detail": "1862年春、故郷で最初の演奏会",
+   "start": "1862",
+   "end": "1863-04",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "コペンハーゲン",
+   "country": "デンマーク",
+   "detail": "父の借金で移る。ガーデに会い、1864年にノルドラークと知り合う",
+   "start": "1863-04",
+   "end": "1865-12",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": false,
+   "note": "NIFC は「1863年春から約2年半」"
+  },
+  {
+   "city": "ローマ",
+   "country": "イタリア",
+   "detail": "イタリア旅行。1865-12-11 にローマ着。イプセンと知り合う",
+   "start": "1865-12-11",
+   "end": "1866-04",
+   "kind": "旅行・滞在",
+   "url": "https://greatcomposers.nifc.pl/en/grieg/routes/50_rome",
+   "source_title": "Narodowy Instytut Fryderyka Chopina, Great Composers「Edvard Grieg / Routes / Rome」",
+   "unverified": false,
+   "note": "NBL も1866年4月にイタリア滞在を終えたと書く"
+  },
+  {
+   "city": "ベルゲン",
+   "country": "ノルウェー",
+   "detail": "数か月",
+   "start": "1866-04",
+   "end": "1866-10",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": true,
+   "note": "NBL は「ベルゲンで数か月の後」とのみ書く。月は前後の行から"
+  },
+  {
+   "city": "オスロ",
+   "country": "ノルウェー",
+   "detail": "当時クリスティアニア。1867-06-11 の結婚後に新居。1871年に音楽協会（Musikforeningen）を創設し1880年まで指揮",
+   "start": "1866-10",
+   "end": "1877-06",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": false,
+   "note": "10月初めに到着（NBL）"
+  },
+  {
+   "city": "セレレズ",
+   "country": "デンマーク",
+   "detail": "1868年夏、モスゴーでピアノ協奏曲を作曲",
+   "start": "1868",
+   "end": "1868",
+   "kind": "旅行・滞在",
+   "url": "https://www.kodebergen.no/en/collections/edvard-grieg",
+   "source_title": "KODE（ベルゲン美術館・作曲家記念館、トロルドハウゲンを運営）「Edvard Grieg」",
+   "unverified": true,
+   "note": "期間は「夏」のみ"
+  },
+  {
+   "city": "ローマ",
+   "country": "イタリア",
+   "detail": "政府の奨学金によるイタリア滞在。リストと2回会う",
+   "start": "1869-12",
+   "end": "1870",
+   "kind": "旅行・滞在",
+   "url": "https://greatcomposers.nifc.pl/en/grieg/routes/50_rome",
+   "source_title": "Narodowy Instytut Fryderyka Chopina, Great Composers「Edvard Grieg / Routes / Rome」",
+   "unverified": true,
+   "note": "NIFC は「1869年のクリスマス前」に到着。終わりの月の記載なし"
+  },
+  {
+   "city": "ウレンスヴァング",
+   "country": "ノルウェー",
+   "detail": "ハルダンゲル。1877年6月末からオーヴレ・ボルヴェ農場、冬の前にロフトフスの宿へ移る（1877〜78年の冬）",
+   "start": "1877-06",
+   "end": "1880",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": true,
+   "note": "1878〜1880年の居場所は NBL に別記がなく、1880年春にベルゲンに定住と書く"
+  },
+  {
+   "city": "ベルゲン",
+   "country": "ノルウェー",
+   "detail": "1880年秋から2季、音楽協会ハルモニエンの指揮者",
+   "start": "1880",
+   "end": "1885",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": false,
+   "note": "1880年春に定住"
+  },
+  {
+   "city": "ファナ",
+   "country": "ノルウェー",
+   "detail": "トロルドハウゲン（ホップ。当時ファナ郡、現ベルゲン市）。1884年に土地を買い、1885年春に完成。KODE は夏の住まいとする",
+   "start": "1885",
+   "end": "1907-09-04",
+   "kind": "居住",
+   "url": "https://nbl.snl.no/Edvard_Grieg",
+   "source_title": "Finn Benestad「Edvard Grieg」Norsk biografisk leksikon（Store norske leksikon）",
+   "unverified": false,
+   "note": "没したのはベルゲン市立病院（KODE）"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "1888-01-01 ブロツキー宅でチャイコフスキー、ブラームスと会食。1888-04-12 にもライプツィヒから手紙",
+   "start": "1887-12",
+   "end": "1888-04",
+   "kind": "旅行・滞在",
+   "url": "https://en.tchaikovsky-research.net/pages/Edvard_Grieg",
+   "source_title": "Tchaikovsky Research「Edvard Grieg」",
+   "unverified": true,
+   "note": "到着と出発の日は出典になし。12月はブロツキーとのソナタ第3番の演奏の時期の手がかりによる"
+  }
+ ],
+ "notes": [
+  "1880年代以降の冬の外国滞在（ライプツィヒ、コペンハーゲン、オスロなど）は、期間を確かめられた1887〜88年のライプツィヒのみ書いた",
+  "1884年と1899年3〜4月のローマ旅行（NIFC）は期間が1か月以上か確かめていないため行にしていない"
+ ]
+}

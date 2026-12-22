@@ -1,0 +1,83 @@
+{
+ "name": "ユゼフ・エルスネル",
+ "born": "1769-06-01",
+ "died": "1854-04-18",
+ "stays": [
+  {
+   "city": "グロトクフ",
+   "country": "ポーランド",
+   "detail": "生地（当時はシュレージエンのグロットカウ）",
+   "start": "1769-06-01",
+   "end": "1781",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118688855.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Elsner, Joseph」",
+   "unverified": false,
+   "note": "生年は ADB が1769年6月1日、NDB が1766年6月1日。NIFC も1769年"
+  },
+  {
+   "city": "ヴロツワフ",
+   "country": "ポーランド",
+   "detail": "ブレスラウ。1781年からドミニコ会教会の少年歌手、学校に通う",
+   "start": "1781",
+   "end": "1789",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118688855.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Elsner, Joseph」",
+   "unverified": false,
+   "note": "ADB は約10年の滞在と書く。NDB は1789年に短く医学を学んだのちウィーンへ行ったと書くため、終わりを1789年とした"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "医学を学んだのち音楽に転じる",
+   "start": "1789",
+   "end": "1791",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118688855.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Elsner, Joseph」",
+   "unverified": false,
+   "note": "年は NDB（1789年）。ウィーンを離れた月は記載なし"
+  },
+  {
+   "city": "ブルノ",
+   "country": "チェコ",
+   "detail": "劇場のヴァイオリン奏者（当時はモラヴィアのブリュン）",
+   "start": "1791",
+   "end": "1792",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118688855.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Elsner, Joseph」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "リヴィウ",
+   "country": "ウクライナ",
+   "detail": "ドイツ・オペラの第2楽長、のち音楽監督（当時はガリツィアのレンベルク、ハプスブルク領）",
+   "start": "1792",
+   "end": "1799",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118688855.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Elsner, Joseph」",
+   "unverified": false,
+   "note": "ADB は1792〜99年に音楽監督と書く"
+  },
+  {
+   "city": "ワルシャワ",
+   "country": "ポーランド",
+   "detail": "劇場の楽長（1799〜1820年）、1821年から音楽院の院長。没地はワルシャワ近郊のエルスネロヴォ（現在はワルシャワ市内）",
+   "start": "1799",
+   "end": "1854-04-18",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/118688855.html",
+   "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Elsner, Joseph」",
+   "unverified": false,
+   "note": "没日は NDB。1815年からポーランド王国"
+  }
+ ],
+ "notes": [
+  "パリでの成功、ドレスデンでのヴェーバーとの面識、ポズナンでの E. T. A. ホフマンとの交友（NDB）は年と期間の記載がなく、行にしていない（https://www.deutsche-biographie.de/118688855.html）",
+  "生年の食い違い：ADB・NIFC 1769年、NDB 1766年（https://greatcomposers.nifc.pl/en/chopin/catalogs/persons/10041_jozef-elsner）"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "name": "ヨハン・クリストフ・バッハ",
+ "born": "1671-06-16",
+ "died": "1721-02-22",
+ "stays": [
+  {
+   "city": "エアフルト",
+   "country": "ドイツ",
+   "detail": "生地（父アンブロジウスはエアフルトの町楽師）",
+   "start": "1671-06-16",
+   "end": "1671-10",
+   "kind": "居住",
+   "url": "https://archive.org/download/johannsebastianb01spituoft/johannsebastianb01spituoft_djvu.txt",
+   "source_title": "Philipp Spitta, Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685-1750, vol. 1, trans. Clara Bell & J. A. Fuller-Maitland (London: Novello, 1899)（Internet Archive のトロント大学蔵本テキスト）",
+   "unverified": false,
+   "note": "Spitta：『born June 16, 1671』、同年10月に父がアイゼナハへ移る。出生地エアフルトは Deutsche Biographie の索引（https://www.deutsche-biographie.de/sfz1705.html）でも確認。1701年以前の日付はユリウス暦（Spitta の注）"
+  },
+  {
+   "city": "アイゼナハ",
+   "country": "ドイツ",
+   "detail": "父アンブロジウスの家",
+   "start": "1671-10",
+   "end": "1686",
+   "kind": "居住",
+   "url": "https://archive.org/download/johannsebastianb01spituoft/johannsebastianb01spituoft_djvu.txt",
+   "source_title": "Philipp Spitta, Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685-1750, vol. 1, trans. Clara Bell & J. A. Fuller-Maitland (London: Novello, 1899)（Internet Archive のトロント大学蔵本テキスト）",
+   "unverified": false,
+   "note": "Spitta：『In October of the same year Ambrosius moved to Eisenach』。1686年にエアフルトへ送られる"
+  },
+  {
+   "city": "エアフルト",
+   "country": "ドイツ",
+   "detail": "パッヘルベルのもとで3年の修業。最後の年に聖トーマス教会のオルガン奏者",
+   "start": "1686",
+   "end": "1689",
+   "kind": "居住",
+   "url": "https://archive.org/download/johannsebastianb01spituoft/johannsebastianb01spituoft_djvu.txt",
+   "source_title": "Philipp Spitta, Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685-1750, vol. 1, trans. Clara Bell & J. A. Fuller-Maitland (London: Novello, 1899)（Internet Archive のトロント大学蔵本テキスト）",
+   "unverified": true,
+   "note": "Spitta：『sent his eldest son ... to Erfurt, in 1686, where for three years he enjoyed the instruction of ... Johann Pachelbel』。終わりの年は「3年」からの置き値。NDB（J. S. バッハの項）は1689年から『Erfurt, Arnstadt und Ohrdruf』でオルガン奏者と記す"
+  },
+  {
+   "city": "アルンシュタット",
+   "country": "ドイツ",
+   "detail": "一時、老ハインリヒ・バッハの職務を代行",
+   "start": "1689",
+   "end": "1690",
+   "kind": "居住",
+   "url": "https://archive.org/download/johannsebastianb01spituoft/johannsebastianb01spituoft_djvu.txt",
+   "source_title": "Philipp Spitta, Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685-1750, vol. 1, trans. Clara Bell & J. A. Fuller-Maitland (London: Novello, 1899)（Internet Archive のトロント大学蔵本テキスト）",
+   "unverified": true,
+   "note": "Spitta：『now turned to Arnstadt, where for a time he performed the duties of ... Heinrich Bach』。期間の年は出典に明記なし（エアフルトの3年の後、1690年オールドルフ就職の前）"
+  },
+  {
+   "city": "オールドルフ",
+   "country": "ドイツ",
+   "detail": "聖ミヒャエル教会（町の主教会）のオルガン奏者。1694年10月に結婚、1695年から弟ヨハン・ゼバスティアンを引き取る",
+   "start": "1690",
+   "end": "1721-02-22",
+   "kind": "居住",
+   "url": "https://archive.org/download/johannsebastianb01spituoft/johannsebastianb01spituoft_djvu.txt",
+   "source_title": "Philipp Spitta, Johann Sebastian Bach: His Work and Influence on the Music of Germany, 1685-1750, vol. 1, trans. Clara Bell & J. A. Fuller-Maitland (London: Novello, 1899)（Internet Archive のトロント大学蔵本テキスト）",
+   "unverified": false,
+   "note": "Spitta：『in 1690, sought and obtained employment. He was appointed organist of the principal church』『He died February 22, 1721』。教会名は Bach in Thüringen（アルンシュタット市文化局ほか、https://www.bach-thueringen.de/en/w/ohrdruf-bach-family）の『Michaeliskirche』"
+  }
+ ],
+ "notes": [
+  "生没の日は Spitta（1899年英訳版）による。Deutsche Biographie の索引は生地エアフルト・没地オールドルフ、1671–1721 の年のみ",
+  "J. S. バッハの項の NDB は『1689 Organist in Erfurt, Arnstadt und Ohrdruf』とまとめて書き、オールドルフ就職を1690年とする Spitta と1年ずれる",
+  "Wikipedia（手がかり）の生没日 1671-06-16・1721-02-22 は Spitta と一致"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "クリスティアン・ゴットロープ・ネーフェ",
+ "born": "1748-02-05",
+ "died": "1798-01-26",
+ "stays": [
+  {
+   "city": "ケムニッツ",
+   "country": "ドイツ",
+   "detail": "生地。仕立屋の子。教会の少年聖歌隊員で、オルガン奏者ヴィルヘルミに学ぶ（当時はザクセン選帝侯領）",
+   "start": "1748-02-05",
+   "end": "1769",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz70874.html",
+   "source_title": "Deutsche Biographie「Neefe, Christian Gottlob」（NDB 19巻 1999、K. Küster／ADB 23巻 1886、M. Fürstenau）",
+   "unverified": false,
+   "note": "NDB：『* 5.2.1748 Chemnitz』、1760年から聖歌隊員として作曲。終わりはライプツィヒ大学入学（1769年）"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "ライプツィヒ大学で法学（1769〜71年）。J. A. ヒラーと交わり、ジングシュピールを作曲",
+   "start": "1769",
+   "end": "1776",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz70874.html",
+   "source_title": "Deutsche Biographie「Neefe, Christian Gottlob」（NDB 19巻 1999、K. Küster／ADB 23巻 1886、M. Fürstenau）",
+   "unverified": false,
+   "note": "NDB：『1769-71 studierte er Jura an der Univ. Leipzig』『1776 übernahm er von Hiller die musikalische Leitung der Seylerschen Theatergesellschaft』。ADB は劇団の引き継ぎを1777年（劇団はドレスデンで公演中）とし、1年食い違う"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "",
+   "detail": "ザイラー劇団の音楽監督として巡業（ドレスデン、フランクフルト・アム・マインなど）。フランクフルトで女優ツィンクと結婚",
+   "start": "1776",
+   "end": "1779-10",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz70874.html",
+   "source_title": "Deutsche Biographie「Neefe, Christian Gottlob」（NDB 19巻 1999、K. Küster／ADB 23巻 1886、M. Fürstenau）",
+   "unverified": false,
+   "note": "NDB：1776年に劇団の音楽監督。ADB：劇団はドレスデンからフランクフルトへ移り、1779年にザイラーがフランクフルトから逃れた後、グロスマン＝ヘルムート劇団に移る。各都市の滞在期間は出典になし"
+  },
+  {
+   "city": "ボン",
+   "country": "ドイツ",
+   "detail": "グロスマン＝ヘルムート劇団の音楽監督、1781年から宮廷オルガン奏者（ケルン選帝侯の宮廷）。1794年のフランス軍占領後もボンに残る（当時はケルン選帝侯領）",
+   "start": "1779-10",
+   "end": "1796",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz70874.html",
+   "source_title": "Deutsche Biographie「Neefe, Christian Gottlob」（NDB 19巻 1999、K. Küster／ADB 23巻 1886、M. Fürstenau）",
+   "unverified": false,
+   "note": "ADB：『N. kam nach Bonn im October 1779』。劇団の年ごとのミュンスターなどへの巡業に同行（ADB、期間の記載なし）。NDB：『1796 wurde er … Theaterkapellmeister in Dessau』"
+  },
+  {
+   "city": "デッサウ",
+   "country": "ドイツ",
+   "detail": "ボッサング一座の劇場楽長。没地（当時はアンハルト＝デッサウ侯国）",
+   "start": "1796",
+   "end": "1798-01-26",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz70874.html",
+   "source_title": "Deutsche Biographie「Neefe, Christian Gottlob」（NDB 19巻 1999、K. Küster／ADB 23巻 1886、M. Fürstenau）",
+   "unverified": false,
+   "note": "NDB：『† 26.1.1798 Dessau』。ADB：1796年末にデッサウへ向かう途中ライプツィヒで選帝侯に会う"
+  }
+ ],
+ "notes": [
+  "1782年9月30日付の自伝がフランクフルト・アム・マインで書かれている（ADB）。一時の滞在で期間は不明のため行にしない。"
+ ]
+}

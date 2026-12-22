@@ -1,0 +1,95 @@
+{
+ "name": "アントン・ライヒャ",
+ "born": "1770-02-26",
+ "died": "1836-05-28",
+ "stays": [
+  {
+   "city": "プラハ",
+   "country": "チェコ",
+   "detail": "誕生。当時はボヘミア王国（ハプスブルク君主国）",
+   "start": "1770-02-26",
+   "end": "1780",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz75896.html",
+   "source_title": "Neue Deutsche Biographie 21 (2003)「Reicha, Anton」M. Brück／ADB 27 (1888) H. M. Schletterer（Deutsche Biographie）",
+   "unverified": true,
+   "note": "NDB は父をクラトヴィ（Klattau）のパン屋・町楽師と書き、幼年期の居住地を明記しない。ADB は9歳でプラハの十字架教会の少年聖歌隊に入ったと書く。1780年までの居住地は未確認。誕生日は NDB と Baker が2月26日、ADB が2月27日"
+  },
+  {
+   "city": "ヴァラーシュタイン",
+   "country": "ドイツ",
+   "detail": "おじヨーゼフ・ライヒャ（エッティンゲン＝ヴァラーシュタイン侯の宮廷楽団のチェロ奏者）の養子となる。当時はエッティンゲン＝ヴァラーシュタイン侯領",
+   "start": "1780",
+   "end": "1785",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz75896.html",
+   "source_title": "Neue Deutsche Biographie 21 (2003)「Reicha, Anton」M. Brück／ADB 27 (1888) H. M. Schletterer（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「1780 ... zu seinem Onkel Josef nach Wallerstein」"
+  },
+  {
+   "city": "ボン",
+   "country": "ドイツ",
+   "detail": "選帝侯の宮廷楽団と国民劇場の管弦楽団でフルート・ヴァイオリンを弾く。1789年からボン大学で哲学を学ぶ。当時はケルン選帝侯領",
+   "start": "1785",
+   "end": "1794",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz75896.html",
+   "source_title": "Neue Deutsche Biographie 21 (2003)「Reicha, Anton」M. Brück／ADB 27 (1888) H. M. Schletterer（Deutsche Biographie）",
+   "unverified": false,
+   "note": "Baker も1785年にボンに落ち着いたと書く（https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/reicha-rejcha-antoine-joseph-antonin-or-anton）。終わりはフランス軍のボン占領"
+  },
+  {
+   "city": "ハンブルク",
+   "country": "ドイツ",
+   "detail": "ピアノ・和声・作曲を教える",
+   "start": "1794",
+   "end": "1799",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz75896.html",
+   "source_title": "Neue Deutsche Biographie 21 (2003)「Reicha, Anton」M. Brück／ADB 27 (1888) H. M. Schletterer（Deutsche Biographie）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "劇場作曲家として身を立てようとする",
+   "start": "1799",
+   "end": "1801",
+   "kind": "居住",
+   "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/reicha-rejcha-antoine-joseph-antonin-or-anton",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reicha (Rejcha), Antoine」（encyclopedia.com 収録）",
+   "unverified": true,
+   "note": "Baker はウィーン移住を1801年、NDB は「um 1802」とする。終わりの年は出典で食い違う"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "アルブレヒツベルガーとサリエリに学ぶ。ハイドン・ベートーヴェンと交流。当時はハプスブルク君主国",
+   "start": "1801",
+   "end": "1808",
+   "kind": "居住",
+   "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/reicha-rejcha-antoine-joseph-antonin-or-anton",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Reicha (Rejcha), Antoine」（encyclopedia.com 収録）",
+   "unverified": false,
+   "note": "NDB は始まりを1802年ごろとする"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "1818年からパリ音楽院の対位法・フーガの教授。1829年帰化",
+   "start": "1808",
+   "end": "1836-05-28",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz75896.html",
+   "source_title": "Neue Deutsche Biographie 21 (2003)「Reicha, Anton」M. Brück／ADB 27 (1888) H. M. Schletterer（Deutsche Biographie）",
+   "unverified": false,
+   "note": "没日・パリ没は NDB と Baker で一致"
+  }
+ ],
+ "notes": [
+  "誕生日：NDB・Baker は1770-02-26、ADB は2月27日。コトバンクの検索結果の抜粋（ブリタニカ小項目）は6月26日と示したが、ページを開けず未確認。",
+  "1780年以前の居住（プラハかクラトヴィか）は出典で確かめられない。"
+ ]
+}

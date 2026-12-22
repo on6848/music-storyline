@@ -1,0 +1,144 @@
+{
+ "name": "アントン・ブルックナー",
+ "born": "1824-09-04",
+ "died": "1896-10-11",
+ "stays": [
+  {
+   "city": "アンスフェルデン",
+   "country": "オーストリア",
+   "detail": "オーバーエスターライヒ。父の勤める村の学校（生家）。当時オーストリア帝国",
+   "start": "1824-09-04",
+   "end": "1835",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_B/Bruckner_Anton_1.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Bruckner, Familie」（Joseph Anton (II) の項）",
+   "unverified": false,
+   "note": "生年月日・生地は Oesterreichisches Musiklexikon online と NDB で確認。終わりの年はヘルシングへの移住（NDB「1835」）による"
+  },
+  {
+   "city": "ヘルシング",
+   "country": "オーストリア",
+   "detail": "リンツ近郊。いとこ J. B. ヴァイスの家で教育を受ける",
+   "start": "1835",
+   "end": "1837",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz6007.html",
+   "source_title": "Neue Deutsche Biographie 2 (1955)「Bruckner, Josef Anton」（W. Gerstenberg、Deutsche Biographie）",
+   "unverified": true,
+   "note": "開始 1835 は NDB で確認。終わりは父の死（1837）後の聖フローリアン入りの年を置いた。手がかり：1836年に父の病でアンスフェルデンへ戻ったとする説もあり未確認"
+  },
+  {
+   "city": "ザンクト・フローリアン",
+   "country": "オーストリア",
+   "detail": "アウグスティノ修道参事会修道院の少年聖歌隊",
+   "start": "1837",
+   "end": "1840",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%83%96%E3%83%AB%E3%83%83%E3%82%AF%E3%83%8A%E3%83%BC-3168096",
+   "source_title": "日本大百科全書(ニッポニカ)「ブルックナー」（コトバンク）",
+   "unverified": false,
+   "note": "日本大百科全書「37年にザンクト・フロリアン修道院の聖歌隊に入った」。終わりはリンツの教員養成課程（1840）による"
+  },
+  {
+   "city": "リンツ",
+   "country": "オーストリア",
+   "detail": "教員養成課程（プレパランディ）。ABCD：1840-10-20 開講",
+   "start": "1840",
+   "end": "1841",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz6007.html",
+   "source_title": "Neue Deutsche Biographie 2 (1955)「Bruckner, Josef Anton」（W. Gerstenberg、Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「1840–41」"
+  },
+  {
+   "city": "ヴィントハーク",
+   "country": "オーストリア",
+   "detail": "ヴィントハーク・バイ・フライシュタット。学校の助教師",
+   "start": "1841",
+   "end": "1843",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz6007.html",
+   "source_title": "Neue Deutsche Biographie 2 (1955)「Bruckner, Josef Anton」（W. Gerstenberg、Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB：1843年まで。開始の年は日本大百科全書（1840–41年の養成課程の後）による"
+  },
+  {
+   "city": "クローンシュトルフ",
+   "country": "オーストリア",
+   "detail": "シュタイアー近郊。学校の助教師。エンスのツェネッティに師事",
+   "start": "1843",
+   "end": "1845",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz6007.html",
+   "source_title": "Neue Deutsche Biographie 2 (1955)「Bruckner, Josef Anton」（W. Gerstenberg、Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「1843–45」"
+  },
+  {
+   "city": "ザンクト・フローリアン",
+   "country": "オーストリア",
+   "detail": "修道院付属学校の教師、1848年から修道院のオルガニスト",
+   "start": "1845",
+   "end": "1855",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz6007.html",
+   "source_title": "Neue Deutsche Biographie 2 (1955)「Bruckner, Josef Anton」（W. Gerstenberg、Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB：1845年から約11年。終わりはリンツ大聖堂オルガニスト就任（NDB・日本大百科全書は1855年、ブリタニカは1856年）による"
+  },
+  {
+   "city": "リンツ",
+   "country": "オーストリア",
+   "detail": "リンツ大聖堂（旧大聖堂）のオルガニスト。ABCD：1856-01-25 に正式採用の試験演奏",
+   "start": "1855",
+   "end": "1868",
+   "kind": "居住",
+   "url": "https://kotobank.jp/word/%E3%83%96%E3%83%AB%E3%83%83%E3%82%AF%E3%83%8A%E3%83%BC-3168096",
+   "source_title": "日本大百科全書(ニッポニカ)「ブルックナー」（コトバンク）",
+   "unverified": false,
+   "note": "日本大百科全書は1855年末、ブリタニカ国際大百科事典は1856年。終わりはウィーン音楽院教授就任（1868、NDB）"
+  },
+  {
+   "city": "バート・クロイツェン",
+   "country": "オーストリア",
+   "detail": "神経の不調による療養（水治療院）",
+   "start": "1867-05",
+   "end": "1867-08",
+   "kind": "旅行・滞在",
+   "url": "https://abcd.acdh-dev.oeaw.ac.at/archiv/event/detail/186708155/",
+   "source_title": "Anton Bruckner Chronologie Datenbank（ABCD、オーストリア科学アカデミー ACDH）「15.8.1867」",
+   "unverified": true,
+   "note": "療養の事実は Oesterreichisches Musiklexikon online で確認（日付なし）。ABCD は1867-08-15 の療養所の領収書を記す。開始の月（5月）は手がかりの値で未確認"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "ヴェーリンガー通り41番地（1868〜1876）、ヘスガッセ7番地（1877〜1895）、ベルヴェデーレ上宮の管理人棟（1895〜没）",
+   "start": "1868",
+   "end": "1896-10-11",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Anton_Bruckner",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Anton Bruckner」",
+   "unverified": false,
+   "note": "住所と年は Wien Geschichte Wiki。没日・没地は Oesterreichisches Musiklexikon online・NDB で確認。転居の月は出典になし。夏はシュタイアーなどで作曲（ÖML、年の記載なし）"
+  },
+  {
+   "city": "マリエンバート",
+   "country": "チェコ",
+   "detail": "現マリアーンスケー・ラーズニェ。4週間の湯治。帰途バイロイトのワーグナーを訪問",
+   "start": "1873-08",
+   "end": "1873-09",
+   "kind": "旅行・滞在",
+   "url": "https://abcd.acdh-dev.oeaw.ac.at/archiv/event/detail/187309195/",
+   "source_title": "Anton Bruckner Chronologie Datenbank（ABCD、オーストリア科学アカデミー ACDH）「19.9.1873」（Linzer Volksblatt Nr. 216 の記事）",
+   "unverified": true,
+   "note": "「vierwöchige Kur」の記載。月は記事の日付（1873-09-19）から逆算した値で、開始の月は未確認。当時オーストリア帝国ボヘミア"
+  }
+ ],
+ "notes": [
+  "ウィーン在住中の夏の滞在（シュタイアー、聖フローリアンなど）は ÖML に記載があるが、期間の記載がないため行にしていない",
+  "1871年のロンドン（オルガン演奏）、1876年・1882年のバイロイト、1884年のライプツィヒは1か月未満のため行にしていない",
+  "埋葬は聖フローリアン修道院（Wien Geschichte Wiki・日本大百科全書）"
+ ]
+}

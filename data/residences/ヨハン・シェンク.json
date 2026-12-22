@@ -1,0 +1,47 @@
+{
+ "name": "ヨハン・シェンク",
+ "born": "1761-11-30",
+ "died": "1836-12-29",
+ "stays": [
+  {
+   "city": "ヴィーナー・ノイシュタット",
+   "country": "オーストリア",
+   "detail": "生地。大聖堂の歌手トマゼッリに歌とクラヴィーアを学ぶ",
+   "start": "1761-11-30",
+   "end": "1771",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz78184.html",
+   "source_title": "Deutsche Biographie「Schenk, Johann」（ADB 31巻 1890、H. M. Schletterer）",
+   "unverified": true,
+   "note": "ADB：『am 30. November 1761 in Wiener-Neustadt geboren』『Zehnjährig kam er dann als Chorknabe nach Baden』。終わりは1761年生として10歳の年を置いた値。Beethoven-Haus Bonn は生年を1753年とし、その場合は1763年ごろになる"
+  },
+  {
+   "city": "バーデン",
+   "country": "オーストリア",
+   "detail": "少年聖歌隊員。学校教師・合唱指揮者ヨーゼフ・シュトルに通奏低音・ヴァイオリンを学ぶ",
+   "start": "1771",
+   "end": "1774",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz78184.html",
+   "source_title": "Deutsche Biographie「Schenk, Johann」（ADB 31巻 1890、H. M. Schletterer）",
+   "unverified": true,
+   "note": "始まりは上と同じ置き値。終わりは、ウィーンでヴァーゲンザイルの門下に入った『Anfangs 1774』から置いた値。ウィーンへ移った年は出典になし"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "大司教ミガッツィ枢機卿に推薦され、説教師シュネラーの後見を受ける。1774年からヴァーゲンザイルに師事。作曲家・音楽教師。没地",
+   "start": "1774",
+   "end": "1836-12-29",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz78184.html",
+   "source_title": "Deutsche Biographie「Schenk, Johann」（ADB 31巻 1890、H. M. Schletterer）",
+   "unverified": true,
+   "note": "ADB：ウィーンが『sein bleibender Aufenthalt』となる。移った年は書かれず、1774年はヴァーゲンザイルへの入門の年。没日は ADB の『29. December 1836』、没地は Deutsche Biographie 索引の Sterbeort Wien。夏にアウエルスペルク侯の領地に長く客として滞在（ADB、期間・場所の記載なし）"
+  }
+ ],
+ "notes": [
+  "生年の食い違い：ADB と Deutsche Biographie 索引は1761年、Beethoven-Haus Bonn は1753年（手がかりの事典類は、1761年はシェンク自身の自伝の誤りとする）。born は確かめた ADB の値を書いた。",
+  "ウィーン以前の2行の年は生年1761年を前提にした置き値で未確認。"
+ ]
+}

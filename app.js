@@ -2,7 +2,7 @@
 // セッション（線を近づける集まり）の定義は、切り替えボタンで選ぶ。
 
 // ---- 共通の定数と関数 -------------------------------------------------------
-const ML = 150, FAM = 22, ROW = 26, LW = 5, CW = 18, TOP = 104, GGAP = 84, LEAD = 30;
+const ML = 250, FAM = 22, ROW = 26, LW = 5, CW = 18, TOP = 104, GGAP = 84, LEAD = 30;
 // 横軸は区間ごとに 1 年の幅（px）を変える。[開始年, 1年の幅]
 // 横軸：1 年の幅を、その年の出来事（設立・吸収・分割・合併・改称）の数から決める。
 // 出来事が多い年ほど広くし、線の出入りが重ならないようにする。1 年の幅＝BASE＋PER×（前後 1 年を含めた出来事の数）。
@@ -80,7 +80,7 @@ function labelColor(l) {
 }
 // 線の太さ：営業キロを 10 倍ごとの 4 段階に分ける（10km 未満、10〜100km、100〜1,000km、1,000km 以上）。
 // 営業キロの値がない線（現存しない会社、施設のみを持つ事業者の一部）は、最も細い段階にする。
-const TIERS = [[0, 3, '10km 未満'], [10, 4.5, '10〜100km'], [100, 6.5, '100〜1,000km'], [1000, 9, '1,000km 以上']];
+const TIERS = TIERS_DEF;   // 重要度（Pantheon の HPI）の段：[下限, 線の太さ px, 凡例の文字]。gen.py が data-stub.js に書く
 let thick = true, branchOn = true, indepOn = true;   // indepOn：法人別の構造を使わず、各定義の関係だけで図を作る   // branchOn：枝分かれを描く
 const widthOf = l => { if (!thick) return LW; const k = SIZE.km[l.id]; return k == null ? TIERS[0][1] : TIERS.filter(t => k >= t[0]).pop()[1]; };
 const gap = () => thick ? 10 : 6;   // 束の中の線の間隔。太い線どうしが重ならない値にする
@@ -716,14 +716,13 @@ const METRICS = Object.fromEntries(Object.keys(RELS).map(k => [k, metrics(k)]));
 $('metrics').innerHTML = Object.entries(RELS).map(([k, r]) => {
   const m = METRICS[k];
   return `<tr><td>${esc(r.name)}</td><td class="num">${m.sessions}</td><td class="num">${pct(m.cover)}</td><td class="num">${m.joins}</td>`
-       + `<td class="num">${m.leaves}</td><td class="num">${m.max}</td><td class="num">${pct(m.lone)}</td><td class="num" id="mh-${k}">…</td><td class="num" id="mc-${k}">…</td></tr>`;
+       + `<td class="num">${m.leaves}</td><td class="num">${m.max}</td><td class="num">${pct(m.lone)}</td><td class="num" id="mc-${k}">…</td></tr>`;
 }).join('');
 // 表3 の交差の数は重い計算のため、図を表示したあとで 1 つずつ数える
 function fillCrossings(keys) {
   if (!keys.length) return;
   const k = keys[0];
   setTimeout(() => {
-    $('mh-' + k).textContent = (k === 'base' ? 0 : countCrossings(layout(k, { noSaved: true }))).toLocaleString();
     $('mc-' + k).textContent = countCrossings(layout(k)).toLocaleString();
     fillCrossings(keys.slice(1));
   }, 300);
@@ -990,9 +989,10 @@ function drawHueWheel() {
 // 凡例：記号の見本＋短い名前
 const sw = (body, w = 46) => `<svg width="${w}" height="22" viewBox="0 0 ${w} 22" fill="none" stroke="${SUB}" stroke-width="3" stroke-linecap="round">${body}</svg>`;
 $('legend').innerHTML = [
-  [sw(`<path d="M8 11H38"/><circle cx="7" cy="11" r="4.2" fill="#fff" stroke-width="2.4"/><circle cx="39" cy="11" r="3.2" fill="#fff" stroke-width="2"/>`), '1人の作曲家（生年〜没年）'],
+  [sw(`<path d="M8 11H38"/><circle cx="7" cy="11" r="4.2" fill="#fff" stroke-width="2.4"/><circle cx="39" cy="11" r="3.2" fill="#fff" stroke-width="2"/>`), '1人の人物（生年〜没年）'],
   [sw(`<rect x="9" y="1" width="28" height="20" rx="5" fill="${BAND}" stroke="none"/><path d="M2 3C7 3 7 8 12 8H34C39 8 39 3 44 3M2 14H44"/>`), '集まり・場所の区間（y 軸の位置は全ての年で同じ）'],
   [sw('<path d="M2 11H44" stroke-width="1"/><path d="M14 11H32" stroke-width="4" stroke-linecap="butt"/>'), '1年の幅を広げた年（出来事が多い年）'],
+  ...TIERS.map(([, w, t]) => [sw(`<path d="M6 11H40" stroke-width="${w}"/>`), t]),
 ].map(([s, t]) => `<span>${s}${t}</span>`).join('');
 
 // 表1：線の始点・終点・合併期間と EXTRA から出来事を作る（同じ日付・同じ文は 1 行にまとめる）

@@ -1,0 +1,95 @@
+{
+ "name": "アルベルト・ディートリヒ",
+ "born": "1829-08-28",
+ "died": "1908-11-19",
+ "stays": [
+  {
+   "city": "ゴルク",
+   "country": "ドイツ",
+   "detail": "マイセン近郊の森林官舎（Forsthaus Golk、当時ザクセン王国）。生地",
+   "start": "1829-08-28",
+   "end": "1842",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dietrich-albert-hermann",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Dietrich, Albert (Hermann)」（Encyclopedia.com）",
+   "unverified": true,
+   "note": "生地のみ出典にあり。1842年までここに住んだという記載はない"
+  },
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "J. オットーに師事",
+   "start": "1842",
+   "end": "1847",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dietrich-albert-hermann",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Dietrich, Albert (Hermann)」（Encyclopedia.com）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "モシェレス、リーツに師事",
+   "start": "1847",
+   "end": "1851",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dietrich-albert-hermann",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Dietrich, Albert (Hermann)」（Encyclopedia.com）",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "デュッセルドルフ",
+   "country": "ドイツ",
+   "detail": "シューマンの近くに住むため移住。シューマン家に毎日通う",
+   "start": "1851",
+   "end": "1855",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofj017082mbp",
+   "source_title": "Albert Dietrich, J. V. Widmann, Recollections of Johannes Brahms（Dora E. Hecht 訳, Charles Scribner's Sons, New York, 1899; Internet Archive）",
+   "unverified": false,
+   "note": "Dietrich の回想は「1851年秋」"
+  },
+  {
+   "city": "ボン",
+   "country": "ドイツ",
+   "detail": "定期演奏会の指揮者（1855）、市の音楽監督（1859から、Baker's）",
+   "start": "1855",
+   "end": "1861",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofj017082mbp",
+   "source_title": "Albert Dietrich, J. V. Widmann, Recollections of Johannes Brahms（Dora E. Hecht 訳, Charles Scribner's Sons, New York, 1899; Internet Archive）",
+   "unverified": false,
+   "note": "1861年春にオルデンブルクへ"
+  },
+  {
+   "city": "オルデンブルク",
+   "country": "ドイツ",
+   "detail": "大公の宮廷楽団の楽長",
+   "start": "1861",
+   "end": "1890",
+   "kind": "居住",
+   "url": "https://archive.org/details/recollectionsofj017082mbp",
+   "source_title": "Albert Dietrich, J. V. Widmann, Recollections of Johannes Brahms（Dora E. Hecht 訳, Charles Scribner's Sons, New York, 1899; Internet Archive）",
+   "unverified": false,
+   "note": "着任は1861年春（Dietrich の回想）。退職1890年は Baker's"
+  },
+  {
+   "city": "ベルリン",
+   "country": "ドイツ",
+   "detail": "退職後に移住。1899年に王立教授",
+   "start": "1890",
+   "end": "1908-11-19",
+   "kind": "居住",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/dietrich-albert-hermann",
+   "source_title": "Baker's Biographical Dictionary of Musicians「Dietrich, Albert (Hermann)」（Encyclopedia.com）",
+   "unverified": false,
+   "note": ""
+  }
+ ],
+ "notes": [
+  "没日は Baker's が1908-11-19、Deutsche Biographie は「19./20.11.1908」とする",
+  "生地を Golk とするのは Baker's と Deutsche Biographie（索引項目）"
+ ]
+}

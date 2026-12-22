@@ -1,0 +1,180 @@
+{
+ "name": "フェルディナント・ヒラー",
+ "born": "1811-10-24",
+ "died": "1885-05-10",
+ "stays": [
+  {
+   "city": "フランクフルト",
+   "country": "ドイツ",
+   "detail": "生地。商家に生まれる。当時はフランクフルト大公国",
+   "start": "1811-10-24",
+   "end": "1825",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB：7歳ごろから A. シュミットにピアノを学ぶ"
+  },
+  {
+   "city": "ヴァイマル",
+   "country": "ドイツ",
+   "detail": "フンメルに師事（留学）",
+   "start": "1825",
+   "end": "1827",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB・Grove とも1825年からフンメルに学ぶ。終わりは1827年のウィーン行き"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "フンメルに同行。病床のベートーヴェンを訪ね、シューベルト、グリルパルツァーと知り合う",
+   "start": "1827-03-06",
+   "end": "1827-04",
+   "kind": "旅行・滞在",
+   "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
+   "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
+   "unverified": true,
+   "note": "セイヤー：フンメルは1827-03-06 にウィーン着、ヒラーは同行。1827-04-05 前後の演奏会まで滞在したかは未確認で、終わりの月は置き値"
+  },
+  {
+   "city": "フランクフルト",
+   "country": "ドイツ",
+   "detail": "",
+   "start": "1827",
+   "end": "1828",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB：1828年秋までフランクフルト。Grove：ウィーンの後いったん帰郷"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "ショイエのピアノ学校で教える。ケルビーニ、ロッシーニ、ショパン、リスト、マイアベーア、ベルリオーズと親交",
+   "start": "1828",
+   "end": "1836",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「Im Frühjahr 1836 verließ H. Paris」。ADB は1829年から、Grove は「1828 to 35」とし、父の死去による中断を記す"
+  },
+  {
+   "city": "フランクフルト",
+   "country": "ドイツ",
+   "detail": "病気のシェルブレに代わりチェチーリエン協会を指揮",
+   "start": "1836",
+   "end": "1837",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「In Frankfurt übernahm er 1836/37 die Leitung des Cäcilienvereins」"
+  },
+  {
+   "city": "ミラノ",
+   "country": "イタリア",
+   "detail": "ロッシーニの推薦でオペラ《ロミルダ》をスカラ座で上演（1839）。リスト、ロッシーニと再会",
+   "start": "1837",
+   "end": "1839",
+   "kind": "居住",
+   "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Hiller,_Ferdinand",
+   "source_title": "George Grove (ed.), A Dictionary of Music and Musicians, vol. 1 (London: Macmillan, 1879)「Hiller, Ferdinand」（Wikisource の翻刻）",
+   "unverified": false,
+   "note": "ADB「ging im folgenden Jahre nach Italien」（1837）。都市名ミラノは Grove による"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "メンデルスゾーンの近くで冬を過ごす。1840-04-02 オラトリオ《エルサレムの破壊》をゲヴァントハウスで初演",
+   "start": "1839",
+   "end": "1840",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「Den Winter 1839/40 verbrachte er in Leipzig in der Nähe Mendelssohns」。ADB「In den Jahren 1839/40 lebte er in Leipzig」"
+  },
+  {
+   "city": "ローマ",
+   "country": "イタリア",
+   "detail": "2度目のイタリア滞在。教会音楽を研究",
+   "start": "1841",
+   "end": "1842",
+   "kind": "旅行・滞在",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": true,
+   "note": "ADB「ging 1841 abermals nach Italien, besuchte Rom」、「1842 lebte er wieder in Deutschland」。ローマに住んだ期間は未確認。1840〜1841年の住まいは出典になし"
+  },
+  {
+   "city": "ライプツィヒ",
+   "country": "ドイツ",
+   "detail": "メンデルスゾーンの代わりにゲヴァントハウスの演奏会を指揮",
+   "start": "1843",
+   "end": "1844",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB・ADB とも 1843/44。1842年の住まい（ドイツ国内）の都市は出典になし"
+  },
+  {
+   "city": "ドレスデン",
+   "country": "ドイツ",
+   "detail": "シューマン夫妻と親交。ワーグナーと知り合う。予約演奏会を開く。当時はザクセン王国",
+   "start": "1844",
+   "end": "1847",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "NDB「Daran schloß sich ein Aufenthalt in Dresden an」。終わりは1847年のデュッセルドルフ就任"
+  },
+  {
+   "city": "デュッセルドルフ",
+   "country": "ドイツ",
+   "detail": "市の楽長（Städtischer Kapellmeister）。当時はプロイセン王国",
+   "start": "1847",
+   "end": "1850",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "ADB「1847—1849 leitete er in Düsseldorf die Orchesterconcerte」"
+  },
+  {
+   "city": "ケルン",
+   "country": "ドイツ",
+   "detail": "ケルン音楽院の院長、ギュルツェニヒ演奏会の指揮者。1884-10-01 に退職。当時はプロイセン王国",
+   "start": "1850",
+   "end": "1885-05-10",
+   "kind": "居住",
+   "url": "https://www.deutsche-biographie.de/sfz32356.html",
+   "source_title": "Neue Deutsche Biographie 9 (1972), Rudolf Bockholdt「Hiller, Ferdinand von」／Allgemeine Deutsche Biographie 50 (1905), Robert Eitner（Deutsche Biographie）",
+   "unverified": false,
+   "note": "没地。死亡日は NDB が 1885-05-10、他の資料に 05-11 とするものがある（notes）"
+  },
+  {
+   "city": "パリ",
+   "country": "フランス",
+   "detail": "イタリア歌劇場（Théâtre-Italien）を指揮",
+   "start": "1852",
+   "end": "1853",
+   "kind": "旅行・滞在",
+   "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Hiller,_Ferdinand",
+   "source_title": "George Grove (ed.), A Dictionary of Music and Musicians, vol. 1 (London: Macmillan, 1879)「Hiller, Ferdinand」（Wikisource の翻刻）",
+   "unverified": false,
+   "note": "Grove「He conducted the Italian opera in Paris for a time (1852–53)」。NDB も 1852/53。この間もケルンの職にあった"
+  }
+ ],
+ "notes": [
+  "死亡日：NDB・ADB は 1885-05-10。05-11 とする資料もある（検索の手がかり）",
+  "1840〜1841年（ライプツィヒの冬の後、2度目のイタリア行きの前）と1842年（ドイツ国内）の都市は出典で確かめられず、空白",
+  "1870年サンクトペテルブルク、1871〜1872年イギリスへの演奏旅行は期間が不明のため行にしない（Grove）"
+ ]
+}

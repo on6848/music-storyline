@@ -1,0 +1,35 @@
+{
+ "name": "フリードリヒ・ヴィルヘルム・マイヤー",
+ "born": "1818-03-02",
+ "died": "1893-05-30",
+ "stays": [
+  {
+   "city": "オルデンブルク",
+   "country": "ドイツ",
+   "detail": "生地（Oldenburg (Oldenburg)）",
+   "start": "1818-03-02",
+   "end": null,
+   "kind": "居住",
+   "url": "https://www.deutsche-digitale-bibliothek.de/person/gnd/119526026",
+   "source_title": "Deutsche Digitale Bibliothek 人物典拠「Friedrich Wilhelm Meyer」（GND 119526026）",
+   "unverified": true,
+   "note": "終了の記載なし。生地は手がかり（ロシア語版ウィキペディア）ではアルテンブルクで、食い違う"
+  },
+  {
+   "city": "ミュンヘン",
+   "country": "ドイツ",
+   "detail": "宮廷楽長。1875〜1880年リヒャルト・シュトラウスに作曲を教え、1886〜1888年フーゴー・ライヒェンベルガーを教える。ミュンヘンで死去",
+   "start": "1875",
+   "end": "1893-05-30",
+   "kind": "居住",
+   "url": "https://badw.de/fileadmin/pub/akademieAktuell/2011/37/07_wolf.pdf",
+   "source_title": "Christian Wolf「Frühe Klaviermusik von Richard Strauss」Akademie Aktuell 2011年2号（バイエルン科学アカデミー）",
+   "unverified": true,
+   "note": "1875年は出典でミュンヘンにいたと確かめられる最初の年で、転入の年ではない（手がかり：1854年からミュンヘン宮廷歌劇場、ロシア語版ウィキペディアが Scott Warfield「Friedrich Wilhelm Meyer (1818–1893)」Richard-Strauss-Blätter 37（1997）を挙げる。未見）。1886〜1888年は Teresa Hrdlicka「Hugo Reichenberger, ein Münchner (Hof-)Kapellmeister」Musik in Bayern（https://jahrbuch.gfbm-online.de/index.php/mib/article/download/108/75）。没日・没地は Deutsche Digitale Bibliothek"
+  }
+ ],
+ "notes": [
+  "1818〜1875年の居住地は出典で確かめられなかった。手がかり（ロシア語版ウィキペディア）：1845〜1846年ライプツィヒ（エウテルペ協会の演奏会）、のちフライブルク、1848年ベルリン（ケーニヒシュタット劇場）、トリーア、シュテッティン、1854年からミュンヘン、1869年宮廷楽長、1882年退職。Deutsche Biographie・lobid GND・BMLO を探したが、該当の頁を開けなかった。",
+  "生地は Deutsche Digitale Bibliothek がオルデンブルク、ロシア語版ウィキペディアがアルテンブルクと書き、食い違う。"
+ ]
+}

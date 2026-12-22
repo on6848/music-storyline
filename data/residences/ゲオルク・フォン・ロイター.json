@@ -1,0 +1,48 @@
+{
+ "name": "ゲオルク・フォン・ロイター",
+ "born": "1708-04-06",
+ "died": "1772-03-11",
+ "stays": [
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "宮廷作曲家（1731）、シュテファン大聖堂楽長（1736／1738）、第2宮廷楽長（1747）、宮廷楽団を統率（1751）",
+   "start": "1708-04-06",
+   "end": "1730",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Reutter_Familie.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Reutter, Familie」（D. Glüxam, C. Fastl、ÖAW）",
+   "unverified": true,
+   "note": "ÖML：『get. 6.4.1708 Wien』（洗礼日）。イタリア旅行の出発年は『um 1730』で概数"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "イタリア",
+   "detail": "研修旅行（ヴェネツィア、ローマ）",
+   "start": "1730",
+   "end": "1731",
+   "kind": "旅行・滞在",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Reutter_Familie.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Reutter, Familie」（D. Glüxam, C. Fastl、ÖAW）",
+   "unverified": true,
+   "note": "ÖML：『um 1730』ヴェネツィアとローマへ旅行し、帰国後の1731年に宮廷作曲家。各都市の滞在期間は出典になし"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "宮廷作曲家・大聖堂楽長・宮廷楽長として没年まで。シュテファン大聖堂の墓所に埋葬",
+   "start": "1731",
+   "end": "1772-03-11",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_R/Reutter_Familie.xml",
+   "source_title": "Oesterreichisches Musiklexikon online「Reutter, Familie」（D. Glüxam, C. Fastl、ÖAW）",
+   "unverified": false,
+   "note": "ÖML：『† 11.3.1772 Wien』。ADB は没日を3月12日（ケッヘルの説として11日も併記）"
+  }
+ ],
+ "notes": [
+  "生年月日：ADB は『am 6. April 1708 geboren』、ÖML は同日を洗礼日（get.）とする",
+  "没日：ÖML 1772-03-11、ADB 1772-03-12（注にケッヘルの11日）",
+  "1740年にカール6世が貴族に叙す（ADB 1740-04-21、ÖML 1740）。第1宮廷楽長の称号は ÖML で1767年（プレディエーリ没後）、ADB は1769年とする"
+ ]
+}
