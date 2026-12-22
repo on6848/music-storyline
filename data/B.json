@@ -26,7 +26,10 @@
    "url": "https://www.deutsche-biographie.de/sfz69977.html",
    "source_title": "NDB 7 (1966), S. 438–441, H. F. Redlich／ADB 12 (1880), F. Chrysander「Händel, Georg Friedrich」（Deutsche Biographie）",
    "unverified": false,
-   "note": "NDB：1694年から『von Friedrich Wilhelm Zachau in die Geheimnisse mitteldeutscher Organistentradition eingeweiht』。ADB は『als H. gegen 11 Jahre alt war』（1696年ごろ）に始まり、1696年末ごろのベルリン旅行まで短期間とする。終了の記載なし（既存 B.json は1702年を置き値にしている）【統合】既存の調査の期間 None〜1702（ブリタニカ国際大百科事典 小項目事典「ヘンデル」（コトバンク））"
+   "note": "NDB：1694年から『von Friedrich Wilhelm Zachau in die Geheimnisse mitteldeutscher Organistentradition eingeweiht』。ADB は『als H. gegen 11 Jahre alt war』（1696年ごろ）に始まり、1696年末ごろのベルリン旅行まで短期間とする。終了の記載なし（既存 B.json は1702年を置き値にしている）【統合】既存の調査の期間 None〜1702（ブリタニカ国際大百科事典 小項目事典「ヘンデル」（コトバンク））",
+   "shown_from": "1694",
+   "shown_to": "1703",
+   "shown_basis": "終わりはハレを離れた年"
   },
   {
    "master": "ヨハン・マティアス・フランク",
@@ -82,7 +85,10 @@
    "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Mozart%2C_Wolfgang",
    "source_title": "George Grove (ed.), A Dictionary of Music and Musicians, vol. 2 (London: Macmillan, 1880)「Mozart, Wolfgang Amadeus」（Wikisource 版）",
    "unverified": true,
-   "note": "Grove：『about three years old』で開始。NDB は姉の証言『die Unterweisung auf der Violin und das Componiren』。Larousse は『jusque vers 1773』まで息子の教育に時間を注いだとする（https://www.larousse.fr/encyclopedie/musdico/Leopold_Mozart/169252）。開始年は年齢からの置き値。既存 B.json は世界大百科事典の4歳（1760）【統合】既存の調査の期間 1760〜None（改訂新版 世界大百科事典「モーツァルト」（コトバンク））"
+   "note": "Grove：『about three years old』で開始。NDB は姉の証言『die Unterweisung auf der Violin und das Componiren』。Larousse は『jusque vers 1773』まで息子の教育に時間を注いだとする（https://www.larousse.fr/encyclopedie/musdico/Leopold_Mozart/169252）。開始年は年齢からの置き値。既存 B.json は世界大百科事典の4歳（1760）【統合】既存の調査の期間 1760〜None（改訂新版 世界大百科事典「モーツァルト」（コトバンク））",
+   "shown_from": "1759",
+   "shown_to": "1773",
+   "shown_basis": "始まりは「3歳ごろ」、終わりはラルース「1773年ごろまで」"
   },
   {
    "master": "ヨハン・クリスティアン・バッハ",
@@ -124,7 +130,10 @@
    "url": "https://kotobank.jp/word/%E3%81%B9%E3%83%BC%E3%81%A8%E3%83%BC%E3%81%B9%E3%82%93-3169519",
    "source_title": "コトバンク「ベートーベン」（日本大百科全書(ニッポニカ)の年譜、ブリタニカ国際大百科事典 小項目事典ほか）",
    "unverified": false,
-   "note": "日本大百科全書の年譜：『1776ころ 父ヨハンに音楽を学び始める』（『ころ』で年も概数）。ADB：『Den ersten … Musikunterricht ertheilte er ihm selbst』。終了の記載なし。既存 B.json の同じ辺と同じ関係"
+   "note": "日本大百科全書の年譜：『1776ころ 父ヨハンに音楽を学び始める』（『ころ』で年も概数）。ADB：『Den ersten … Musikunterricht ertheilte er ihm selbst』。終了の記載なし。既存 B.json の同じ辺と同じ関係",
+   "shown_from": "1776",
+   "shown_to": "1792-11",
+   "shown_basis": "終わりはボンを離れた月"
   },
   {
    "master": "クリスティアン・ゴットロープ・ネーフェ",
@@ -166,7 +175,8 @@
    "url": "https://www.deutsche-biographie.de/sfz78184.html",
    "source_title": "Deutsche Biographie「Schenk, Johann」（ADB 31巻 1890、H. M. Schletterer）",
    "unverified": true,
-   "note": "ADB：『Der Unterricht begann August 1792 und dauerte bis Ende Mai 1793』。ただしベートーヴェンのウィーン到着は1792年11月で、8月開始は成り立たない。日本大百科全書の年譜は『1793 J・シェンクに作曲を師事』（既存 B.json）。Beethoven-Haus Bonn はシェンクの1830年の自伝に誤りが多く、師であったこと自体を『doubtful』とする【統合】既存の調査の期間 1793〜None（日本大百科全書(ニッポニカ)「ベートーベン」（コトバンク））"
+   "note": "ADB：『Der Unterricht begann August 1792 und dauerte bis Ende Mai 1793』。ただしベートーヴェンのウィーン到着は1792年11月で、8月開始は成り立たない。日本大百科全書の年譜は『1793 J・シェンクに作曲を師事』（既存 B.json）。Beethoven-Haus Bonn はシェンクの1830年の自伝に誤りが多く、師であったこと自体を『doubtful』とする【統合】既存の調査の期間 1793〜None（日本大百科全書(ニッポニカ)「ベートーベン」（コトバンク））",
+   "not_shown": "師であったこと自体をベートーヴェン・ハウスが疑わしいとする"
   },
   {
    "master": "ヨハン・ゲオルク・アルブレヒツベルガー",
@@ -194,7 +204,10 @@
    "unverified": true,
    "note": "NDB はベートーヴェンとシューベルトがイタリア語の歌詞の付曲の指導を受けたと書くが、年を書かない。1800-1802年は既存 B.json の Beethoven-Haus の解説の値（今回は403で開けず未確認）",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1800",
+   "shown_to": "1802",
+   "shown_basis": "期間はベートーヴェン・ハウスの解説（今回は開けず未確認）"
   },
   {
    "master": "ミヒャエル・ホルツァー",
@@ -208,7 +221,10 @@
    "unverified": false,
    "note": "Wien Geschichte Wiki。ÖML（https://www.musiklexikon.ac.at/ml/musik_H/Holzer_Michael.xml）もシューベルトの最初の師の一人と書く。年の記載なし（幼年期、1808年のコンヴィクト入学前）",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1807",
+   "shown_to": "1808",
+   "shown_basis": "1808年の寄宿学校入学より前としか分からないため、直前の1年"
   },
   {
    "master": "アントニオ・サリエリ",
@@ -236,7 +252,10 @@
    "unverified": false,
    "note": "Calendrier 1822「Fin de l'année : Berlioz fait la connaissance de Le Sueur」、1823「Début : Berlioz est admis parmi les élèves particuliers de Le Sueur ... jusqu'à son entrée au Conservatoire en 1826」。Fondation Napoléon（https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/）も1823年にクラスに入ったと書く。既存 B.json は1826年から。終了の記載なし（ル・シュールの死1837-10-06まで「師」と呼ばれる）【統合】既存の調査の期間 1826〜None（改訂新版 世界大百科事典「ベルリオーズ」（コトバンク））",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1823",
+   "shown_to": "1830",
+   "shown_basis": "終わりはパリ音楽院を離れた年"
   },
   {
    "master": "アントン・ライヒャ",
@@ -250,7 +269,10 @@
    "unverified": false,
    "note": "Calendrier 1826「Octobre : Berlioz, inscrit au Conservatoire, suit les cours de Le Sueur et de Reicha」。終了の記載なし【統合】既存の調査の期間 1826〜None（改訂新版 世界大百科事典「ベルリオーズ」（コトバンク））",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1826-10",
+   "shown_to": "1830",
+   "shown_basis": "終わりはパリ音楽院を離れた年"
   },
   {
    "master": "カール・フリードリヒ・ツェルター",
@@ -306,7 +328,10 @@
    "url": "https://www.schumann-portal.de/friedrich-wieck-1170.html",
    "source_title": "Schumann-Portal「Friedrich Wieck (1785 - 1873), father in law」",
    "unverified": false,
-   "note": "再開は NDB（https://www.deutsche-biographie.de/sfz68987.html）。終わりは記載なし（指の故障でピアニストを断念）【統合】既存の調査の期間 1830〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Robert」）"
+   "note": "再開は NDB（https://www.deutsche-biographie.de/sfz68987.html）。終わりは記載なし（指の故障でピアニストを断念）【統合】既存の調査の期間 1830〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Robert」）",
+   "shown_from": "1828-08",
+   "shown_to": "1832-11",
+   "shown_basis": "終わりはライプツィヒを一時離れた月"
   },
   {
    "master": "ハインリヒ・ドルン",
@@ -334,7 +359,10 @@
    "url": "https://archive.org/details/liszteinebiograp00kapp",
    "source_title": "Julius Kapp『Liszt. Eine Biographie』Schuster & Loeffler, Berlin/Leipzig（Internet Archive 所蔵本）",
    "unverified": true,
-   "note": "開始は ADB（https://www.deutsche-biographie.de/118573527.html、1817年の逸話）と Kapp（6歳）。終わりはウィーン移住（1821年）を置いた値【統合】既存の調査の期間 1818〜None（改訂新版 世界大百科事典「リスト」（コトバンク））"
+   "note": "開始は ADB（https://www.deutsche-biographie.de/118573527.html、1817年の逸話）と Kapp（6歳）。終わりはウィーン移住（1821年）を置いた値【統合】既存の調査の期間 1818〜None（改訂新版 世界大百科事典「リスト」（コトバンク））",
+   "shown_from": "1817",
+   "shown_to": "1821",
+   "shown_basis": "終わりはウィーンへ移った年"
   },
   {
    "master": "カール・ツェルニー",
@@ -362,7 +390,10 @@
    "unverified": false,
    "note": "マイペディア「1821年にウィーンに出，チェルニーにピアノを，サリエリに作曲を学び」。Yale の展示（https://musiclib-exhibits.library.yale.edu/exhibits/liszt/liszt_lithograph_young.html）はウィーン移住を1822年とする。終わりの記載なし（1823年にパリへ）",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1821",
+   "shown_to": "1823-09",
+   "shown_basis": "終わりはウィーンを離れた月"
   },
   {
    "master": "テオドール・ヴァインリヒ",
@@ -376,7 +407,10 @@
    "url": "https://www.deutsche-biographie.de/sfz52508.html",
    "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Wagner, Richard」",
    "unverified": false,
-   "note": "NDB は「1831年晩夏から数か月」。終わりの月は記載なし"
+   "note": "NDB は「1831年晩夏から数か月」。終わりの月は記載なし",
+   "shown_from": "1831",
+   "shown_to": "1832",
+   "shown_basis": "出典は1831年晩夏から数か月と書く"
   },
   {
    "master": "フェルディナンド・プロヴェージ",
@@ -418,7 +452,10 @@
    "url": "https://www.schumann-portal.de/itinerar-4214.html?_hash=3C4fcJzYpXvlZx%2FtmEmCkhZw0pg5drT7l%2B%2BZAXXaLK8%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A9975%3B%7D&p=img%2FClaraSchumann%2FClara-Wieck-Schumann-Itinerar_Theresa_Schlegel.pdf",
    "source_title": "Itinerar von Clara Schumann geb. Wieck（Theresa Schlegel 編, Schumann-Portal）",
    "unverified": false,
-   "note": "旅程表は「ab Sep./Okt. 1824」。Schumann-Portal の短い年譜も1824年9月（https://www.schumann-portal.de/Chronological_short_vita-Clara.html）。終わりの記載なし【統合】既存の調査の期間 1824〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Clara」）"
+   "note": "旅程表は「ab Sep./Okt. 1824」。Schumann-Portal の短い年譜も1824年9月（https://www.schumann-portal.de/Chronological_short_vita-Clara.html）。終わりの記載なし【統合】既存の調査の期間 1824〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Clara」）",
+   "shown_from": "1824-09",
+   "shown_to": "1839-10",
+   "shown_basis": "終わりはライプツィヒを離れた月"
   },
   {
    "master": "テオドール・ヴァインリヒ",
@@ -432,7 +469,10 @@
    "url": "https://www.schumann-portal.de/Chronological_short_vita-Clara.html",
    "source_title": "Schumann-Portal「Chronological short vita」（Clara Schumann）",
    "unverified": false,
-   "note": "ADB（https://www.deutsche-biographie.de/sfz84843.html）はクララを知人に挙げ、弟子とは書かない【統合】既存の調査の期間 None〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Clara」）"
+   "note": "ADB（https://www.deutsche-biographie.de/sfz84843.html）はクララを知人に挙げ、弟子とは書かない【統合】既存の調査の期間 None〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Clara」）",
+   "shown_from": "1833",
+   "shown_to": "1833",
+   "shown_basis": "期間の記録がないため、記録のある年のみ"
   },
   {
    "master": "ハインリヒ・ドルン",
@@ -446,7 +486,10 @@
    "url": "https://www.schumann-portal.de/Chronological_short_vita-Clara.html",
    "source_title": "Schumann-Portal「Chronological short vita」（Clara Schumann）",
    "unverified": false,
-   "note": "Schumann-Portal は1833年と書くが、ADB（https://www.deutsche-biographie.de/sfz11705.html）ではドルンは1832年にライプツィヒを離れる。ADB はクララをヴィーク家での議論の参加者として書き、弟子とは書かない【統合】既存の調査の期間 None〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Clara」）"
+   "note": "Schumann-Portal は1833年と書くが、ADB（https://www.deutsche-biographie.de/sfz11705.html）ではドルンは1832年にライプツィヒを離れる。ADB はクララをヴィーク家での議論の参加者として書き、弟子とは書かない【統合】既存の調査の期間 None〜None（Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Schumann, Clara」）",
+   "shown_from": "1833",
+   "shown_to": "1833",
+   "shown_basis": "期間の記録がないため、記録のある年のみ"
   },
   {
    "master": "オットー・コッセル",
@@ -460,7 +503,10 @@
    "unverified": true,
    "note": "Florence May「1840〜41年の冬に7歳のブラームスを連れて父ヤーコプがコッセルを訪ねた」。1843年からはマルクスゼンのレッスンと並行。マルクスゼンに全て任されたのは「12歳ごろ」と出典は推定し、終わりを1845年と置いた。【統合】既存の調査の期間 None〜None（日本大百科全書(ニッポニカ)「ブラームス」（コトバンク））",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1840",
+   "shown_to": "1845",
+   "shown_basis": "終わりは出典の「12歳ごろ」"
   },
   {
    "master": "エドゥアルト・マルクスゼン",
@@ -474,7 +520,10 @@
    "unverified": true,
    "note": "Florence May 第1章（1843年）。ADB も師事を書く（年なし）。終わりは書かれておらず、ブラームスがハンブルクを離れた1853年を置いた（出典は20歳までに自立したと書く）。【統合】既存の調査の期間 1843〜None（百科事典マイペディア「ブラームス」（コトバンク））",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1843",
+   "shown_to": "1853",
+   "shown_basis": "終わりはハンブルクを離れた年"
   },
   {
    "master": "ルドルフ・キュンディンガー",
@@ -488,7 +537,10 @@
    "unverified": true,
    "note": "自伝「17歳のとき父がキュンディンガーを雇った」（1857年は生年1840年からの置き値）。1858年にもレッスンが続いていた（ツァーベル宛の1892年の手紙、同ページの注）。終わりは書かれていない。既存の B.json の手がかり（1855年）と食い違う。【統合】既存の調査の期間 None〜None（日本大百科全書(ニッポニカ)「チャイコフスキー」（コトバンク））",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1857",
+   "shown_to": "1858",
+   "shown_basis": "始まりは「17歳のとき」、1858年にも続いた記録"
   },
   {
    "master": "アントン・ルビンシテイン",
@@ -586,7 +638,10 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/debussy-achille-claude-0",
    "source_title": "Baker's Biographical Dictionary of Musicians「Debussy, (Achille-)Claude」（encyclopedia.com 収録）",
    "unverified": true,
-   "note": "開始は音楽院入学の年（B.json の既存の記述と同じ置き値）。終了の記載なし【統合】既存の調査の期間 1872〜1884（改訂新版 世界大百科事典「ドビュッシー」（コトバンク））"
+   "note": "開始は音楽院入学の年（B.json の既存の記述と同じ置き値）。終了の記載なし【統合】既存の調査の期間 1872〜1884（改訂新版 世界大百科事典「ドビュッシー」（コトバンク））",
+   "shown_from": "1872",
+   "shown_to": "1877",
+   "shown_basis": "始まりは音楽院入学、終わりはピアノの最後の受賞年"
   },
   {
    "master": "アルベール・ラヴィニャック",
@@ -600,7 +655,10 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/debussy-achille-claude-0",
    "source_title": "Baker's Biographical Dictionary of Musicians「Debussy, (Achille-)Claude」（encyclopedia.com 収録）",
    "unverified": true,
-   "note": "開始は音楽院入学の年を置いた。終わりは一等メダルの年【統合】既存の調査の期間 1872〜1884（改訂新版 世界大百科事典「ドビュッシー」（コトバンク））"
+   "note": "開始は音楽院入学の年を置いた。終わりは一等メダルの年【統合】既存の調査の期間 1872〜1884（改訂新版 世界大百科事典「ドビュッシー」（コトバンク））",
+   "shown_from": "1872",
+   "shown_to": "1876",
+   "shown_basis": "始まりは音楽院入学、終わりは一等の受賞年"
   },
   {
    "master": "エルネスト・ギロー",
@@ -642,7 +700,10 @@
    "url": "https://www.deutsche-biographie.de/sfz115259.html",
    "source_title": "Neue Deutsche Biographie「Zemlinsky, Alexander von」（Deutsche Biographie）",
    "unverified": false,
-   "note": "NDB・Musiklexikon（https://www.musiklexikon.ac.at/ml/musik_Z/Zemlinsky_Alexander.xml）は1895年ごろから。既存の B.json は1894年（世界大百科事典）。20世紀西洋人名事典「シェーンベルクに対位法を教えた」【統合】既存の調査の期間 1894〜None（改訂新版 世界大百科事典「シェーンベルク」（コトバンク））"
+   "note": "NDB・Musiklexikon（https://www.musiklexikon.ac.at/ml/musik_Z/Zemlinsky_Alexander.xml）は1895年ごろから。既存の B.json は1894年（世界大百科事典）。20世紀西洋人名事典「シェーンベルクに対位法を教えた」【統合】既存の調査の期間 1894〜None（改訂新版 世界大百科事典「シェーンベルク」（コトバンク））",
+   "shown_from": "1895",
+   "shown_to": "1901",
+   "shown_basis": "終わりはウィーンを離れた年"
   },
   {
    "master": "ガブリエル・フォーレ",
@@ -656,7 +717,10 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/raveljoseph-maurice",
    "source_title": "Baker's Biographical Dictionary of Musicians「Ravel, (Joseph) Maurice」（encyclopedia.com 収録）",
    "unverified": false,
-   "note": "終了の記載なし"
+   "note": "終了の記載なし",
+   "shown_from": "1897",
+   "shown_to": "1905",
+   "shown_basis": "終わりはパリ音楽院を離れた年（Contemporary Musicians「Maurice Ravel」、encyclopedia.com）"
   },
   {
    "master": "アンドレ・ジェダルジュ",
@@ -670,7 +734,10 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/raveljoseph-maurice",
    "source_title": "Baker's Biographical Dictionary of Musicians「Ravel, (Joseph) Maurice」（encyclopedia.com 収録）",
    "unverified": false,
-   "note": "終了の記載なし。ジェダルジュの教授就任は1905年で、1897年当時の役職は出典にない"
+   "note": "終了の記載なし。ジェダルジュの教授就任は1905年で、1897年当時の役職は出典にない",
+   "shown_from": "1897",
+   "shown_to": "1905",
+   "shown_basis": "終わりはパリ音楽院を離れた年（Contemporary Musicians「Maurice Ravel」、encyclopedia.com）"
   },
   {
    "master": "ニコライ・リムスキー＝コルサコフ",
@@ -768,7 +835,10 @@
    "url": "https://www.deutsche-biographie.de/sfz1713.html",
    "source_title": "Deutsche Biographie「Bach, Johann Christian」（NDB 1巻 1953、W. Gurlitt／ADB 1巻 1875、C. F. Pohl）",
    "unverified": true,
-   "note": "NDB：『erhielt den ersten Musikunterricht unter der Obhut seines Vaters』。始まりの年月は出典になく、誕生日と父の没日（residences/バッハ.json）で区切った。ADB は父を師に挙げない"
+   "note": "NDB：『erhielt den ersten Musikunterricht unter der Obhut seines Vaters』。始まりの年月は出典になく、誕生日と父の没日（residences/バッハ.json）で区切った。ADB は父を師に挙げない",
+   "shown_from": "1749",
+   "shown_to": "1750-07-28",
+   "shown_basis": "始まりの記録がないため、父の没年までの1年のみ"
   },
   {
    "master": "カール・フィリップ・エマヌエル・バッハ",
@@ -796,7 +866,10 @@
    "url": "https://www.deutsche-biographie.de/sfz1713.html",
    "source_title": "Deutsche Biographie「Bach, Johann Christian」（NDB 1巻 1953、W. Gurlitt／ADB 1巻 1875、C. F. Pohl）",
    "unverified": false,
-   "note": "NDB：『1756 Graf A. Litta in Mailand ein Stipendium zum Musikstudium bei Padre G. Martini in Bologna』。日本大百科全書（コトバンク）も『ボローニャでマルティーニに師事』。New Catholic Encyclopedia もマルティーニの弟子に J. C. Bach を挙げる。終了の記載なし"
+   "note": "NDB：『1756 Graf A. Litta in Mailand ein Stipendium zum Musikstudium bei Padre G. Martini in Bologna』。日本大百科全書（コトバンク）も『ボローニャでマルティーニに師事』。New Catholic Encyclopedia もマルティーニの弟子に J. C. Bach を挙げる。終了の記載なし",
+   "shown_from": "1756",
+   "shown_to": "1762",
+   "shown_basis": "終わりはイタリアを離れた年"
   },
   {
    "master": "アントニオ・マリア・マルティーニ",
@@ -922,7 +995,8 @@
    "url": "https://www.deutsche-biographie.de/sfz607.html",
    "source_title": "Deutsche Biographie「Albrechtsberger, Johann Georg」（NDB 1巻 1953、G. von Dadelsen／ADB 1巻）",
    "unverified": true,
-   "note": "NDB：『so unterrichtete er u. a. Beethoven (1794–96), C. Czerny, F. Ries …』。ツェルニーに教えた時期は出典になし"
+   "note": "NDB：『so unterrichtete er u. a. Beethoven (1794–96), C. Czerny, F. Ries …』。ツェルニーに教えた時期は出典になし",
+   "not_shown": "時期の手がかりがない"
   },
   {
    "master": "ヨハン・ゲオルク・アルブレヒツベルガー",
@@ -978,7 +1052,8 @@
    "unverified": false,
    "note": "ÖML はサリエリを師に挙げるが年を書かない。ÖML のサリエリの項も弟子にツェルニーを挙げる",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "not_shown": "時期の手がかりがない"
   },
   {
    "master": "アントニオ・サリエリ",
@@ -992,7 +1067,10 @@
    "unverified": true,
    "note": "NDB はウィーンでアルブレヒツベルガー（作曲法）とサリエリ（オペラ）に学んだと書き、年は書かない。始まりはウィーンへ移った年からの置き値。Life of Moscheles 第1巻にも師として記述。【統合】既存の調査の期間 1808〜1820（Oesterreichisches Musiklexikon online「Moscheles, Ignaz」）",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1808",
+   "shown_to": "1816",
+   "shown_basis": "始まりと終わりはウィーンに住んだ期間"
   },
   {
    "master": "アントニオ・サリエリ",
@@ -1048,7 +1126,8 @@
    "unverified": true,
    "note": "NDB は「おそらく」ネーフェに学んだと書く（確実でない）。期間はボン在住から",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "not_shown": "出典は「おそらく」学んだと書く"
   },
   {
    "master": "アントン・ライヒャ",
@@ -1062,7 +1141,10 @@
    "unverified": true,
    "note": "出典は外国人のため音楽院に入れずライヒャとパエールに個人で学んだと書くが、年を書かない。1823年は一家のパリ移住の年からの置き値。NDB（https://www.deutsche-biographie.de/sfz75896.html）・Baker もリストを弟子に挙げる",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "shown_from": "1823",
+   "shown_to": "1824",
+   "shown_basis": "期間の記録がないため、パリへ移った年からの1年のみ"
   },
   {
    "master": "ヨハン・ゲオルク・アルブレヒツベルガー",
@@ -1076,7 +1158,8 @@
    "unverified": false,
    "note": "ÖML「erhielt nach seiner Schulzeit musikalischen Unterricht von J. G. Albrechtsberger」。年の記載なし",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "not_shown": "時期の手がかりがない"
   },
   {
    "master": "カール・フリードリヒ・クリスティアン・ファッシュ",
@@ -1146,7 +1229,10 @@
    "url": "https://internet.beethoven.de/pdf-sonderausstellung/Beethovens-Klaviersonaten-Brief-Guide.pdf",
    "source_title": "Beethoven-Haus Bonn「Beethoven’s Piano Sonatas. A Special Exhibition at the Beethoven-Haus Bonn」（2012）案内",
    "unverified": false,
-   "note": "「around 1800」。NDB（https://www.deutsche-biographie.de/sfz45682.html）はクルンプホルツの仲介で弟子にしたと書く。終わりの記載なし"
+   "note": "「around 1800」。NDB（https://www.deutsche-biographie.de/sfz45682.html）はクルンプホルツの仲介で弟子にしたと書く。終わりの記載なし",
+   "shown_from": "1800",
+   "shown_to": "1802",
+   "shown_basis": "終わりは記録がない。習った曲 op. 31-2 の作曲年を置いた"
   },
   {
    "master": "ヴェンツェル・ツェルニー",
@@ -1202,7 +1288,10 @@
    "url": "https://www.deutsche-biographie.de/sfz11705.html",
    "source_title": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie（Deutsche Biographie, Historische Kommission bei der Bayerischen Akademie der Wissenschaften）「Dorn, Heinrich」",
    "unverified": true,
-   "note": "年は記載なし（居住の置き値と同じ）"
+   "note": "年は記載なし（居住の置き値と同じ）",
+   "shown_from": "1823",
+   "shown_to": "1826",
+   "shown_basis": "始まりと終わりはベルリンに住んだ期間"
   },
   {
    "master": "ルートヴィヒ・ベルガー",
@@ -1356,7 +1445,8 @@
    "unverified": true,
    "note": "Florence May は「彼（コッセル）はアルトナの著名な教師マルクスゼンの弟子だった」と書き、年は書かない。",
    "master_in_list": true,
-   "disciple_in_list": true
+   "disciple_in_list": true,
+   "not_shown": "時期の手がかりがない"
   },
   {
    "master": "フェデーレ・フェナローリ",
@@ -1622,7 +1712,10 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/marmontel-antoine-francois",
    "source_title": "Baker's Biographical Dictionary of Musicians「Marmontel, Antoine-François」（encyclopedia.com 収録）",
    "unverified": true,
-   "note": "期間の記載なし（マルモンテルの音楽院入学は1827年、ル・シュールの没年は1837年）"
+   "note": "期間の記載なし（マルモンテルの音楽院入学は1827年、ル・シュールの没年は1837年）",
+   "shown_from": "1827",
+   "shown_to": "1832",
+   "shown_basis": "始まりと終わりはパリ音楽院の在学期間"
   },
   {
    "master": "アントワーヌ・フランソワ・マルモンテル",
@@ -1636,7 +1729,10 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lavignac-alexandre-jean-albert",
    "source_title": "Baker's Biographical Dictionary of Musicians「Lavignac, Alexandre (-Jean-) Albert」（encyclopedia.com 収録）",
    "unverified": true,
-   "note": "開始の年の記載なし。終わりはピアノの賞の年を置いた"
+   "note": "開始の年の記載なし。終わりはピアノの賞の年を置いた",
+   "shown_from": "1860",
+   "shown_to": "1861",
+   "shown_basis": "始まりの記録がないため、ピアノの受賞年までの1年のみ"
   },
   {
    "master": "フランソワ・バザン",
@@ -1706,7 +1802,10 @@
    "url": "https://repository.lsu.edu/gradschool_disstheses/4959",
    "source_title": "Daniel O. Weilbaecher『Ernest Guiraud: A Biography and Catalogue of Works』ルイジアナ州立大学 博士論文、1990（要旨）",
    "unverified": false,
-   "note": "終了の記載なし（手がかり：1858年にピアノの一等賞）。Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/guiraud-ernest）とピティナ・ピアノ曲事典（https://enc.piano.or.jp/en/persons/681）もマルモンテルの弟子と書く"
+   "note": "終了の記載なし（手がかり：1858年にピアノの一等賞）。Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/guiraud-ernest）とピティナ・ピアノ曲事典（https://enc.piano.or.jp/en/persons/681）もマルモンテルの弟子と書く",
+   "shown_from": "1853",
+   "shown_to": "1859",
+   "shown_basis": "終わりはパリ音楽院を離れた年"
   },
   {
    "master": "フランソワ・バルブロー",
@@ -1748,7 +1847,10 @@
    "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gedalge-andre",
    "source_title": "Encyclopaedia Judaica 第2版「Gedalge, Andre」（encyclopedia.com 収録）",
    "unverified": true,
-   "note": "開始の年の記載なし（Baker's は「28歳で入学」：1884〜85年）。第2位ローマ賞は Encyclopaedia Judaica が1885年（カンタータ『サウルの幻影』）、手がかりに1886年とするものがある"
+   "note": "開始の年の記載なし（Baker's は「28歳で入学」：1884〜85年）。第2位ローマ賞は Encyclopaedia Judaica が1885年（カンタータ『サウルの幻影』）、手がかりに1886年とするものがある",
+   "shown_from": "1884",
+   "shown_to": "1885",
+   "shown_basis": "出典は約1年の学習と書く"
   },
   {
    "master": "ルイ・ニデルメイエール",
