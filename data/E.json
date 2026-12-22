@@ -23,7 +23,8 @@
      "source_title": "改訂新版 世界大百科事典「バッハ」（コトバンク）",
      "quote": "バロック時代の末期に活躍"
     }
-   ]
+   ],
+   "group": "バロック"
   },
   {
    "name": "ヘンデル",
@@ -43,7 +44,8 @@
      "source_title": "世界大百科事典（旧版）「バロック音楽」（コトバンク「ヘンデル」内の言及）",
      "quote": "J.S.バッハ，ヘンデル，ビバルディ…彼らは後期バロックの巨匠"
     }
-   ]
+   ],
+   "group": "バロック"
   },
   {
    "name": "ハイドン",
@@ -68,7 +70,8 @@
      "source_title": "百科事典マイペディア「ハイドン」（コトバンク）",
      "quote": "古典派音楽様式の確立に大きく貢献"
     }
-   ]
+   ],
+   "group": "古典派"
   },
   {
    "name": "モーツァルト",
@@ -93,7 +96,8 @@
      "source_title": "日本大百科全書(ニッポニカ)「ウィーン楽派」（コトバンク）",
      "quote": "ウィーン古典派…三大巨匠、ハイドン、モーツァルト、ベートーベン"
     }
-   ]
+   ],
+   "group": "古典派"
   },
   {
    "name": "ベートーヴェン",
@@ -118,7 +122,8 @@
      "source_title": "改訂新版 世界大百科事典「ロマン派音楽」（コトバンク）",
      "quote": "ベートーベンとシューベルトはロマン的要素を有しながら，全体としては古典派に入れられる"
     }
-   ]
+   ],
+   "group": "古典派"
   },
   {
    "name": "シューベルト",
@@ -138,7 +143,8 @@
      "source_title": "ブリタニカ国際大百科事典 小項目事典「シューベルト」（コトバンク）",
      "quote": "初期ドイツ・ロマン派の代表的作曲家の一人"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "ベルリオーズ",
@@ -163,7 +169,8 @@
      "source_title": "改訂新版 世界大百科事典「ロマン派音楽」（コトバンク）",
      "quote": "代表的存在として列挙"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "メンデルスゾーン",
@@ -188,7 +195,8 @@
      "source_title": "改訂新版 世界大百科事典「ロマン派音楽」（コトバンク）",
      "quote": "代表的存在として列挙"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "ショパン",
@@ -208,7 +216,8 @@
      "source_title": "ブリタニカ国際大百科事典 小項目事典「国民楽派」（コトバンク）",
      "quote": "ポーランドのショパン（国民楽派の作曲家として列挙）"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "シューマン",
@@ -233,7 +242,8 @@
      "source_title": "改訂新版 世界大百科事典「ロマン派音楽」（コトバンク）",
      "quote": "代表的存在として列挙"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "リスト",
@@ -253,7 +263,8 @@
      "source_title": "改訂新版 世界大百科事典「リスト」（コトバンク）",
      "quote": "第2期（1839-47）はピアノのビルトゥオーソ時代"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "リスト",
@@ -278,7 +289,8 @@
      "source_title": "改訂新版 世界大百科事典「リスト」（コトバンク）",
      "quote": "第3期（1848-61）はワイマール時代"
     }
-   ]
+   ],
+   "group": "新ドイツ楽派"
   },
   {
    "name": "ワーグナー",
@@ -303,7 +315,8 @@
      "source_title": "Neue Deutsche Biographie「Wagner, Richard」",
      "quote": "die Symphonie in C-Dur WWV 29 (1832)"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "ワーグナー",
@@ -323,7 +336,8 @@
      "source_title": "James Deaville「The New German School」『Liszt in Context』CUP, 2021",
      "quote": "Wagner, Berlioz and above all, Liszt"
     }
-   ]
+   ],
+   "group": "新ドイツ楽派"
   },
   {
    "name": "ヴェルディ",
@@ -343,7 +357,8 @@
      "source_title": "日本大百科全書(ニッポニカ)「ベルディ」（コトバンク）",
      "quote": "19世紀前半のベルカント・オペラと、19世紀末からのベリズモ・オペラを結ぶ時代"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "クララ・シューマン",
@@ -363,7 +378,8 @@
      "source_title": "Allgemeine Deutsche Biographie「Schumann, Clara」",
      "quote": "Bereits 1831 war ihr erstes Werk, vier Polonaisen, veröffentlicht"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "ブラームス",
@@ -388,7 +404,8 @@
      "source_title": "改訂新版 世界大百科事典「ブラームス」（コトバンク）",
      "quote": "〈古典的ロマン主義者〉とか，〈反ロマン的ロマン主義者〉"
     }
-   ]
+   ],
+   "group": "後期ロマン派"
   },
   {
    "name": "チャイコフスキー",
@@ -413,7 +430,8 @@
      "source_title": "ブリタニカ国際大百科事典 小項目事典「チャイコフスキー」（コトバンク）",
      "quote": "国民楽派的傾向の作品を書いた"
     }
-   ]
+   ],
+   "group": "ロマン派"
   },
   {
    "name": "ドヴォルザーク",
@@ -424,7 +442,7 @@
    "to_basis": "没年",
    "url": "https://kotobank.jp/word/%E3%81%A9%E3%81%BC%E3%82%8B%E3%81%98%E3%82%84%E3%83%BC%E3%81%8F-3230208",
    "source_title": "改訂新版 世界大百科事典「ドボルジャーク」（コトバンク）",
-   "unverified": true,
+   "unverified": false,
    "period_assumed": true,
    "note": "世界大百科事典「スメタナが創始したチェコの国民楽派」、百科事典マイペディア「スメタナを継ぐチェコ国民楽派の作曲家」。原語 nationalist school。始まりは出典が「1860年代」と書くのみのため1860を置いた",
    "also_sources": [
@@ -438,7 +456,8 @@
      "source_title": "日本大百科全書(ニッポニカ)「国民楽派」（コトバンク）",
      "quote": "チェコスロバキアのスメタナ、ドボルザーク、ヤナーチェク"
     }
-   ]
+   ],
+   "group": "国民楽派"
   },
   {
    "name": "マーラー",
@@ -463,7 +482,8 @@
      "source_title": "改訂新版 世界大百科事典「マーラー」（コトバンク）",
      "quote": "ロマン主義の最後の時代を生きた音楽家"
     }
-   ]
+   ],
+   "group": "後期ロマン派"
   },
   {
    "name": "ドビュッシー",
@@ -488,7 +508,8 @@
      "source_title": "百科事典マイペディア「ドビュッシー」（コトバンク）",
      "quote": "印象主義の名で呼ばれることになる"
     }
-   ]
+   ],
+   "group": "印象主義"
   },
   {
    "name": "リヒャルト・シュトラウス",
@@ -513,7 +534,8 @@
      "source_title": "ブリタニカ国際大百科事典 小項目事典「シュトラウス（Richard）」（コトバンク）",
      "quote": "後期ドイツ・ロマン派の最後の巨匠"
     }
-   ]
+   ],
+   "group": "後期ロマン派"
   },
   {
    "name": "リヒャルト・シュトラウス",
@@ -533,7 +555,8 @@
      "source_title": "Neue Deutsche Biographie「Strauss, Richard」",
      "quote": "mit der „Ägyptischen Helena“ auf das gesicherte Terrain der Spätromantik zurückkehrte"
     }
-   ]
+   ],
+   "group": "新古典主義"
   },
   {
    "name": "シェーンベルク",
@@ -553,7 +576,8 @@
      "source_title": "日本大百科全書(ニッポニカ)「シェーンベルク」（コトバンク）",
      "quote": "ブラームスやワーグナーなど後期ロマン派音楽の圧倒的な影響を受けながら"
     }
-   ]
+   ],
+   "group": "後期ロマン派"
   },
   {
    "name": "シェーンベルク",
@@ -573,7 +597,8 @@
      "source_title": "百科事典マイペディア「シェーンベルク」（コトバンク）",
      "quote": "《ゲオルゲ歌曲集》（1909年）などで無調時代に入り…音楽における表現主義の代表的作品"
     }
-   ]
+   ],
+   "group": "表現主義・無調"
   },
   {
    "name": "シェーンベルク",
@@ -598,7 +623,8 @@
      "source_title": "日本大百科全書(ニッポニカ)「ウィーン楽派」（コトバンク）",
      "quote": "新ウィーン楽派あるいはウィーン無調派　シェーンベルクとその弟子ウェーベルン、ベルクら"
     }
-   ]
+   ],
+   "group": "十二音技法"
   },
   {
    "name": "ラヴェル",
@@ -618,7 +644,8 @@
      "source_title": "百科事典マイペディア「ラベル」（コトバンク）",
      "quote": "《水の戯れ》（1901年）などで印象主義的な書法を示しはしたが，その音楽の本質はより古典主義的な造形感覚に根ざし"
     }
-   ]
+   ],
+   "group": "印象主義"
   },
   {
    "name": "ストラヴィンスキー",
@@ -638,7 +665,8 @@
      "source_title": "改訂新版 世界大百科事典「ストラビンスキー」（コトバンク）",
      "quote": "《結婚》や…《きつね》などで民族主義的な方向をおし進める"
     }
-   ]
+   ],
+   "group": "その他：原始主義"
   },
   {
    "name": "ストラヴィンスキー",
@@ -663,7 +691,8 @@
      "source_title": "改訂新版 世界大百科事典「ストラビンスキー」（コトバンク）",
      "quote": "《兵士の物語》《プルチネラ》…は，新古典主義時代の代表的な作品"
     }
-   ]
+   ],
+   "group": "新古典主義"
   },
   {
    "name": "ストラヴィンスキー",
@@ -683,7 +712,8 @@
      "source_title": "日本大百科全書(ニッポニカ)「ストラビンスキー」（コトバンク）",
      "quote": "51年のシェーンベルクの死後は十二音技法に興味をもち"
     }
-   ]
+   ],
+   "group": "十二音技法"
   },
   {
    "name": "ニコラ・ポルポラ",
@@ -696,7 +726,8 @@
    "source_title": "Encyclopædia Universalis「PORPORA NICOLA ANTONIO GIACINTO (1686-1768)」（Sylvie Mamy）",
    "unverified": false,
    "period_assumed": true,
-   "note": "原語『l'école napolitaine』。出典は『durant la première partie du xviiie siècle』とし期間の根拠の出来事を書かないため、作曲活動の開始から没年までを置いた。ÖML は様式の分類を書かない"
+   "note": "原語『l'école napolitaine』。出典は『durant la première partie du xviiie siècle』とし期間の根拠の出来事を書かないため、作曲活動の開始から没年までを置いた。ÖML は様式の分類を書かない",
+   "group": null
   },
   {
    "name": "レオポルト・モーツァルト",
@@ -709,7 +740,8 @@
    "source_title": "Encyclopædia Universalis「MOZART LEOPOLD (1719-1787)」（Marc Vignal）",
    "unverified": false,
    "period_assumed": true,
-   "note": "原語『traits baroques et préclassiques』（作品にバロックと前古典派の特徴が混ざる）。期間の記載がないため最初の作品から没年までを置いた"
+   "note": "原語『traits baroques et préclassiques』（作品にバロックと前古典派の特徴が混ざる）。期間の記載がないため最初の作品から没年までを置いた",
+   "group": null
   },
   {
    "name": "フリードリヒ・ヴィルヘルム・ツァハウ",
@@ -722,7 +754,8 @@
    "source_title": "NDB 7 (1966), S. 438–441, H. F. Redlich／ADB 12 (1880), F. Chrysander「Händel, Georg Friedrich」（Deutsche Biographie）",
    "unverified": true,
    "period_assumed": true,
-   "note": "原語『mitteldeutscher Organistentradition』。ヘンデルの項でツァハウが伝えた伝統として書かれたもので、ツァハウ自身の項の分類ではない。2つ目の出典は見つからず"
+   "note": "原語『mitteldeutscher Organistentradition』。ヘンデルの項でツァハウが伝えた伝統として書かれたもので、ツァハウ自身の項の分類ではない。2つ目の出典は見つからず",
+   "group": "その他：中部ドイツのオルガン奏者の伝統"
   },
   {
    "name": "ヨハン・クリスティアン・バッハ",
@@ -735,7 +768,8 @@
    "url": "https://kotobank.jp/word/%E3%81%B0%E3%81%A4%E3%81%AF-1579637",
    "source_title": "コトバンク「バッハ（ヨハン・クリスティアン）」（日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・百科事典マイペディア・ブリタニカ国際大百科事典 小項目事典）",
    "unverified": false,
-   "note": "日本大百科全書（樋口隆一）：イタリア的な『歌うアレグロ』の様式が『前古典派の形成に重要』。時期の記載がなく、作曲活動の始まりを ADB の最初のオペラの年に置いた（原語は Vorklassik に当たる日本語の事典の語）"
+   "note": "日本大百科全書（樋口隆一）：イタリア的な『歌うアレグロ』の様式が『前古典派の形成に重要』。時期の記載がなく、作曲活動の始まりを ADB の最初のオペラの年に置いた（原語は Vorklassik に当たる日本語の事典の語）",
+   "group": "前古典派"
   },
   {
    "name": "ヨハン・クリスティアン・バッハ",
@@ -748,7 +782,8 @@
    "url": "https://kotobank.jp/word/%E3%81%B0%E3%81%A4%E3%81%AF-1579637",
    "source_title": "コトバンク「バッハ（ヨハン・クリスティアン）」（日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・百科事典マイペディア・ブリタニカ国際大百科事典 小項目事典）",
    "unverified": false,
-   "note": "改訂新版 世界大百科事典（角倉一朗）：『ギャラント様式の優雅な表現』。原語 galanter Stil。時期の記載なし、上と同じ置き値"
+   "note": "改訂新版 世界大百科事典（角倉一朗）：『ギャラント様式の優雅な表現』。原語 galanter Stil。時期の記載なし、上と同じ置き値",
+   "group": "前古典派"
   },
   {
    "name": "ヨハン・ゲオルク・アルブレヒツベルガー",
@@ -761,7 +796,8 @@
    "url": "https://www.deutsche-biographie.de/sfz607.html",
    "source_title": "Deutsche Biographie「Albrechtsberger, Johann Georg」（NDB 1巻 1953、G. von Dadelsen／ADB 1巻）",
    "unverified": false,
-   "note": "NDB：作品は『über den ausdruckslosen Musikstil der vorklassischen Wiener Periode nicht hinaus』。原語 vorklassische Wiener Periode。時期の記載がなく、作曲の始まりから没までを置いた"
+   "note": "NDB：作品は『über den ausdruckslosen Musikstil der vorklassischen Wiener Periode nicht hinaus』。原語 vorklassische Wiener Periode。時期の記載がなく、作曲の始まりから没までを置いた",
+   "group": "前古典派"
   },
   {
    "name": "カール・フリードリヒ・ツェルター",
@@ -774,7 +810,8 @@
    "url": "https://kotobank.jp/word/%E3%81%A4%E3%81%88%E3%82%8B%E3%81%9F%E3%83%BC-3159443",
    "source_title": "日本大百科全書(ニッポニカ)「ツェルター」（コトバンク）",
    "unverified": false,
-   "note": "ニッポニカ「初期ベルリン・リート楽派の作曲家として」。出典は期間を書かない。最初の作品の年が出典になく、作曲を学び始めた年からの置き値。2つ目の出典（ブリタニカ小項目・NDB）は楽派で分類しない"
+   "note": "ニッポニカ「初期ベルリン・リート楽派の作曲家として」。出典は期間を書かない。最初の作品の年が出典になく、作曲を学び始めた年からの置き値。2つ目の出典（ブリタニカ小項目・NDB）は楽派で分類しない",
+   "group": null
   },
   {
    "name": "ヴィンチェンツォ・ラヴィーニャ",
@@ -787,7 +824,8 @@
    "url": "https://www.treccani.it/enciclopedia/vincenzo-lavigna_(Dizionario-Biografico)/",
    "source_title": "Antonio Rostagno「LAVIGNA, Vincenzo」Dizionario Biografico degli Italiani 第64巻（2005）（Treccani）",
    "unverified": true,
-   "note": "DBI は「ナポリの対位法の伝統をロンバルディアで受け継いだ」「後期ナポリ派の対位法の流儀（scuola contrappuntistica tardonapoletana）」と書く。期間は出典になく、入学から没年までの置き値。2つ目の出典は確かめていない。原語 scuola napoletana。"
+   "note": "DBI は「ナポリの対位法の伝統をロンバルディアで受け継いだ」「後期ナポリ派の対位法の流儀（scuola contrappuntistica tardonapoletana）」と書く。期間は出典になく、入学から没年までの置き値。2つ目の出典は確かめていない。原語 scuola napoletana。",
+   "group": "その他：ナポリ楽派"
   },
   {
    "name": "アントン・ブルックナー",
@@ -800,7 +838,8 @@
    "source_title": "改訂新版 世界大百科事典「ロマン主義」の記述（コトバンク「ブルックナー」）",
    "unverified": false,
    "period_assumed": true,
-   "note": "原語 Spätromantik（後期ロマン主義）。世界大百科事典「70年代以降のロマン主義は〈後期ロマン主義〉…ブラームス，ブルックナーに始まって」。期間は出典になく、日本大百科全書「63年…交響曲の創作が始まった」を始まりに置いた"
+   "note": "原語 Spätromantik（後期ロマン主義）。世界大百科事典「70年代以降のロマン主義は〈後期ロマン主義〉…ブラームス，ブルックナーに始まって」。期間は出典になく、日本大百科全書「63年…交響曲の創作が始まった」を始まりに置いた",
+   "group": "後期ロマン派"
   },
   {
    "name": "アントン・ルビンシテイン",
@@ -813,7 +852,8 @@
    "source_title": "改訂新版 世界大百科事典「ルビンシテイン」（コトバンク）",
    "unverified": false,
    "period_assumed": true,
-   "note": "世界大百科事典「ドイツ・ロマン派の流れを汲みながらも」、マイペディア「ドイツ・ロマン派風の作品」、Larousse は初期の作風をシューマン・メンデルスゾーンの影響とする。最初の作品の年は出典で確かめられず、Larousse に出る最も早い作品の年を置いた"
+   "note": "世界大百科事典「ドイツ・ロマン派の流れを汲みながらも」、マイペディア「ドイツ・ロマン派風の作品」、Larousse は初期の作風をシューマン・メンデルスゾーンの影響とする。最初の作品の年は出典で確かめられず、Larousse に出る最も早い作品の年を置いた",
+   "group": "ロマン派"
   },
   {
    "name": "ガブリエル・フォーレ",
@@ -826,7 +866,8 @@
    "source_title": "精選版 日本国語大辞典「フォーレ」（コトバンク）",
    "unverified": false,
    "period_assumed": true,
-   "note": "精選版 日本国語大辞典は「近代フランス音楽を代表する一人」と書き、期間を書かない。期間は日本大百科全書の「創作期は1865年（20歳）から1924年（79歳）まで」を置いた。世界大百科事典（旧版）『フランス音楽』も「フォーレ，ドビュッシー，ラベルを頂点にいただく1860年以後の1世紀」と書く（同じ頁）"
+   "note": "精選版 日本国語大辞典は「近代フランス音楽を代表する一人」と書き、期間を書かない。期間は日本大百科全書の「創作期は1865年（20歳）から1924年（79歳）まで」を置いた。世界大百科事典（旧版）『フランス音楽』も「フォーレ，ドビュッシー，ラベルを頂点にいただく1860年以後の1世紀」と書く（同じ頁）",
+   "group": null
   },
   {
    "name": "ニコライ・リムスキー＝コルサコフ",
@@ -839,7 +880,8 @@
    "source_title": "日本大百科全書（ニッポニカ）・改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典「リムスキーコルサコフ」（コトバンク）",
    "unverified": false,
    "note": "原語 Могучая кучка。終わりは出典の時期の記載がなく没年を置いた",
-   "period_assumed": true
+   "period_assumed": true,
+   "group": "国民楽派"
   },
   {
    "name": "エドヴァルド・グリーグ",
@@ -851,7 +893,8 @@
    "url": "https://kotobank.jp/word/%E3%81%90%E3%82%8A%E3%83%BC%E3%81%90-1529349",
    "source_title": "日本大百科全書（ニッポニカ）・改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典「グリーグ」（コトバンク）",
    "unverified": false,
-   "note": "改訂新版 世界大百科事典「それまでのドイツやデンマークのロマン主義的傾向から離れて」"
+   "note": "改訂新版 世界大百科事典「それまでのドイツやデンマークのロマン主義的傾向から離れて」",
+   "group": "ロマン派"
   },
   {
    "name": "エドヴァルド・グリーグ",
@@ -864,7 +907,8 @@
    "source_title": "日本大百科全書（ニッポニカ）・改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典「グリーグ」（コトバンク）",
    "unverified": false,
    "note": "SNL は nasjonalromantikken（ノルウェー国民ロマン主義）とする。終わりは没年を置いた",
-   "period_assumed": true
+   "period_assumed": true,
+   "group": "国民楽派"
   },
   {
    "name": "アルバン・ベルク",
@@ -877,7 +921,8 @@
    "source_title": "コトバンク「ベルク」（改訂新版 世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典 小項目事典・百科事典マイペディア）",
    "unverified": false,
    "period_assumed": false,
-   "note": "マイペディア「《ピアノ・ソナタ》（1907年−1908年）など後期ロマン派色の濃い作品を経て1910年代から無調」。世界大百科事典の第1期（〜1910）。原語 Spätromantik"
+   "note": "マイペディア「《ピアノ・ソナタ》（1907年−1908年）など後期ロマン派色の濃い作品を経て1910年代から無調」。世界大百科事典の第1期（〜1910）。原語 Spätromantik",
+   "group": "後期ロマン派"
   },
   {
    "name": "アルバン・ベルク",
@@ -890,7 +935,8 @@
    "source_title": "コトバンク「ベルク」（改訂新版 世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典 小項目事典・百科事典マイペディア）",
    "unverified": false,
    "period_assumed": false,
-   "note": "世界大百科事典「第2期（1910-22）で一連の無調作品」。マイペディア：《ヴォツェック》《ルル》はシェーンベルクの作品とともに音楽における表現主義の典型。Musiklexikon（https://www.musiklexikon.ac.at/ml/musik_B/Berg_Alban.xml）も1910年代から無調とする"
+   "note": "世界大百科事典「第2期（1910-22）で一連の無調作品」。マイペディア：《ヴォツェック》《ルル》はシェーンベルクの作品とともに音楽における表現主義の典型。Musiklexikon（https://www.musiklexikon.ac.at/ml/musik_B/Berg_Alban.xml）も1910年代から無調とする",
+   "group": "表現主義・無調"
   },
   {
    "name": "アルバン・ベルク",
@@ -903,7 +949,8 @@
    "source_title": "コトバンク「ベルク」（改訂新版 世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典 小項目事典・百科事典マイペディア）",
    "unverified": false,
    "period_assumed": false,
-   "note": "マイペディアは《室内協奏曲》（1923-25）で12音技法を導入とする。Musiklexikon は1920年代後半の十二音技法の使用を「選択的」とする"
+   "note": "マイペディアは《室内協奏曲》（1923-25）で12音技法を導入とする。Musiklexikon は1920年代後半の十二音技法の使用を「選択的」とする",
+   "group": "十二音技法"
   },
   {
    "name": "アルバン・ベルク",
@@ -916,7 +963,8 @@
    "source_title": "コトバンク「ベルク」（改訂新版 世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典 小項目事典・百科事典マイペディア）",
    "unverified": false,
    "period_assumed": true,
-   "note": "日本大百科全書「新ウィーン楽派（シェーンベルク、ウェーベルン）のなかではもっともロマン主義的」、ブリタニカ小項目「第2次ウィーン学派」、AEIOU（https://austria-forum.org/af/AEIOU/Berg,_Alban）「Hauptvertreter der so genannten Wiener Schule」。事典は期間を書かないため、師事から没年までを置いた"
+   "note": "日本大百科全書「新ウィーン楽派（シェーンベルク、ウェーベルン）のなかではもっともロマン主義的」、ブリタニカ小項目「第2次ウィーン学派」、AEIOU（https://austria-forum.org/af/AEIOU/Berg,_Alban）「Hauptvertreter der so genannten Wiener Schule」。事典は期間を書かないため、師事から没年までを置いた",
+   "group": null
   },
   {
    "name": "アレクサンダー・ツェムリンスキー",
@@ -929,7 +977,8 @@
    "source_title": "コトバンク「ツェムリンスキー」（ブリタニカ国際大百科事典 小項目事典・百科事典マイペディア・改訂新版 世界大百科事典）",
    "unverified": false,
    "period_assumed": true,
-   "note": "マイペディア「後期ロマン派と20世紀音楽を結ぶ存在」、世界大百科事典「作風は，R.G.シュトラウス，マーラーを発展させたもの」。事典は期間を書かないため、最初に演奏された作品の年から没年までを置いた。原語 Spätromantik"
+   "note": "マイペディア「後期ロマン派と20世紀音楽を結ぶ存在」、世界大百科事典「作風は，R.G.シュトラウス，マーラーを発展させたもの」。事典は期間を書かないため、最初に演奏された作品の年から没年までを置いた。原語 Spätromantik",
+   "group": "後期ロマン派"
   },
   {
    "name": "アレクサンダー・ツェムリンスキー",
@@ -942,7 +991,8 @@
    "source_title": "Oesterreichisches Musiklexikon online「Zemlinsky, Alexander」",
    "unverified": true,
    "period_assumed": true,
-   "note": "Musiklexikon は晩年の作品を「新即物主義に向かう」（Neue Sachlichkeit）とする。始まりの年は NDB（https://www.deutsche-biographie.de/sfz115259.html）の「1920年以後」からの置き値"
+   "note": "Musiklexikon は晩年の作品を「新即物主義に向かう」（Neue Sachlichkeit）とする。始まりの年は NDB（https://www.deutsche-biographie.de/sfz115259.html）の「1920年以後」からの置き値",
+   "group": "その他：新即物主義"
   },
   {
    "name": "ジャコモ・プッチーニ",
@@ -955,7 +1005,620 @@
    "source_title": "コトバンク「プッチーニ」（ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典・日本大百科全書・百科事典マイペディア）",
    "unverified": false,
    "period_assumed": true,
-   "note": "世界大百科事典「イタリア・ベリズモ作曲家の一人」。日本大百科全書「ベリズモ」（https://kotobank.jp/word/%E3%83%99%E3%83%AA%E3%82%BA%E3%83%A2-3169281）はベリズモ・オペラの代表作に《トスカ》（1900）を挙げる。終わりは置き値。原語 verismo"
+   "note": "世界大百科事典「イタリア・ベリズモ作曲家の一人」。日本大百科全書「ベリズモ」（https://kotobank.jp/word/%E3%83%99%E3%83%AA%E3%82%BA%E3%83%A2-3169281）はベリズモ・オペラの代表作に《トスカ》（1900）を挙げる。終わりは置き値。原語 verismo",
+   "group": "その他：ヴェリズモ"
+  },
+  {
+   "name": "ジョヴァンニ・バッティスタ・マルティーニ",
+   "school": "バロック",
+   "group": null,
+   "from": "1734",
+   "to": "1784",
+   "from_basis": "最初の年代つきの作品（Litanie 1734年、オラトリオ 1734年。Gran enciclopèdia de la música）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://snl.no/Giovanni_Battista_Martini",
+   "source_title": "Store norske leksikon「Giovanni Battista Martini」",
+   "quote": "Internasjonale klassiske komponister og verker i barokken",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初の年代つきの作品から没年までを置いた。原語 barokken。引用は項目の分類（バロックの国際的な作曲家と作品）で、本文に作風の記述はない。ギャラント様式のラベルと期間が重なる。",
+   "also_sources": [],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "ジョヴァンニ・バッティスタ・マルティーニ",
+   "school": "ギャラント様式",
+   "group": "前古典派",
+   "from": "1734",
+   "to": "1784",
+   "from_basis": "最初の年代つきの作品（Litanie 1734年、オラトリオ 1734年。Gran enciclopèdia de la música）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/martini-giovanni-battista",
+   "source_title": "New Catholic Encyclopedia「Martini, Giovanni Battista」（K. G. Fellerer）",
+   "quote": "he employed stile moderno in orchestrally accompanied sacred music characterized by the galant manner of the time",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初の年代つきの作品から没年までを置いた。原語 galant manner。管弦楽つきの教会音楽についての記述で、同じ項は無伴奏の教会音楽を古様式（stile antico）とする。出典は「前古典派」の語を使っておらず、group は調査者の割り当て。",
+   "also_sources": [
+    {
+     "url": "https://www.cavazza.it/vedereoltre/2004-1/mazzi.en.html",
+     "source_title": "Istituto Cavazza『Vedere Oltre』2004年1号「Father Martini and Bologna」",
+     "quote": "instrumental pieces and even melodramas with a comic edge, the first with a severe style and in counterpoint, the second in perfect gallant style according to the taste of the time"
+    }
+   ],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "クリスティアン・ゴットロープ・ネーフェ",
+   "school": "バロックと初期古典派の混合",
+   "group": "前古典派",
+   "from": "1771",
+   "to": "1798",
+   "from_basis": "最初のオペラ『薬局』初演（1771年、NDB）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://interlude.hk/?p=31861",
+   "source_title": "Interlude「Neefe – Twelve Sonatas (1773)」（Grand Piano／Naxos の録音、S. Kagan 演奏の紹介）",
+   "quote": "The Twelve Sonatas, published in 1773, are a mixture of Baroque and early Classical styles.",
+   "unverified": true,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初のオペラの年から没年までを置いた。記述の対象は『12のソナタ』（1773年）のみで、全作品の分類ではない。音楽情報サイトに載る録音の解説で、執筆者とレーベルの原文は確かめられない（レーベルのページは403）ため未確認とした。同じ解説は緩徐楽章に多感様式（Empfindsamer Stil）の反映を認める。group は調査者の割り当て。",
+   "also_sources": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/christian-gottlob-neefe",
+     "source_title": "Gran enciclopèdia de la música「Christian Gottlob Neefe」",
+     "quote": "Els seus lieder, sovint en to de balada, anticiparen el Romanticisme."
+    }
+   ],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "アントニオ・サリエリ",
+   "school": "古典派",
+   "group": "古典派",
+   "from": "1770",
+   "to": "1825",
+   "from_basis": "最初に上演されたオペラ『女文士たち』（1770年、DBI）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://www.carus-verlag.com/en/persons/antonio-salieri/",
+   "source_title": "Carus-Verlag「Antonio Salieri」",
+   "quote": "Antonio Salieri (1750–1825) was an Italian composer of the Classical period.",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初のオペラの年から没年までを置いた。原語 Classical period。SNL は den klassiske perioden とし、分類も古典派（klassisismen）。",
+   "also_sources": [
+    {
+     "url": "https://snl.no/Antonio_Salieri",
+     "source_title": "Store norske leksikon「Antonio Salieri」（Halvor K. Hosar）",
+     "quote": "Antonio Salieri var ein italiensk komponist og musikkpedagog i den klassiske perioden"
+    }
+   ],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "ジャン＝フランソワ・ル・シュール",
+   "school": "ロマン派の先駆",
+   "group": "その他：ロマン派の先駆",
+   "from": "1793",
+   "to": "1837",
+   "from_basis": "最初のオペラ『洞窟』初演（1793年、Gran Enciclopèdia Catalana。Fondation Napoléon は1792年とする）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/lesueur-jean-francois-1760-1837-compositeur/",
+   "source_title": "Fondation Napoléon「LESUEUR, Jean-François (1760-1837), compositeur」",
+   "quote": "Dans ses opéras, il annonce la musique romantique du XIXe siècle",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初のオペラの年から没年までを置いた。出典はロマン派を予告した作曲家とし、ロマン派の一員とは書かない。どの区分にも当てはまらないため group は「その他」。同じ項は晩年の『クリスマス・オラトリオ』を le plus romantique des oratorios connus と書く。",
+   "also_sources": [
+    {
+     "url": "https://www.napoleon-empire.org/en/personalities/lesueur.php",
+     "source_title": "Napoleon & Empire「Jean-François Lesueur」（音楽の専門の出典ではない）",
+     "quote": "The work, which turned out to be the first Romantic opera, was a great success"
+    }
+   ],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "ユゼフ・エルスネル",
+   "school": "古典派",
+   "group": "古典派",
+   "from": "1790",
+   "to": "1854",
+   "from_basis": "出典が古典派とする交響曲・協奏曲・室内楽の年代（1790年代、ZPE）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://pwm.com.pl/en/kompozytorzy_i_autorzy/212/jozef-elsner/index.html",
+   "source_title": "Polskie Wydawnictwo Muzyczne（PWM）「Józef Elsner」",
+   "quote": "In Polish music Elsner represents classical style of the pre-Chopin era",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、出典にある1790年代の初めから没年までを置いた。原語 classical style。PWM はウィーン古典派の手法とポーランドの民俗音楽の要素の結合と説明する。",
+   "also_sources": [
+    {
+     "url": "https://snl.no/J%C3%B3zef_Elsner",
+     "source_title": "Store norske leksikon「Józef Elsner」（Rune J. Andersen）",
+     "quote": "Bedømt ut fra Elsners symfoni i C-dur op. 11, er stilen wienerklassisk med islett av tidlig-romantikk"
+    },
+    {
+     "url": "https://zpe.gov.pl/a/D4F5H5PXA",
+     "source_title": "Zintegrowana Platforma Edukacyjna（ポーランド教育省）「Klasycyzm w Polsce – kompozytorzy」",
+     "quote": "Jego symfonie, koncerty i utwory kameralne z lat dziewięćdziesiątych XVIII wieku pozostają wyraźnie zakorzenione w estetyce klasycyzmu wiedeńskiego"
+    }
+   ],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "レオポルト・モーツァルト",
+   "school": "前古典派",
+   "group": "前古典派",
+   "from": "1740",
+   "to": "1787",
+   "from_basis": "作曲の開始（1740年の作品1のトリオ・ソナタ。前回の調査の NDB の記述）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://www.lernhelfer.de/schuelerlexikon/musik/artikel/komponisten-der-vorklassik",
+   "source_title": "Duden Learnattack「Lernhelfer Schülerlexikon Musik: Komponisten der Vorklassik」",
+   "quote": "Wichtige Komponisten der Vorklassik",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初の作品から没年までを置いた。原語 Vorklassik。引用は一覧の見出しで、この下に JOHANN GEORG LEOPOLD MOZART の項がある。出典は前古典派を1730年〜1770/1780年とする。既存の『バロックと前古典派の混合』（Universalis）を置き換える候補。",
+   "also_sources": [],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "フリードリヒ・ヴィルヘルム・ツァハウ",
+   "school": "バロック",
+   "group": "バロック",
+   "from": "1684",
+   "to": "1712",
+   "from_basis": "ハレのマリエン教会のオルガニストに就任（SNL）",
+   "to_basis": "没年（没するまで在職、SNL）",
+   "url": "https://snl.no/Friedrich_Wilhelm_Zachow",
+   "source_title": "Store norske leksikon「Friedrich Wilhelm Zachow」",
+   "quote": "Friedrich Wilhelm Zachow var en tysk organist og komponist i barokken.",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に様式の期間の記載がなく、最初の作品の年も確かめられないため、オルガニスト就任から没年までを置いた。原語 barokken。",
+   "also_sources": [],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "ニコラ・ポルポラ",
+   "school": "後期バロック",
+   "group": "バロック",
+   "from": "1708",
+   "to": "1720",
+   "from_basis": "『アグリッピーナ』初演（1708年11月）",
+   "to_basis": "新しいナポリ様式に移る時期（dagli anni Venti＝1720年代から）",
+   "url": "https://www.treccani.it/enciclopedia/nicola-antonio-giacinto-porpora_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani「PORPORA, Nicola Antonio Giacinto」（Treccani）",
+   "quote": "dapprima vige lo stile tardobarocco alla maniera dell’ultimo Scarlatti, documentato nell’Agrippina e nelle prime cantate e serenate",
+   "unverified": false,
+   "period_assumed": false,
+   "note": "原語 stile tardobarocco。出典は作品を3期に分け、これを第1期とする。終わりは「1720年代から」を1720年と置いた。",
+   "also_sources": [],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "ニコラ・ポルポラ",
+   "school": "ナポリ楽派（新しいナポリ様式）",
+   "group": "その他：ナポリ楽派",
+   "from": "1720",
+   "to": "1760",
+   "from_basis": "新しいナポリ様式に移る時期（dagli anni Venti＝1720年代から）",
+   "to_basis": "最後のオペラ『カミッラの勝利』初演（1760年5月）",
+   "url": "https://www.treccani.it/enciclopedia/nicola-antonio-giacinto-porpora_(Dizionario-Biografico)/",
+   "source_title": "Dizionario Biografico degli Italiani「PORPORA, Nicola Antonio Giacinto」（Treccani）",
+   "quote": "indi, dagli anni Venti, il moderno stile ‘napoletano’, di cui Porpora – a gara con Vinci e Hasse – fu il portabandiera",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "既存の『ナポリ楽派』に当たる第2期。出典は終わりの年を書かず、第3期（晩年、主に教会音楽）には様式名を付けないため、最後のオペラの年を終わりに置いた。様式名が地域の楽派でどの区分にも当てはまらないため group は「その他」。同じ項は教会音楽を、合唱は後期バロック、アリアは前古典派の好みの混合とする。",
+   "also_sources": [],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "ニコラ・ポルポラ",
+   "school": "バロック",
+   "group": null,
+   "from": "1708",
+   "to": "1768",
+   "from_basis": "『アグリッピーナ』初演（1708年11月、DBI）",
+   "to_basis": "没年（引退の時期は出典で確かめていない）",
+   "url": "https://www.salzburgerfestspiele.at/en/p/polifemo-2019",
+   "source_title": "Salzburger Festspiele「Polifemo」（2019年聖霊降臨祭音楽祭の公演解説）",
+   "quote": "As one of the most dazzling figures in the firmament of Baroque music, Nicola Porpora was a crucial driver in the development of opera during the first half of the 18th century.",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出典に期間の記載がないため、最初の主要な作品から没年までを置いた。原語 Baroque music。生涯全体を1つの区分で示す場合の候補。事典ではなく音楽祭の公演解説で、DBI の3期の区分と期間が重なる。",
+   "also_sources": [],
+   "added_by": "style-1.json"
+  },
+  {
+   "name": "アントン・ライヒャ",
+   "school": "初期ロマン派",
+   "group": "ロマン派",
+   "from": "1787",
+   "to": "1836",
+   "from_basis": "交響曲第1番をボンで自ら指揮した年（Baker's）",
+   "to_basis": "没年",
+   "url": "https://flametreepro.com/personalities-antonin-reicha-early-romantic-classical.html",
+   "source_title": "Classical Music Encyclopedia（Stanley Sadie 編、Flame Tree Pro の公開ページ）「Antonin Reicha」",
+   "quote": "Personalities | Antonin Reicha | Early Romantic | Classical",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 Early Romantic。事典が人物の項を置く時代区分であり、本文に作風の記述はない（題の末尾の Classical はクラシック音楽というジャンルの名）。出典は期間を書かないため、確かめられた最初の作品の年から没年までを置いた。古典派とする出典もある（conflicts を参照）",
+   "also_sources": [
+    {
+     "url": "https://www.idrs.org/scores/Lehrer2/Reicha/Op88/no3.html",
+     "source_title": "International Double Reed Society、Charles-David Lehrer による木管五重奏曲 作品88-3 の校訂譜の解説",
+     "quote": "It is here that Reicha transitions into what will become his personal Romantic idiom for the exposition of a sonata form"
+    },
+    {
+     "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/reicha-rejcha-antoine-joseph-antonin-or-anton",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Reicha」（Encyclopedia.com、期間の根拠）",
+     "quote": "he conducted his 1 st Sym. in Bonn in 1787"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "カール・ツェルニー",
+   "school": "古典派とロマン派の両方の特徴をもつ様式",
+   "group": "古典派",
+   "from": "1804",
+   "to": "1857",
+   "from_basis": "最初の作品を発表した年（ÖML）",
+   "to_basis": "没年",
+   "url": "https://www.cambridge.org/core/books/beyond-the-art-of-finger-dexterity/not-just-a-dry-academic-czernys-string-quartets-in-e-and-d-minor/EF92B0730A3DB5E2484AE257D8842BD9",
+   "source_title": "Marie Sumner Lott「Not Just a Dry Academic: Czerny's String Quartets in E and D Minor」（David Gramit 編『Beyond the Art of Finger Dexterity: Reassessing Carl Czerny』第12章、要旨）",
+   "quote": "exhibit features of both Classical and Romantic musical styles, preserving the eighteenth-century forms",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 features of both Classical and Romantic musical styles。記述の対象は弦楽四重奏曲 ホ短調・ニ短調。group は、SNL がツェルニーを古典派（klassisismen）の作曲家の分類に置くことと、18世紀の形式を保つという記述により「古典派」とした。出典は期間を書かないため、最初の作品の年から没年までを置いた",
+   "also_sources": [
+    {
+     "url": "https://snl.no/Carl_Czerny",
+     "source_title": "Store norske leksikon（ノルウェー大百科事典）「Carl Czerny」（項目の分類）",
+     "quote": "Internasjonale klassiske komponister og verker i klassisismen"
+    },
+    {
+     "url": "https://www.musiklexikon.ac.at/ml/musik_C/Czerny_Carl.xml",
+     "source_title": "Oesterreichisches Musiklexikon online「Czerny, Familie」（期間の根拠）",
+     "quote": "hatte 1804 seine erste Komposition vorgestellt"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "イグナーツ・モシェレス",
+   "school": "古典派",
+   "group": "古典派",
+   "from": "1818",
+   "to": "1834",
+   "from_basis": "ピアノ協奏曲の作曲の始まり（Hyperion の解説）",
+   "to_basis": "ピアノ協奏曲第6番《幻想的》の初演・出版（ロマン派の様式への移行）",
+   "url": "https://www.hyperion-records.co.uk/details/67385.asp",
+   "source_title": "Hyperion Records CDA67385『Moscheles: Piano Concertos Nos 1, 6 & 7』解説",
+   "quote": "The earlier five concertos retain a firmly classical orientation",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 classical orientation。記述の対象はピアノ協奏曲第1〜5番。1818年は同解説の「eight piano concertos span the years 1818 to 1838」による。これより前の作品（1815年の変奏曲 作品32など）の様式は出典になく、含めない。終わりは第6番の年を置いた",
+   "also_sources": [
+    {
+     "url": "https://kcua.repo.nii.ac.jp/record/2000300/files/m5502.pdf",
+     "source_title": "池田菫「イグナーツ・モシェレスの目指したピアニスト像」（京都市立芸術大学リポジトリ）、ハンスリックの評の引用",
+     "quote": "古典派を代表する最後の偉大な人物の一人で、同時に新しい時代の創始者の一人でもある"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "イグナーツ・モシェレス",
+   "school": "ロマン派",
+   "group": "ロマン派",
+   "from": "1834",
+   "to": "1870",
+   "from_basis": "ピアノ協奏曲第6番《幻想的》の初演・出版",
+   "to_basis": "没年",
+   "url": "https://www.hyperion-records.co.uk/details/67385.asp",
+   "source_title": "Hyperion Records CDA67385『Moscheles: Piano Concertos Nos 1, 6 & 7』解説",
+   "quote": "at that time Moscheles, later regarded as a traditionalist, was then at the forefront of the developing Romantic movement in music",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 Romantic movement。記述の対象は1830年代にロンドンで書いた協奏曲第6・7番。始まりは出典による。1838年より後の様式の変化は出典になく、没年までを置いた",
+   "also_sources": [
+    {
+     "url": "https://snl.no/Ignaz_Moscheles",
+     "source_title": "Store norske leksikon（ノルウェー大百科事典）「Ignaz Moscheles」",
+     "quote": "Som komponist var Moscheles preget av tidens musikalske mote med romantiske og briljante, men noe overfladiske, salongkomposisjoner"
+    },
+    {
+     "url": "https://www.universalis.fr/encyclopedie/ignaz-moscheles/",
+     "source_title": "Encyclopædia Universalis「Moscheles」（Marc Vignal）",
+     "quote": "fraya la voie au romantisme d'un Mendelssohn, puis d'un Chopin et d'un Liszt"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "エドゥアルト・マルクスゼン",
+   "school": "ドイツ・ロマン派",
+   "group": "ロマン派",
+   "from": "1834",
+   "to": "1887",
+   "from_basis": "ウィーンでの修業を終え、ハンブルクで教師として定住した年（Baker's）",
+   "to_basis": "没年",
+   "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Selected-piano-works-of-Eduard-Marxsen/9983949691002771",
+   "source_title": "YounJung Cha Guan『Selected Piano Works of Eduard Marxsen, Brahms' Composition Teacher』（アイオワ大学 DMA 論文、2020年、要旨）",
+   "quote": "All of these attributes lend insight into German romantic music of his time",
+   "unverified": true,
+   "period_assumed": true,
+   "note": "原語 German romantic music。要旨がマルクスゼンのピアノ曲の特徴（拍子の変化、民謡の影響、標題）を、当時のドイツ・ロマン派音楽を知る手がかりとする記述で、人物を直接分類した文ではないため、根拠は弱い。出典は1件のみ。最初の作品の年は出典で確かめられず、始まりには定住の年を置いた【統合】未確認とし図に使わない：出典は人物を直接分類した文ではない",
+   "also_sources": [
+    {
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/marxsen-eduard",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Marxsen」（Encyclopedia.com、期間の根拠）",
+     "quote": "He settled as a teacher in Hamburg (1834)"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "フェルディナント・ヒラー",
+   "school": "ライプツィヒ楽派",
+   "group": "ロマン派",
+   "from": "1821",
+   "to": "1885",
+   "from_basis": "10歳で作曲を始めた年（ADB。1811年10月生まれ）",
+   "to_basis": "没年",
+   "url": "https://snl.no/Ferdinand_von_Hiller",
+   "source_title": "Store norske leksikon（ノルウェー大百科事典）「Ferdinand von Hiller」（Claudia Bätcke）",
+   "quote": "Som komponist bygde Hiller videre på Leipzig-skolen",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 Leipzig-skolen（作曲家としてライプツィヒ楽派を継承した）。group は、Hyperion のページが引く American Record Guide の評「romantic composers」により「ロマン派」とした。出典は期間を書かないため、作曲の開始から没年までを置いた。ライプツィヒでの活動は1843年からで、それより前の時期にこの楽派の名を当てるのは置き値による",
+   "also_sources": [
+    {
+     "url": "https://www.hyperion-records.co.uk/details/67655.asp",
+     "source_title": "Hyperion Records CDA67655『Hiller: Piano Concertos』の評（American Record Guide）と解説",
+     "quote": "yet another of those gifted, yet unaccountably quite forgotten romantic composers ／ As a staunch conservative in musical matters, he regarded the New German School increasingly critically"
+    },
+    {
+     "url": "https://www.deutsche-biographie.de/sfz32356.html",
+     "source_title": "NDB・ADB「Hiller, Ferdinand von」",
+     "quote": "in polemischer Distanz gegenüber der aufkommenden Neudeutschen Schule als „Epigonen“ ／ Schon mit zehn Jahren begann er zu componieren"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "カール・フリードリヒ・ツェルター",
+   "school": "初期ロマン派",
+   "group": "ロマン派",
+   "from": "1786",
+   "to": "1832",
+   "from_basis": "カンタータ《Warum ist Euer Blick so tief gesenkt》の上演（NDB）",
+   "to_basis": "没年",
+   "url": "https://snl.no/Carl_Friedrich_Zelter",
+   "source_title": "Store norske leksikon（ノルウェー大百科事典）「Carl Friedrich Zelter」",
+   "quote": "Stilistisk må Zelters komposisjoner karakteriseres som tidlig-romantisk",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 tidlig-romantisk（様式の面で、ツェルターの作品は初期ロマン派と特徴づけられる）。一般的な時代区分での分類。出典は期間を書かないため、上演の年を確かめられた最初の作品から没年までを置いた",
+   "also_sources": [
+    {
+     "url": "https://www.deutsche-biographie.de/sfz75185.html",
+     "source_title": "NDB-online「Zelter, Carl Friedrich」（期間の根拠）",
+     "quote": "1786 seine Kantate auf den Tod Friedrichs II. von Preußen „Warum ist Euer Blick so tief gesenkt“ in der Garnisonkirche in Berlin aufgeführt wurde"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "カール・フリードリヒ・ツェルター",
+   "school": "第2次ベルリン・リート楽派",
+   "group": null,
+   "from": "1786",
+   "to": "1832",
+   "from_basis": "カンタータの上演（NDB）",
+   "to_basis": "没年",
+   "url": "https://www.deutsche-biographie.de/sfz75185.html",
+   "source_title": "NDB-online「Zelter, Carl Friedrich」",
+   "quote": "gilt Z. neben Johann Abraham Peter Schulz (1747–1800) und Johann Friedrich Reichardt (1752–1814) als herausragender Vertreter der sog. „Zweiten Berliner Liederschule“",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 Zweite Berliner Liederschule。歌曲の楽派の名で、出典が時代区分を示さないため group は「その他」。既存のラベル「初期ベルリン・リート楽派」（ニッポニカ）と重なる。期間は置き値で、歌曲の最初の年ではない",
+   "also_sources": [
+    {
+     "url": "https://kotobank.jp/word/%E3%81%A4%E3%81%88%E3%82%8B%E3%81%9F%E3%83%BC-3159443",
+     "source_title": "日本大百科全書(ニッポニカ)「ツェルター」（コトバンク）",
+     "quote": "初期ベルリン・リート楽派の作曲家としてリート史に果たした役割も重要である。"
+    }
+   ],
+   "added_by": "style-2.json"
+  },
+  {
+   "name": "ガブリエル・フォーレ",
+   "school": "ロマン派",
+   "group": "ロマン派",
+   "from": "1861",
+   "to": "1924",
+   "from_basis": "最初の歌曲《蝶と花》（Universalis の項に1861年とある）",
+   "to_basis": "没年",
+   "url": "https://www.universalis.fr/encyclopedie/gabriel-faure/",
+   "source_title": "Encyclopædia Universalis「FAURÉ GABRIEL (1845-1924)」",
+   "quote": "Musicien romantique (sa première mélodie Le Papillon et la fleur date de 1861)",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 musicien romantique。項の第1節の題も「Un musicien romantique」。項は時期を分けずに分類しているため、期間は最初の作品から没年までの置き値。カタルーニャの音楽事典は「穏やかなロマン主義」を初期の作品に限る。既存の「近代フランス音楽」（E、1865〜1924）と期間が重なる。後期ロマン派・印象主義に分類した出典は、開いた範囲では見つからない",
+   "also_sources": [
+    {
+     "url": "https://www.enciclopedia.cat/gran-enciclopedia-de-la-musica/gabriel-urbain-faure",
+     "source_title": "Gran Enciclopèdia de la Música「Gabriel Urbain Fauré」",
+     "quote": "des del romanticisme moderat de les seves primeres composicions fins a l’austera originalitat de les darreres obres"
+    },
+    {
+     "url": "https://snl.no/Gabriel_Faur%C3%A9",
+     "source_title": "Store norske leksikon「Gabriel Fauré」",
+     "quote": "en av de viktigste komponistene mellom den romantiske musikken og modernismen i Frankrike"
+    }
+   ],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "ジャコモ・プッチーニ",
+   "school": "ロマン派",
+   "group": "ロマン派",
+   "from": "1884",
+   "to": "1900",
+   "from_basis": "《ヴィッリ》初演（ミラノ、1884）",
+   "to_basis": "《トスカ》初演（ローマ、1900）。日本大百科全書が「初めてのベリズモ・オペラ」とする",
+   "url": "https://www.treccani.it/enciclopedia/giacomo-puccini/",
+   "source_title": "Treccani Enciclopedia on line「Puccini, Giacomo」",
+   "quote": "Le Villi (libr. di F. Fontana), opera-ballo d'indole fantastica e romantica (1ª rappresentazione, Milano 1884). Seguì l'Edgar (libr. di F. Fontana), anch'essa d'indole romantica (Milano 1889)",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 romantico。Treccani が作品を romantica と書くのは《ヴィッリ》（1884）と《エドガール》（1889）で、《ラ・ボエーム》のミミは「suo mondo romantico」の中心とする。日本大百科全書は《ラ・ボエーム》（1896）の前作《マノン・レスコー》（1893）に「ロマン性」の語を使う。終わりの1900年は、既存の「ヴェリズモ」の始まりに合わせた置き値。後期ロマン派（tardoromantico、late Romantic）と書く事典・学術書は、開いた範囲では見つからない",
+   "also_sources": [
+    {
+     "url": "https://www.treccani.it/enciclopedia/giacomo-puccini_(Enciclopedia-Italiana)/",
+     "source_title": "Enciclopedia Italiana「PUCCINI, Giacomo」",
+     "quote": "Le Villi, breve opera in un atto, più tardi modificata in due atti, fantastica e romantica"
+    },
+    {
+     "url": "https://kotobank.jp/word/%E3%83%97%E3%83%83%E3%83%81%E3%83%BC%E3%83%8B-3168355",
+     "source_title": "日本大百科全書「プッチーニ」（コトバンク）",
+     "quote": "前作のロマン性を期待した聴衆には不評であった"
+    }
+   ],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "ローベルト・フックス",
+   "school": "ロマン派",
+   "group": "ロマン派",
+   "from": "1874",
+   "to": "1927",
+   "from_basis": "セレナード第1番（Amadeus の解説・American Symphony Orchestra の解説）",
+   "to_basis": "没年",
+   "url": "https://www.amadeusmusic.ch/attachments/BP1305_VF.pdf",
+   "source_title": "Amadeus Verlag 楽譜 BP 1305 の序文",
+   "quote": "Robert Fuchs, dem Meister der romantischen Großform des musikalischen Lyrismus",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "出版社の楽譜の序文による。原語 romantisch。セレナード第1番は最初の成功作で、最初の作品の年は確かめていない。NDB の「nachromantisch（ロマン派以後の）」は conflicts に書いた",
+   "also_sources": [
+    {
+     "url": "https://austria-forum.org/af/Wissenssammlungen/Musik-Lexikon/Robert_Fuchs_Serenade_op_21/Robert_Fuchs_Serenade_op_21_english",
+     "source_title": "Austria-Forum, Musik-Lexikon「Robert Fuchs: Serenade op.21」（E. Stadler）",
+     "quote": "Romantic Period - post 1848"
+    },
+    {
+     "url": "https://www.deutsche-biographie.de/sfz42358.html",
+     "source_title": "NDB「Fuchs, Robert」（Alfons Ott）",
+     "quote": "Als bedeutender Vollender der von Robert Schumann geschaffenen Kleinform"
+    }
+   ],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "ヨーゼフ・ヨアヒム",
+   "school": "新ドイツ楽派",
+   "group": "新ドイツ楽派",
+   "from": "1851",
+   "to": "1854",
+   "from_basis": "《ハムレット》序曲の着手（Uhde、第7章の要約）",
+   "to_basis": "《ヘンリー4世》序曲の完成（1854年7月、同）",
+   "url": "https://www.cambridge.org/core/books/abs/music-of-joseph-joachim/resisting-the-dark-butterfly/CBF9D28A9C5E2E3915DDA3673A848FD6",
+   "source_title": "Katharina Uhde, The Music of Joseph Joachim (Boydell & Brewer, 2018), ch. 7 の要約",
+   "quote": "Still under the spell of the New German aesthetic, the overture has a formal flexibility",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 New German。対象は《ヘンリー4世》序曲で、「Still」は前の作品からの継続を表す。期間は同じ要約にある序曲の作曲の年を当てた置き値。本人が楽派から離れた年は出典で食い違う（conflicts）",
+   "also_sources": [],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "ヨーゼフ・ヨアヒム",
+   "school": "古典派とロマン派の影響",
+   "group": "ロマン派",
+   "from": "1854",
+   "to": "1907",
+   "from_basis": "《ヘンリー4世》序曲の完成後（新ドイツ楽派の期間の終わり）",
+   "to_basis": "没年",
+   "url": "https://www.deutsche-biographie.de/sfz37284.html",
+   "source_title": "NDB「Joachim, Joseph」（Werner Bollert）",
+   "quote": "J.s Tonschöpfungen zeugen von Einflüssen der Klassik und der Romantik",
+   "unverified": true,
+   "period_assumed": true,
+   "note": "NDB は作品全体について古典派とロマン派の影響を書き、楽派の分類名は書かない。group はその記述のうち、活動の時期に近いロマン派を選んだもので、判断を含む。期間は置き値【統合】未確認とし図に使わない：出典は影響を述べるのみで、分類していない",
+   "also_sources": [],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "アルベルト・ディートリヒ",
+   "school": "ロマン派",
+   "group": "ロマン派",
+   "from": "1853",
+   "to": "1908",
+   "from_basis": "F.A.E. ソナタの第1楽章（Florence May）",
+   "to_basis": "没年",
+   "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67583",
+   "source_title": "Hyperion Records, The Romantic Cello Concerto, Vol. 2 (CDA67583, 2007) の解説",
+   "quote": "the second volume in Hyperion’s Romantic Cello Concerto series … works by four of his compatriots: Robert Schumann, Friedrich Gernsheim, Robert Volkmann and Albert Dietrich",
+   "unverified": true,
+   "period_assumed": true,
+   "note": "根拠は弱い。録音の出版社がチェロ協奏曲 op. 32 をロマン派の協奏曲の叢書に入れたもので、人物の様式を論じた記述ではない。事典（Baker's）は様式の語を書かない。F.A.E. ソナタは確かめた最も早い作品で、最初の作品とは限らない【統合】未確認とし図に使わない：出典は録音の叢書の名前であり、様式を論じていない",
+   "also_sources": [
+    {
+     "url": "https://www.cambridge.org/core/product/identifier/S1479409820000245/type/journal_article",
+     "source_title": "Jacquelyn Sholes, D-Minor Concertos and Symphonies of the Brahms–Schumann Circle in the 1850s, Nineteenth-Century Music Review（2020年公開）の要約",
+     "quote": "a close-knit circle of composers: Johannes Brahms, Robert Schumann, and their friends Joseph Joachim, Julius Otto Grimm and Albert Dietrich"
+    },
+    {
+     "url": "https://gutenberg.org/cache/epub/40643/pg40643.txt",
+     "source_title": "Florence May, The Life of Johannes Brahms, vol. 1（期間の始まりの出典）",
+     "quote": "This Sonata has been written in expectation of the arrival of the honoured and beloved friend Joseph Joachim by Robert Schumann, Johannes Brahms, Albert Dietrich"
+    }
+   ],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "エルネスト・ギロー",
+   "school": "ロマン派（フランス）",
+   "group": "ロマン派",
+   "from": "1859",
+   "to": "1892",
+   "from_basis": "カンタータ《バジャゼと笛吹き》でローマ賞（Baker's）",
+   "to_basis": "没年",
+   "url": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67294",
+   "source_title": "Hyperion Records, Rare French works for violin and orchestra (CDA67294, 2002) の解説",
+   "quote": "Guiraud … wrote the haunting Caprice for Sarasate … The combination of Romantic French music for violin and orchestra",
+   "unverified": true,
+   "period_assumed": true,
+   "note": "根拠は弱い。録音の出版社が《カプリス》（1884）を含む曲目をまとめて Romantic French music と呼ぶもので、人物の様式を論じた記述ではない。Baker's は15歳でニューオーリンズで上演したオペラ《ダヴィデ王》を挙げるが、年を書かないため、年が明記されたカンタータを始まりにした【統合】未確認とし図に使わない：出典は録音の曲目の呼び名であり、様式を論じていない",
+   "also_sources": [
+    {
+     "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/guiraud-ernest",
+     "source_title": "Baker's Biographical Dictionary of Musicians「Guiraud, Ernest」（期間の出典）",
+     "quote": "winning the Grand Prix de Rome in 1859 with his cantata Bajazet et le joueur de flute"
+    }
+   ],
+   "added_by": "style-3.json"
+  },
+  {
+   "name": "エドゥアルト・レメーニ",
+   "school": "ハンガリー風様式（スティル・オングロワ）",
+   "group": "その他：ハンガリー風様式",
+   "from": "1853",
+   "to": "1898",
+   "from_basis": "リストの所蔵に1853年の手稿がある（Martin の要約）",
+   "to_basis": "没年",
+   "url": "https://digscholarship.unco.edu/theses/344",
+   "source_title": "Katherine Marie Martin, Edouard Reményi and Johannes Brahms: A Lifelong Influence Reconsidered（ノーザン・コロラド大学の修士論文）の要約",
+   "quote": "his compositions reflect a deep understanding of the style hongrois",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 style hongrois。ハンガリーの民俗的な演奏の語法を使う様式で、時代様式の区分に当たらないため「その他」とした。国民楽派と書く出典はない。演奏家が本業で、査読論文ではなく修士論文の要約による。期間は置き値",
+   "also_sources": [],
+   "added_by": "style-3.json"
   }
  ],
  "conflicts": [
@@ -1002,6 +1665,62 @@
   {
    "name": "ドビュッシー",
    "what": "日本大百科全書・世界大百科事典・マイペディアは印象主義と呼ぶが、マイペディアは作曲家の本意とは別、世界大百科事典は「この様式を印象主義の名でよべるかもしれない」と留保する"
+  },
+  {
+   "name": "ジョヴァンニ・バッティスタ・マルティーニ",
+   "what": "SNL はバロックの作曲家に分類し、New Catholic Encyclopedia は管弦楽つきの教会音楽をギャラント様式、無伴奏の教会音楽を古様式とする。"
+  },
+  {
+   "name": "ニコラ・ポルポラ",
+   "what": "Salzburger Festspiele は全体をバロック音楽の人物とし、DBI は後期バロック（1720年頃まで）と新しいナポリ様式（1720年代から）に分ける。"
+  },
+  {
+   "name": "レオポルト・モーツァルト",
+   "what": "Lernhelfer は前古典派の作曲家に挙げ、Universalis（既存のラベル）はバロックと前古典派の特徴が混ざるとする。"
+  },
+  {
+   "name": "ユゼフ・エルスネル",
+   "what": "PWM は古典派とし、SNL は交響曲 op. 11 をウィーン古典派に初期ロマン派の要素が加わった様式とする。"
+  },
+  {
+   "name": "ジャン＝フランソワ・ル・シュール",
+   "what": "Fondation Napoléon はロマン派を予告した作曲家とし、Napoleon & Empire は『オシアン』（1804年）を最初のロマン派のオペラとする。"
+  },
+  {
+   "name": "アントニオ・サリエリ",
+   "what": "Lernhelfer「Das Umfeld der Wiener Klassik」はウィーン古典派の周辺の作曲家に挙げ、オラトリオとカンタータをナポリ楽派の様式とする。Carus と SNL は古典派とする。"
+  },
+  {
+   "name": "アントン・ライヒャ",
+   "what": "初期ロマン派（Sadie 編の事典の区分、IDRS の作品88-3 の解説）と、古典派の様式（Brilliant Classics のクラリネット五重奏曲の解説 “music in firm classical style”、https://brilliantclassics.com/articles/r/reicha-neukomm-quintets ）で食い違う。後者は作品1曲についての記述"
+  },
+  {
+   "name": "カール・ツェルニー",
+   "what": "SNL は古典派に分類し、Sumner Lott は古典派とロマン派の両方の特徴をもつとする。同じ論集の第1章の題は「Carl Czerny and Post-Classicism」、第10章の題は「Church Music and the Biedermeier Spirit」で、章ごとに用語が異なる（どちらも題のみ確認し、本文は読んでいない）"
+  },
+  {
+   "name": "イグナーツ・モシェレス",
+   "what": "Universalis はロマン派への道を開いた世代、Den Store Danske（https://lex.dk/Ignaz_Moscheles）は過渡期の人物（overgangsskikkelse）とし、SNL は時期を分けずにロマン派的でブリリアントなサロン曲を書いたとする。時期を1834年で分ける根拠は Hyperion の解説のみ"
+  },
+  {
+   "name": "カール・フリードリヒ・ツェルター",
+   "what": "楽派の呼び名が、ニッポニカの「初期ベルリン・リート楽派」と NDB の「第2次ベルリン・リート楽派」で異なる。ノーステキサス大学の博士論文（2012、https://digital.library.unt.edu/ark:/67531/metadc149641/m2/1/high_res_d/dissertation.pdf）は、作品全体をベルリン楽派に限る分類と、過渡期の人物とする分類の両方に疑問を示す"
+  },
+  {
+   "name": "ガブリエル・フォーレ",
+   "what": "Universalis は「musicien romantique」とする。Store norske leksikon はロマン派音楽とモダニズムの間に置く。Gran Enciclopèdia de la Música は初期を穏やかなロマン主義とし、支配的な美学の潮流からの独立も書く。ケンブリッジ大学出版局の『Fauré and French Musical Aesthetics』（Carlo Caballero）の抜粋（https://assets.cambridge.org/97805215/43989/excerpt/9780521543989_excerpt.pdf）は「late romantic, post-romantic, or modern」のどれに当たるかを決められないと書く。Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/faure-gabriel-urbain-0）は「he anticipated procedures of Impressionism」と書き、印象主義の先取りとするのみで、印象主義には分類しない"
+  },
+  {
+   "name": "ジャコモ・プッチーニ",
+   "what": "Treccani（Enciclopedia on line）は全作品の中心を「suo mondo romantico」と書き、1900年以後の《蝶々夫人》などもこの記述に含む。世界大百科事典は「イタリア・ベリズモ作曲家の一人」とし、フランス印象主義の技法の採用も書く。1900年で区切るのは置き値"
+  },
+  {
+   "name": "ローベルト・フックス",
+   "what": "Amadeus の序文と Musik-Lexikon はロマン派とする。NDB（https://www.deutsche-biographie.de/sfz42358.html）は「mit nachromantischem Ausdrucksgehalt」（ロマン派以後の表現内容）と書く。American Symphony Orchestra の解説（https://americansymphony.org/?p=2129）は、交響曲第3番（1907）を「resolute traditionalism」とし、1870〜80年代の様式に近く、ブラームスの交響曲の型に従うと書く"
+  },
+  {
+   "name": "ヨーゼフ・ヨアヒム",
+   "what": "Uhde の著書は1853〜54年の序曲を新ドイツ楽派の美学の影響下とする。Nineteenth-Century Music Review の《Abendglocken》論文（https://www.cambridge.org/core/journals/nineteenth-century-music-review/article/of-psychological-music-ciphers-and-daguerreotypes-joseph-joachims-abendglocken-op-5-no-2-1853/B597520DE1D2FC458B409D62AE60A74D）の要約は、演奏家としては新ドイツ楽派の標題音楽に共感が薄かったが、作曲家としての作品はその反対の立場を示さないと書き、Uhde の記述と矛盾しない。Mahler Foundation（https://www.mahlerfoundation.org/?p=9122）は、1852年のハノーファー移住と同時に新ドイツ楽派の理想から離れ、1860年にブラームスと反対の宣言を書いたとする"
   }
  ],
  "coverage": {
@@ -1027,6 +1746,52 @@
   "リヒャルト・シュトラウス": "後期ロマン派 1888–1910 → 新古典主義的な様相 1910–1949（世界大百科事典）。1888年より前は分類語なし",
   "シェーンベルク": "後期ロマン派 1899–1908 → 表現主義（無調）1909–1921 → 十二音技法 1921–1951（世界大百科事典ほか）。1899年より前は分類語なし",
   "ラヴェル": "印象主義（ブリタニカ・マイペディア）。古典主義的とする見方は conflicts。期間は置き値",
-  "ストラヴィンスキー": "原始主義 1910–1920 → 新古典主義 1920–1951 → 十二音技法 1953–1971（ブリタニカ・日本大百科全書・世界大百科事典）。1910年より前は学習期で分類語なし"
+  "ストラヴィンスキー": "原始主義 1910–1920 → 新古典主義 1920–1951 → 十二音技法 1953–1971（ブリタニカ・日本大百科全書・世界大百科事典）。1910年より前は学習期で分類語なし",
+  "ヨハン・クリストフ・バッハ": "作曲家としての分類の対象外。Bachland Thüringen「Ohrdruf Bach Family」はオルガニスト・弟 J. S. バッハの教師として書き、作品に触れない。作品の有無を明記した出典は見つからない。",
+  "ジョヴァンニ・バッティスタ・マルティーニ": "2件（バロック、ギャラント様式）。Treccani の DBI は本文を取得できず、Universalis には様式の語なし。",
+  "ヨハン・マティアス・フランク": "作曲家としての分類の対象外。ÖML「Hainburg」は1732〜1783年の学校教師・合唱長の職のみを書く。",
+  "ゲオルク・フォン・ロイター": "未発見。ÖML（カルダーラとナポリの様式の影響とするのみ）、Deutsche Biographie、Baker's（encyclopedia.com）、AEIOU、BBC Music Magazine の録音評に本人の様式の分類なし。手がかり：B. C. MacIntyre『The Viennese Concerted Mass of the Early Classic Period』（1986）が対象に含むとの検索結果があるが、目録・抄録を開けず未確認のためラベルにしていない。",
+  "ヨハン・ヴァン・ベートーヴェン": "作曲家としての分類の対象外。Beethoven-Haus Bonn の年表は宮廷のテノール歌手とする。",
+  "クリスティアン・ゴットロープ・ネーフェ": "1件（未確認。1773年のソナタについての記述）。NDB・ADB・Baker's・Beethoven-Haus の展示案内・Carus に様式の分類なし。ADB は北ドイツの作曲家の列に挙げるが、地域の記述で様式名ではない。",
+  "アントニオ・サリエリ": "1件（古典派、出典2つ）。",
+  "ヴォイチェフ・ジヴニー": "作曲家としての分類の対象外。Polska Biblioteka Muzyczna はピアニスト・教師とする。NIFC は作曲もしたと書くが、様式の記述はない。",
+  "ジャン＝フランソワ・ル・シュール": "1件（ロマン派の先駆）。Baker's、Enciclopedia Italiana、Catholic Encyclopedia、Gran Enciclopèdia Catalana に様式の分類なし。Larousse「France」は1800〜1830年の節で名を挙げるのみ。",
+  "ヨハン・シェンク": "未発見。ÖML、ADB（Deutsche Biographie）、Baker's、Gran enciclopèdia de la música はジングシュピールの作曲家とし、様式の分類なし。古典派とするのは classicalm.com と IMSLP の区分のみで、出典の条件を満たさないため使っていない。",
+  "ユゼフ・エルスネル": "1件（古典派、出典3つ）。culture.pl は403で開けず。",
+  "ヴィンチェンツォ・ラヴィーニャ": "一般的な区分での分類は未発見。DBI は対位法を後期ナポリ派（scuola contrappuntistica tardonapoletana）、交響曲を18世紀イタリアの伝統の様式とし、古典派などの語で分類しない。Baker's にも様式の語なし。既存の『ナポリ楽派』のままとする。",
+  "レオポルト・モーツァルト": "1件（前古典派）。SNL は「moderne stil」とするのみ。Larousse・Carus に様式の分類なし。",
+  "フリードリヒ・ヴィルヘルム・ツァハウ": "1件（バロック）。Baker's、ADB、Carus、Gran enciclopèdia de la música に区分の語なし。",
+  "ニコラ・ポルポラ": "3件（後期バロック、ナポリ楽派、バロック）。Universalis に区分の語なし。",
+  "アントン・ライヒャ": "1件（初期ロマン派）。ÖML、NDB、Baker's、Universalis、SNL は様式の分類なし。Universalis は和声・リズムの工夫を「prophétiques」と書くのみ。Larousse は項を開けず（404）、Cairn の論文（Musurgia 2013）は 403",
+  "フェルディナンド・プロヴェージ": "未発見。作曲家だが、様式・楽派の名で述べた出典がない。DBI（treccani.it）は教会音楽を「musiche di conio melodrammatico」とし、「tratti distintivi di Haydn e di Rossini」が認められると書くのみで、様式の名を挙げない。エミリア＝ロマーニャ州の文化財目録などの検索結果にも分類の記述は見当たらず",
+  "ミヒャエル・ホルツァー": "未発見。ÖML は「Kirchenmusiker und Komponist」とし、作品（Missa brevis、ピアノ幻想曲、ピアノ三重奏のソナタ）を挙げるが、作風の記述はない。Deutsche Biographie は索引の項のみで、本文がない",
+  "アダム・リスト": "作曲家としての分類の対象外。エステルハージ家の役人で、アマチュア音楽家。前回の調査（add-G4）で確かめた NDB「Liszt, Franz」と Kapp の伝記に、作曲家としての分類の記述はない。今回は新しい出典を調べていない",
+  "テオドール・ヴァインリヒ": "未発見。ADB（Eitner）は「Als Componist ist W. nicht hervortretend, er bewegt sich in den allgemein gültigen Formen」と書き、一般に通用する形式で作曲したとするのみで、様式の名を挙げない。Baker's にも分類なし。Sächsische Biografie の項は検索で見つからず",
+  "フリードリヒ・ヴィーク": "未発見。主な職はピアノ教師・楽器商で、作曲もした。ADB は「auch als Componist thätig war」とし、ヴェーバーを手本として作品7の歌曲を献呈したと書くが、様式・楽派には分類しない。Deutsche Biographie の索引の職業欄には Komponist がある",
+  "カール・ツェルニー": "1件（古典派とロマン派の両方の特徴）。NDB・ADB・ÖML・コトバンクに様式の分類はない。ADB はピアノ曲の一部を「brillante der Mode huldigende」と書く",
+  "イグナーツ・モシェレス": "2件（古典派、ロマン派）。前回の NDB・Sächsische Biografie には様式の分類なし",
+  "アントン・シンドラー": "未発見。主な職はヴァイオリン奏者・指揮者・著述家で、NDB は作品に「Messen, Lieder, Kammer- u. Klaviermusik」を挙げるが、作風の記述も様式の分類もない",
+  "モーリス・シュレザンジェ": "作曲家としての分類の対象外。楽譜出版者で、作品の記載がない。前回の調査（add-G9）で確かめた出典による。今回は新しい出典を調べていない",
+  "ハインリヒ・ドルン（1804-1892）": "未発見。NDB・ADB・Baker's に様式の分類はない。NDB は歌劇に喜劇の才能を認め、《ニーベルンゲン》（1854）を民謡的とし、ワーグナーの影響も認める。Leverett の論文（Cambridge Opera Journal）の抜粋は「a man who disliked Wagner's music」と書くが、楽派には分類しない。候補：Fūrmane の論文（jvlma.rta.lv）が《Das Banner von England》（1841）の台本の表題「Romantische Oper in vier Akten」を挙げるが、検索結果で見たのみで、ページを開けず採用しない。The Art Song Project は「classicist Dorn」と書くが、根拠を示さない愛好家向けのサイトのため採用しない",
+  "エドゥアルト・マルクスゼン": "1件（ドイツ・ロマン派、根拠は弱い）。ADB・Baker's に様式の分類なし。Jaffe の博士論文（シカゴ大学、2009）は本文を読めず",
+  "フェルディナント・ヒラー": "1件（ライプツィヒ楽派）。NDB はピアノ曲を「Mischung von Brillanz und kühler Klassizität」とし、ショパンとメンデルスゾーンの特徴を認める。NDB と Hyperion の解説は、新ドイツ楽派に批判的な立場とする。Universalis・Baker's に様式の分類なし（Baker's は「A musical conservative」）",
+  "カール・フリードリヒ・ツェルター": "2件（初期ロマン派、第2次ベルリン・リート楽派）。一般的な区分では SNL が初期ロマン派とする。Baker's は古いバラードと新しいリートをつなぐ位置とし、様式の名は書かない",
+  "ガブリエル・フォーレ": "ロマン派1件。調べた出典：Universalis、Gran Enciclopèdia de la Música、Store norske leksikon、Baker's、コトバンクの各事典、Caballero の抜粋、Larousse「France XIXe s」（様式の分類なし）。Larousse の人物の項は開けず",
+  "ジャコモ・プッチーニ": "1900年より前の期間としてロマン派1件。調べた出典：Treccani（on line、Enciclopedia Italiana、Dizionario Biografico、Verismo の項）、コトバンクの各事典、Universalis。プッチーニを「giovane scuola」に入れる記述は、開けた出典では見つからず",
+  "ローベルト・フックス": "ロマン派1件。Oesterreichisches Musiklexikon の項は開けず",
+  "ヨーゼフ・ヨアヒム": "新ドイツ楽派1件、古典派とロマン派の影響1件。調べた出典：NDB、Sächsische Biografie、Universalis、encyclopedia.com、Uhde の著書の要約、Mahler Foundation",
+  "アルベルト・ディートリヒ": "ロマン派1件（根拠は弱い）。Baker's は様式の分類なし。Deutsche Biographie は索引のみ。オルデンブルク州立図書館の PDF は開けず",
+  "エルネスト・ギロー": "ロマン派1件（根拠は弱い）。Baker's、Gran Enciclopèdia de la Música、Bru Zane Mediabase の人物の項は様式の分類なし",
+  "エドゥアルト・レメーニ": "ハンガリー風様式1件。Baker's と Gran Enciclopèdia de la Música は時代様式の分類なし（ヴァイオリニスト）",
+  "アンドレ・ジェダルジュ": "未発見。Baker's（作曲家としては重要性が低いと書く）、Encyclopaedia Judaica、Gran Enciclopèdia de la Música、Bru Zane Mediabase は様式の語を書かない。Deruchie『The French Symphony at the Fin de Siècle』の目次に章はない。Wikipedia と IMSLP の「Romantic」は出典にしない",
+  "アントワーヌ・フランソワ・マルモンテル": "未発見。ピアノ曲・練習曲を多数作曲しているが、Baker's、PTNA ピアノ曲事典、Gran Enciclopèdia de la Música、メリーランド大学 Piano Genealogies は様式の語を書かない",
+  "アントニーン・リーマン": "未発見。カントル・教師で作曲もした。antonin-dvorak.cz（https://www.antonin-dvorak.cz/en/life/places/zlonice/）は「an admirer of Haydn and Mozart, a fact reflected in Liehmann’s own compositions」と書くが、古典派などの様式の語がないためラベルにしない",
+  "フリードリヒ・ヴィルヘルム・マイヤー": "未発見。ミュンヘンの宮廷楽長・作曲教師。バイエルン科学アカデミーの Akademie Aktuell（https://badw.de/fileadmin/pub/akademieAktuell/2011/37/07_wolf.pdf）はリヒャルト・シュトラウスへの指導のみを書き、本人の作品と様式の記述は見つからず",
+  "アルベール・ラヴィニャック": "作曲家としての分類の対象外。Baker's（https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lavignac-alexandre-jean-albert）は教師・音楽学者として書き、様式の記述なし",
+  "オットー・コッセル": "作曲家としての分類の対象外（ピアノ教師）。Florence May『The Life of Johannes Brahms』（https://www.gutenberg.org/ebooks/40643）、前回の調査 add-G5 で確認",
+  "ルドルフ・キュンディンガー": "作曲家としての分類の対象外（ピアニスト・教師）。Tchaikovsky Research の自伝のページ（https://en.tchaikovsky-research.net/pages/Autobiography）、前回の調査 add-G5 で確認",
+  "ユリウス・エプシュタイン": "作曲家としての分類の対象外（ピアニスト・教師）。Oesterreichisches Musiklexikon（https://www.musiklexikon.ac.at/ml/musik_E/Epstein_Julius.xml）、前回の調査 add-G6 で確認",
+  "アドルフ・ブロツキー": "作曲家としての分類の対象外（ヴァイオリニスト）。Tchaikovsky Research（https://en.tchaikovsky-research.net/pages/Adolph_Brodsky）、前回の調査 add-G8 で確認",
+  "セルゲイ・ディアギレフ": "作曲家としての分類の対象外（興行主）。コトバンク（https://kotobank.jp/word/%E3%83%87%E3%82%A3%E3%82%A2%E3%82%AE%E3%83%AC%E3%83%95-3160096）、前回の調査 add-G9 で確認"
  }
 }
