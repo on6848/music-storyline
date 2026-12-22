@@ -1896,17 +1896,17 @@
   },
   {
    "master": "ヨーゼフ・ベーム",
-   "master_in_list": false,
+   "master_in_list": true,
    "disciple": "ヨーゼフ・ヨアヒム",
    "disciple_in_list": true,
-   "from": "1839",
+   "from": "1840",
    "to": "1843",
    "end_kind": "修了",
-   "what": "ウィーン音楽院でヴァイオリンを学ぶ（NDB は特にベームの指導を重視）",
-   "url": "https://www.deutsche-biographie.de/sfz37284.html",
-   "source_title": "Werner Bollert「Joachim, Joseph」Neue Deutsche Biographie 10 (1974), S. 440–441（Deutsche Biographie）",
+   "what": "ベームの家に住み、3年間ヴァイオリンを学ぶ。音楽院でも学ぶ",
+   "url": "https://archive.org/details/josephjoachimei02mosegoog",
+   "source_title": "Andreas Moser, Joseph Joachim: Ein Lebensbild, 第1巻、改訂版、Berlin, 1908（Internet Archive）",
    "unverified": false,
-   "note": ""
+   "note": "モーザー：1840年のビュルガーシュピタールの演奏会の後、ヘルメスベルガー（父）に見放され、エルンストの勧めでベームに入門し「drei Jahre lang unterrichtet」。NDB の1839〜1843年はウィーンでの修業全体の期間で、1839〜40年はヘルメスベルガーに師事。1843年にライプツィヒへ移る【統合】既存の調査の期間 1839〜1843（Werner Bollert「Joachim, Joseph」Neue Deutsche Biographie 10 (1974), S. 440–441（Deutsche Biographie））"
   },
   {
    "master": "ゲオルク・ヘルメスベルガー（父）",
@@ -1952,7 +1952,7 @@
   },
   {
    "master": "ヨーゼフ・ベーム",
-   "master_in_list": false,
+   "master_in_list": true,
    "disciple": "エドゥアルト・レメーニ",
    "disciple_in_list": true,
    "from": "1842",
@@ -1962,7 +1962,7 @@
    "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/remenyi-real-name-hoffmann-ede-eduard",
    "source_title": "Baker's Biographical Dictionary of Musicians「Reményi (real name, Hoffmann), Ede (Eduard)」（Encyclopedia.com）",
    "unverified": false,
-   "note": ""
+   "note": "Kelley & Upton, Edouard Remenyi (1906)（https://archive.org/details/edouardremenyimu00hackrich）は入学を1839年ごろとし、食い違う"
   },
   {
    "master": "リスト",
@@ -2257,6 +2257,40 @@
    "source_title": "Neue Deutsche Biographie「Zemlinsky, Alexander von」（Deutsche Biographie）",
    "unverified": false,
    "note": "NDB：交響曲ニ短調が1892年7月に演奏される"
+  },
+  {
+   "master": "ベームの父（ペストのヴァイオリン奏者）",
+   "master_in_list": false,
+   "disciple": "ヨーゼフ・ベーム",
+   "disciple_in_list": true,
+   "from": null,
+   "to": null,
+   "end_kind": "記載なし",
+   "what": "歌とヴァイオリンの手ほどき",
+   "url": "https://de.wikisource.org/wiki/BLK%C3%96:B%C3%B6hm,_Joseph",
+   "source_title": "Constantin von Wurzbach「Böhm, Joseph」Biographisches Lexikon des Kaiserthums Oesterreich 2, S. 20（Wikisource の翻刻）",
+   "unverified": true,
+   "note": "父の名と期間は記載なし。ADB・OeML・Baker's も父に習ったと書く",
+   "shown_from": "1795",
+   "shown_to": "1803",
+   "shown_basis": "始まりの記載がないため生年を下限に置いた。終わりは父との演奏旅行に出た8歳の年"
+  },
+  {
+   "master": "ピエール・ロード",
+   "master_in_list": false,
+   "disciple": "ヨーゼフ・ベーム",
+   "disciple_in_list": true,
+   "from": null,
+   "to": null,
+   "end_kind": "記載なし",
+   "what": "ヴァイオリンを学ぶ",
+   "url": "https://de.wikisource.org/wiki/ADB:B%C3%B6hm,_Josef",
+   "source_title": "Eusebius Mandyczewski「Böhm, Joseph」Allgemeine Deutsche Biographie 47 (1903), S. 74–75（Wikisource の翻刻）",
+   "unverified": true,
+   "note": "ADB「Soweit es Rode’s Reisen gestatteten war B. eine Zeit lang sein Schüler」。OeML・Grove 初版・Baker's・Wien Geschichte Wiki も師事を書く。Baker's は場所をサンクトペテルブルクとする。期間を書いた出典はない",
+   "shown_from": "1803",
+   "shown_to": "1808",
+   "shown_basis": "始まりは8歳の演奏旅行の年（Baker's）、終わりはロードがサンクトペテルブルクを離れた年（Encyclopedia.com「Rode」の「Settled in St Petersburg 1803–8」）"
   }
  ],
  "coverage": {

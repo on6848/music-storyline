@@ -1619,6 +1619,34 @@
    "note": "原語 style hongrois。ハンガリーの民俗的な演奏の語法を使う様式で、時代様式の区分に当たらないため「その他」とした。国民楽派と書く出典はない。演奏家が本業で、査読論文ではなく修士論文の要約による。期間は置き値",
    "also_sources": [],
    "added_by": "style-3.json"
+  },
+  {
+   "name": "ヨーゼフ・ベーム",
+   "school": "ウィーン・ヴァイオリン楽派",
+   "group": "その他：ウィーン・ヴァイオリン楽派",
+   "from": "1819",
+   "to": "1848",
+   "from_basis": "楽友協会音楽院のヴァイオリン教師に就任",
+   "to_basis": "音楽院を退任",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_B/Boehm_Joseph.xml",
+   "source_title": "Elisabeth Th. Hilscher「Böhm, Joseph」Oesterreichisches Musiklexikon online（2002-02-18）",
+   "quote": "wurde er zum Begründer der Wiener Geigerschule",
+   "unverified": false,
+   "period_assumed": true,
+   "note": "原語 Wiener Geigerschule。演奏と教育の楽派で、作曲の時代様式の区分に当てはまらないため「その他」。出典は楽派の期間を書かないため、弟子を育てた音楽院の在職期間を置いた",
+   "also_sources": [
+    {
+     "url": "https://archive.org/details/josephjoachimei02mosegoog",
+     "source_title": "Andreas Moser, Joseph Joachim: Ein Lebensbild, 第1巻、改訂版、Berlin, 1908（Internet Archive）",
+     "quote": "das Haupt der neueren Wiener Geigerschule"
+    },
+    {
+     "url": "https://www.geschichtewiki.wien.gv.at/Joseph_B%C3%B6hm",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Böhm」",
+     "quote": "Böhm begründete den Ruf der \"Wiener Geigenschule\""
+    }
+   ],
+   "added_by": "add"
   }
  ],
  "conflicts": [

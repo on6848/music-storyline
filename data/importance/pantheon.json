@@ -478,6 +478,14 @@
    "l": 33,
    "occupation": "COMPOSER",
    "birthyear": 1871
+  },
+  "ヨーゼフ・ベーム": {
+   "name": "Joseph Böhm",
+   "slug": "Joseph_Böhm",
+   "hpi": 59.434877,
+   "l": 20,
+   "occupation": "MUSICIAN",
+   "birthyear": 1795
   }
  }
 }

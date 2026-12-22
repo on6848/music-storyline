@@ -5070,7 +5070,8 @@
     "ベートーヴェン",
     "シューベルト",
     "カール・ツェルニー",
-    "アントン・シンドラー"
+    "アントン・シンドラー",
+    "ヨーゼフ・ベーム"
    ],
    "others": [
     {
@@ -5095,7 +5096,7 @@
    "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
    "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
    "unverified": false,
-   "note": "セイヤー「The funeral took place at 3 o'clock in the afternoon of March 29th … Breuning and Schindler had made the arrangements」「torch-bearers, among them Schubert, … Czerny」【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。",
+   "note": "セイヤー「The funeral took place at 3 o'clock in the afternoon of March 29th … Breuning and Schindler had made the arrangements」「torch-bearers, among them Schubert, … Czerny」【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。【統合】ヨーゼフ・ベームを加えた（Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版） https://www.gutenberg.org/cache/epub/43593/pg43593-images.html）",
    "deceased": [
     "ベートーヴェン"
    ]
@@ -5427,6 +5428,268 @@
    "source_title": "改訂新版 世界大百科事典「春の祭典」（コトバンク）",
    "unverified": true,
    "note": "世界大百科事典「13年5月29日パリのシャンゼリゼ劇場のバレエ･リュッスの公演で…初演」。2人の臨席は出典に明記なし"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "イグナーツ・モシェレス"
+   ],
+   "others": [
+    {
+     "name": "ヨハン・ペーター・ピクシス",
+     "in_list": false
+    }
+   ],
+   "from": "1823",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "フランクフルト、ダルムシュタット",
+   "detail": "演奏旅行中のベームとピクシスがフランクフルトでモシェレスと会い、3人でダルムシュタットへスポンティーニ『オリンピア』を聴きに行く。モシェレスはアーヘンでの演奏会を手配する",
+   "url": "https://archive.org/details/lifeofmoschelesw01mosc",
+   "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第1巻、London: Hurst and Blackett, 1873（Internet Archive）",
+   "unverified": false,
+   "note": "第1巻 p.84。月日の記載なし（同年10月4日のミュンヘンでの御前演奏より前）"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ベートーヴェン",
+    "シューベルト"
+   ],
+   "others": [
+    {
+     "name": "カール・マリア・フォン・ボクレット",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・マイゼーダー",
+     "in_list": false
+    },
+    {
+     "name": "カール・ホルツ",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・リンケ",
+     "in_list": false
+    },
+    {
+     "name": "イグナーツ・シュパンツィヒ",
+     "in_list": false
+    },
+    {
+     "name": "ユリウス・ベネディクト",
+     "in_list": false
+    }
+   ],
+   "from": "1823-11",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ウィーン パーテルノスター小路",
+   "detail": "ベートーヴェンが毎日訪れる店に集まる音楽家の中に、ベームとシューベルトがいた（ベネディクトの回想）",
+   "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
+   "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "セイヤーの引くベネディクトの回想「In the month of November … Among those whom I met upon this errand were … Böhm, Linke, Schuppanzigh, Franz Schubert」。日は特定できず、全員が同じ日に居合わせたとの明記もない"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ベートーヴェン",
+    "アントン・シンドラー"
+   ],
+   "others": [
+    {
+     "name": "ミヒャエル・ウムラウフ",
+     "in_list": false
+    },
+    {
+     "name": "イグナーツ・シュパンツィヒ",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・マイゼーダー",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・リンケ",
+     "in_list": false
+    }
+   ],
+   "from": "1824-05-07",
+   "to": null,
+   "kind": "初演",
+   "in_person": true,
+   "place": "ウィーン ケルントナートーア劇場",
+   "detail": "交響曲第9番の初演。ベームは管弦楽のヴァイオリン奏者。シンドラーは演奏会の準備にあたり、終演後にベートーヴェンを住まいへ送る",
+   "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
+   "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "セイヤー「Some of the foremost musicians of Vienna were in the band—Mayseder, Böhm, Jansa, Linke, etc.」。既存の C.json にこの初演の出来事はない"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ベートーヴェン"
+   ],
+   "others": [
+    {
+     "name": "カール・ホルツ",
+     "in_list": false
+    },
+    {
+     "name": "フランツ・ヴァイス",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・リンケ",
+     "in_list": false
+    }
+   ],
+   "from": "1825-03",
+   "to": "1825-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": "ウィーン",
+   "detail": "弦楽四重奏曲 変ホ長調 作品127 の再演に向け、ベームの四重奏団がベートーヴェンの立ち会いで練習する。3月末か4月初めにプラーターのカフェの朝の演奏会で2回続けて演奏し、好評を得る",
+   "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
+   "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "シュパンツィヒの初演は1825-03-06。セイヤー「late in March or early in April」。演奏会にベートーヴェンが居合わせたとの記載はなく、対面は練習による。四重奏団の顔ぶれは ADB による"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ベートーヴェン",
+    "カール・ツェルニー"
+   ],
+   "others": [
+    {
+     "name": "ジョージ・スマート",
+     "in_list": false
+    },
+    {
+     "name": "イグナーツ・シュパンツィヒ",
+     "in_list": false
+    },
+    {
+     "name": "カール・ホルツ",
+     "in_list": false
+    },
+    {
+     "name": "フランツ・ヴァイス",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・リンケ",
+     "in_list": false
+    },
+    {
+     "name": "カール・ヴァン・ベートーヴェン",
+     "in_list": false
+    }
+   ],
+   "from": "1825-09-09",
+   "to": null,
+   "kind": "会合",
+   "in_person": true,
+   "place": "ウィーン 旅館「ヴィルデン・マン」（シュレザンジェの宿）",
+   "detail": "弦楽四重奏曲 イ短調 作品132 の試演をベートーヴェンが指示し、ベームとツェルニーが聴く",
+   "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
+   "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
+   "unverified": false,
+   "note": "スマートの日記「About fourteen were present, those I knew were Boehm (violin), Marx (’cello), Carl Czerny」。会場はモーリス・シュレザンジェの宿だが、スマートは同席者として彼の名を挙げていないため people に入れない"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "シューベルト"
+   ],
+   "others": [
+    {
+     "name": "カール・マリア・フォン・ボクレット",
+     "in_list": false
+    },
+    {
+     "name": "カール・ホルツ",
+     "in_list": false
+    },
+    {
+     "name": "フランツ・ヴァイス",
+     "in_list": false
+    },
+    {
+     "name": "ヨーゼフ・リンケ",
+     "in_list": false
+    },
+    {
+     "name": "ヨハン・ミヒャエル・フォーグル",
+     "in_list": false
+    }
+   ],
+   "from": "1828-03-26",
+   "to": null,
+   "kind": "共演",
+   "in_person": true,
+   "place": "ウィーン 楽友協会の会場（トゥーフラウベン「赤いはりねずみ」）",
+   "detail": "シューベルトの自作演奏会。ベームは弦楽四重奏曲の第1楽章とピアノ三重奏曲 変ホ長調 D 929 のヴァイオリンを弾き、シューベルトは歌曲のピアノを弾く",
+   "url": "https://taju.uniarts.fi/server/api/core/bitstreams/2714d695-3546-4a4e-b19f-9629053fda9e/content",
+   "source_title": "Risto Kyrö, Matka Punaisen siilin saliin: Schubertin jalanjäljissä kohti omaa konserttia（EST 33）, Taideyliopiston Sibelius-Akatemia, 2017",
+   "unverified": false,
+   "note": "論文 p.87、96 の演奏者の一覧。四重奏曲は D 887 と推定されている。既存の C.json にこの演奏会の出来事はない"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ヨーゼフ・ヨアヒム"
+   ],
+   "others": [],
+   "from": "1840",
+   "to": "1843",
+   "kind": "同居",
+   "in_person": true,
+   "place": "ウィーン（アルザーフォアシュタット）",
+   "detail": "ヨアヒムがベーム夫妻の家に寄宿し、家での四重奏にも加わる",
+   "url": "https://archive.org/details/josephjoachimei02mosegoog",
+   "source_title": "Andreas Moser, Joseph Joachim: Ein Lebensbild, 第1巻、改訂版、Berlin, 1908（Internet Archive）",
+   "unverified": false,
+   "note": "モーザー「als Pflegesohn vollständig zu sich ins Haus nahm」。B の師弟と同じ期間"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ヨーゼフ・ヨアヒム"
+   ],
+   "others": [],
+   "from": "1842-09-12",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "バーデン→ウィーン",
+   "detail": "療養中のヨアヒムが、ベームのもとへ戻る日を知らせる",
+   "url": "https://archive.org/details/briefevonundjose01joac",
+   "source_title": "Briefe von und an Joseph Joachim, Bd. 1, Berlin, 1911（Internet Archive）",
+   "unverified": false,
+   "note": "第1巻の最初の手紙"
+  },
+  {
+   "people": [
+    "ヨーゼフ・ベーム",
+    "ヨーゼフ・ヨアヒム"
+   ],
+   "others": [],
+   "from": "1844-10-15",
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "ライプツィヒ→ウィーン",
+   "detail": "ヨアヒムがロンドンでの成功をベームの指導のおかげだと感謝する",
+   "url": "https://archive.org/details/briefevonundjose01joac",
+   "source_title": "Briefe von und an Joseph Joachim, Bd. 1, Berlin, 1911（Internet Archive）",
+   "unverified": false,
+   "note": "Moser 1908 にも全文を収録"
   }
  ],
  "coverage": {

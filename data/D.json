@@ -1350,6 +1350,16 @@
      "source_title": "Anna Brodsky, Recollections of a Russian Home: A Musician's Experiences, 2nd ed.（Sherratt & Hughes, Manchester; Internet Archive）",
      "unverified": true,
      "note": "回想録「16歳で Vienna Court Orchestra に入団」。宮廷歌劇場の管弦楽団かホーフムジークカペレかは出典で区別できない。期間は出典になし"
+    },
+    {
+     "name": "ヨーゼフ・ベーム",
+     "role": "団員",
+     "from": "1821",
+     "to": "1868",
+     "url": "https://www.geschichtewiki.wien.gv.at/Joseph_B%C3%B6hm",
+     "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Böhm」",
+     "unverified": false,
+     "note": "ヴァイオリン奏者。AEIOU・Grove 初版も1821〜1868年。OeML は1821〜1876年とし、食い違う。Köchel (1869) は正規の団員としての始まりを1824年とする"
     }
    ]
   },
@@ -2102,6 +2112,16 @@
      "source_title": "Tchaikovsky Research「Adolph Brodsky」",
      "unverified": true,
      "note": "期間は出典になし。回想録の年齢から開始を置いた"
+    },
+    {
+     "name": "ヨーゼフ・ベーム",
+     "role": "教員",
+     "from": "1819-06-01",
+     "to": "1848",
+     "url": "https://archive.org/details/diegesellschaftd00pohl",
+     "source_title": "C. F. Pohl, Die Gesellschaft der Musikfreunde des österreichischen Kaiserstaates und ihr Conservatorium, Wien, 1871（Internet Archive）",
+     "unverified": false,
+     "note": "最初のヴァイオリン教師。Pohl「am 1. Juni」（1819年）、「blieb dem Institute treu bis zum Jahre 1848」。OeML・ADB も1819〜1848年。Wien Geschichte Wiki の1815年は音楽院の開設前で採らない"
     }
    ]
   },
@@ -3799,6 +3819,23 @@
      "source_title": "コトバンク「ディアギレフ」（改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典・日本大百科全書・世界大百科事典（旧版）の言及）",
      "unverified": false,
      "note": "主宰者。ブリタニカ小項目「1909年バレエ・リュスをパリで結成」「1929年ディアギレフの死とともに解散」。1911-14年の指揮者モントゥー（一覧外）"
+    }
+   ]
+  },
+  {
+   "org": "ベームの弦楽四重奏団（プラーターの四重奏演奏会）",
+   "org_kind": "オーケストラ",
+   "note": "室内楽の団体。シュパンツィヒの不在中、1821-05-01 からプラーターのカフェで朝8時の演奏会を開く。団員はベーム、ホルツ、ヴァイス、リンケ",
+   "members": [
+    {
+     "name": "ヨーゼフ・ベーム",
+     "role": "団員",
+     "from": "1821-05-01",
+     "to": "1823",
+     "url": "https://taju.uniarts.fi/server/api/core/bitstreams/2714d695-3546-4a4e-b19f-9629053fda9e/content",
+     "source_title": "Risto Kyrö, Matka Punaisen siilin saliin: Schubertin jalanjäljissä kohti omaa konserttia（EST 33）, Taideyliopiston Sibelius-Akatemia, 2017",
+     "unverified": false,
+     "note": "第1ヴァイオリン。期間は Kyrö「vuosina 1821–1823」、開始日は Moser 1908 の引く Hanslick。1825年春の作品127の再演でも同じ団体を率いた"
     }
    ]
   }

@@ -1,0 +1,109 @@
+{
+ "name": "ヨーゼフ・ベーム",
+ "born": "1795-03-04",
+ "died": "1876-03-28",
+ "stays": [
+  {
+   "city": "ブダペスト",
+   "country": "ハンガリー",
+   "detail": "生地ペスト（1873年にブダと合併）。父に歌とヴァイオリンを習う",
+   "start": "1795-03-04",
+   "end": "1803",
+   "kind": "居住",
+   "url": "https://de.wikisource.org/wiki/ADB:B%C3%B6hm,_Josef",
+   "source_title": "Eusebius Mandyczewski「Böhm, Joseph」Allgemeine Deutsche Biographie 47 (1903), S. 74–75（Wikisource の翻刻）",
+   "unverified": false,
+   "note": "終わりは「8歳で父とポーランドへ演奏旅行」（Wurzbach、Baker's）から置いた年"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "ポーランド",
+   "detail": "父とのポーランド演奏旅行。4年間とどまる（Wurzbach）。Baker's は、続いてサンクトペテルブルク（ロシア）でロードに数年師事したと書く",
+   "start": "1803",
+   "end": "1807",
+   "kind": "旅行・滞在",
+   "url": "https://de.wikisource.org/wiki/BLK%C3%96:B%C3%B6hm,_Joseph",
+   "source_title": "Constantin von Wurzbach「Böhm, Joseph」Biographisches Lexikon des Kaiserthums Oesterreich 2, S. 20（Wikisource の翻刻）",
+   "unverified": true,
+   "note": "都市名の記載なし。年は「8歳」「4年」から数えた値で、出典に年の記載なし"
+  },
+  {
+   "city": "ブダペスト",
+   "country": "ハンガリー",
+   "detail": "ペスト。ウィーンへ移る前の居所",
+   "start": "1807",
+   "end": "1813",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_B/Boehm_Joseph.xml",
+   "source_title": "Elisabeth Th. Hilscher「Böhm, Joseph」Oesterreichisches Musiklexikon online（2002-02-18）",
+   "unverified": true,
+   "note": "1807〜1813年の居所を書いた出典がなく、ペストは置き値。サンクトペテルブルクでロードに師事した期間（Baker's）を含む可能性がある"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "1815年または1816年にブルク劇場の幕間で初出演",
+   "start": "1813",
+   "end": "1818",
+   "kind": "居住",
+   "url": "https://www.musiklexikon.ac.at/ml/musik_B/Boehm_Joseph.xml",
+   "source_title": "Elisabeth Th. Hilscher「Böhm, Joseph」Oesterreichisches Musiklexikon online（2002-02-18）",
+   "unverified": false,
+   "note": "OeML「ca. 1813」。Wurzbach・Baker's・Wien Geschichte Wiki は1815年、ADB は1816年にウィーンへ来た（初出演した）とする"
+  },
+  {
+   "city": "演奏旅行",
+   "country": "イタリア",
+   "detail": "ピアニストのピクシスとイタリアへ演奏旅行",
+   "start": "1818",
+   "end": "1819",
+   "kind": "旅行・滞在",
+   "url": "https://de.wikisource.org/wiki/ADB:B%C3%B6hm,_Josef",
+   "source_title": "Eusebius Mandyczewski「Böhm, Joseph」Allgemeine Deutsche Biographie 47 (1903), S. 74–75（Wikisource の翻刻）",
+   "unverified": false,
+   "note": "ADB は1818年、Wurzbach は「1815年の3年後」に出発し1819年に帰還とする。都市名の記載なし"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "楽友協会音楽院のヴァイオリン教師（1819-06-01 任用、Pohl）。住所：ラーベンシュタイク1番地（1822/23）",
+   "start": "1819",
+   "end": "1823",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Joseph_B%C3%B6hm",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Böhm」",
+   "unverified": false,
+   "note": ""
+  },
+  {
+   "city": "演奏旅行",
+   "country": "ドイツ",
+   "detail": "ドイツ・フランスへの演奏旅行。フランクフルト、ダルムシュタット（ピクシスと同行、モシェレス伝）",
+   "start": "1823",
+   "end": "1823-11",
+   "kind": "旅行・滞在",
+   "url": "https://de.wikisource.org/wiki/BLK%C3%96:B%C3%B6hm,_Joseph",
+   "source_title": "Constantin von Wurzbach「Böhm, Joseph」Biographisches Lexikon des Kaiserthums Oesterreich 2, S. 20（Wikisource の翻刻）",
+   "unverified": false,
+   "note": "開始の月は記載なし。終わりは、セイヤーの引くベネディクトの回想で1823年11月にウィーンにいたことから置いた。Grove 初版は旅行を1823〜1825年とするが、1824-05-07、1825年春、1825-09-09 にウィーンにいた記録（セイヤー）と合わない"
+  },
+  {
+   "city": "ウィーン",
+   "country": "オーストリア",
+   "detail": "住所：ローテントゥルム通り21番地（1825、四重奏の練習の場所）、ペータース広場1番地（1834）、ヒンメルプフォルト小路9番地（1850年ごろから）、ザイラーシュテッテ16番地（没した住居）",
+   "start": "1823-11",
+   "end": "1876-03-28",
+   "kind": "居住",
+   "url": "https://www.geschichtewiki.wien.gv.at/Joseph_B%C3%B6hm",
+   "source_title": "Wien Geschichte Wiki（ウィーン市）「Joseph Böhm」",
+   "unverified": false,
+   "note": "ADB「イタリア旅行のほかは生涯をウィーンで過ごした」。演奏家としては1827年に引退（ADB）"
+  }
+ ],
+ "notes": [
+  "生年月日：ADB・OeML・Wurzbach・Baker's は1795-03-04、AEIOU は1795-04-04、Wien Geschichte Wiki は1789-04-04（死亡記録の87歳による）、Grove 初版は1798年。4つの出典が一致する1795-03-04を採った。",
+  "没日：ADB・OeML・Baker's・AEIOU・Wien Geschichte Wiki は1876-03-28。Grove 初版の3月23日は採らない。埋葬はウィーン中央墓地（Wien Geschichte Wiki）。",
+  "1803〜1813年の居所は、出典の記述が食い違い、確定できない。",
+  "同姓の別人：フルート奏者テオバルト・ベーム、チェロ奏者レオポルト・ベーム（楽友協会音楽院の出身）、ヴァイオリン奏者ルートヴィヒ・ベーム（同音楽院の生徒）。"
+ ]
+}
