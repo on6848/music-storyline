@@ -2502,7 +2502,10 @@
    "url": "https://www.berlioz-anhb.com/documents/calendrierberlioz.docx",
    "source_title": "Association nationale Hector Berlioz「Calendrier Berlioz」",
    "unverified": false,
-   "note": ""
+   "note": "【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。",
+   "deceased": [
+    "アントン・ライヒャ"
+   ]
   },
   {
    "people": [
@@ -2519,7 +2522,10 @@
    "url": "https://www.berlioz-anhb.com/documents/calendrierberlioz.docx",
    "source_title": "Association nationale Hector Berlioz「Calendrier Berlioz」",
    "unverified": false,
-   "note": "Calendrier 1837「10 octobre : Berlioz assiste avec émotion, à l'église Saint-Roch, aux obsèques de Le Sueur」"
+   "note": "Calendrier 1837「10 octobre : Berlioz assiste avec émotion, à l'église Saint-Roch, aux obsèques de Le Sueur」【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。",
+   "deceased": [
+    "ジャン＝フランソワ・ル・シュール"
+   ]
   },
   {
    "people": [
@@ -3480,7 +3486,10 @@
    "url": "https://archive.org/details/lifeofmoschelesw02mosc",
    "source_title": "Charlotte Moscheles 編、A. D. Coleridge 訳『Life of Moscheles, with selections from his diaries and correspondence』第2巻、London: Hurst and Blackett, 1873（Internet Archive）",
    "unverified": true,
-   "note": "Life of Moscheles 第2巻 p.186–187。11月6日に遺体がパウリーナー教会へ運ばれ、7日に式。モシェレスが式に並んだことは明記されていない（音楽院の教授たちが棺に続いたとある）。"
+   "note": "Life of Moscheles 第2巻 p.186–187。11月6日に遺体がパウリーナー教会へ運ばれ、7日に式。モシェレスが式に並んだことは明記されていない（音楽院の教授たちが棺に続いたとある）。【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。",
+   "deceased": [
+    "メンデルスゾーン"
+   ]
   },
   {
    "people": [
@@ -3730,7 +3739,10 @@
    "url": "https://abcd.acdh-dev.oeaw.ac.at/archiv/event/detail/189610145/",
    "source_title": "Anton Bruckner Chronologie Datenbank（ABCD、オーストリア科学アカデミー ACDH）「14.10.1896」",
    "unverified": false,
-   "note": "ブルックナー本人の没後の行事。Mahler Foundation は遺体のカール教会への移送を1896-10-14 とする"
+   "note": "ブルックナー本人の没後の行事。Mahler Foundation は遺体のカール教会への移送を1896-10-14 とする【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。",
+   "deceased": [
+    "アントン・ブルックナー"
+   ]
   },
   {
    "people": [
@@ -5083,7 +5095,10 @@
    "url": "https://www.gutenberg.org/cache/epub/43593/pg43593-images.html",
    "source_title": "Alexander Wheelock Thayer, The Life of Ludwig van Beethoven, vol. III, ed. Henry Edward Krehbiel（Project Gutenberg 版）",
    "unverified": false,
-   "note": "セイヤー「The funeral took place at 3 o'clock in the afternoon of March 29th … Breuning and Schindler had made the arrangements」「torch-bearers, among them Schubert, … Czerny」"
+   "note": "セイヤー「The funeral took place at 3 o'clock in the afternoon of March 29th … Breuning and Schindler had made the arrangements」「torch-bearers, among them Schubert, … Czerny」【修正 2026-12-22】没後の出来事のため、故人を参加者から外した。",
+   "deceased": [
+    "ベートーヴェン"
+   ]
   },
   {
    "people": [
