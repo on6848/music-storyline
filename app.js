@@ -19,7 +19,17 @@ const rawW = evCount.map((_, i) => BASEW + PERW * ((evCount[i - 1] || 0) * .5 + 
 const BOOST = {};
 for (const [y, k] of Object.entries(BOOST)) rawW[y - Y0] *= k;
 const kW = TOTALW / rawW.reduce((a, b) => a + b, 0);
-const YW = rawW.map(w => w * kW), YCUM = [0];
+// 交流が多い年は、縦線がその年の中に重ならずに並ぶ幅まで広げる（年ごとの交流の数 × 縦線の間隔）
+const GAPC = 7, meetN = {};
+for (const e of typeof LANES !== 'undefined' && LANES.scales.C ? LANES.scales.C.events : []) { const y = +String(e.from).slice(0, 4); meetN[y] = (meetN[y] || 0) + 1; }
+// 生没年では、交流は生まれた後・没する前の部分にしか置けないため、その分も広げる
+const needW = {};
+for (const [i, l] of LINES.entries()) for (const [d, end] of [[l.start, 0], [l.end, 1]]) {
+  const y = +d.slice(0, 4), n = Object.keys(meetN).length ? LANES.scales.C.events.filter(e => e.p.includes(i) && +String(e.from).slice(0, 4) === y).length : 0;
+  const f = (+d.slice(5, 7) - 1) / 12 + (+d.slice(8, 10) - 1) / 365, part = end ? f : 1 - f;
+  if (n) needW[y] = Math.max(needW[y] || 0, Math.min(160, (n * GAPC + 6) / Math.max(part, .05)));
+}
+const YW = rawW.map((w, i) => Math.max(w * kW, meetN[Y0 + i] > 1 ? meetN[Y0 + i] * GAPC + 3 : 0, needW[Y0 + i] || 0)), YCUM = [0];
 for (const w of YW) YCUM.push(YCUM[YCUM.length - 1] + w);
 const rate = y => YW[Math.max(0, Math.min(YW.length - 1, Math.floor(y) - Y0))];
 const WIDE = YW.slice().sort((a, b) => a - b)[Math.floor(YW.length / 2)] * 1.8;   // 中央値の 1.8 倍以上の年を「広げた年」とする
@@ -116,6 +126,7 @@ const LANE_SC = 10 / 36;   // 配置プログラムの d_in = 36 を、この図
 function applyLanes(L) {
   const S = typeof LANES !== 'undefined' && LANES.scales[L.relKey];
   if (!S) return L;
+  if (S.rows) return applyLinks(L, S);
   const OFF = TOP + 30, yy = v => OFF + v * LANE_SC, nF = S.y.length, P = 7;
   const XS = Array.from({ length: nF + 1 }, (_, f) => X(LANES.y0 + f));   // 各年の始まりの x
   let maxY = 0;
@@ -150,6 +161,35 @@ function applyLanes(L) {
   L.sessions = []; L.branches = []; L.inRel = new Set(L.shown.map(l => l.id));
   L.groups = [[S.title || '居住地：場所の区間を固定（場所の順は、4粒度の交差の合計が最少）', L.shown], ['', []]]; L.groupTop = [OFF, OFF];
   L.AXIS_Y = maxY + 40; L.H = L.AXIS_Y + 44; L.crossings = undefined;
+  return L;
+}
+// ---- 交流：人物の線は水平のまま、交流ごとに参加者を縦線で結ぶ（contact.py が決めた行の順） ----
+const ROWC = 27;   // 行の間隔（px）。隣り合う縦線の最小の間隔は GAPC
+function applyLinks(L, S) {
+  const OFF = TOP + 30, row = new Map(S.rows.map((p, i) => [LINES[p].id, OFF + i * ROWC]));
+  L.shown = L.shown.filter(l => row.has(l.id));   // 交流の記録がない人物は描かない
+  for (const l of L.shown) { const g = L.geo.get(l.id), y = row.get(l.id); g.ys.fill(y); g.ya = g.yb = g.home = g.row = y; g.curved = false; }
+  const at = d => { const n = String(d).split('-').length; return X(D(d) + (n === 1 ? .5 : n === 2 ? 1 / 24 : 0)); };   // 年のみの日付は年の中央、月のみは月の中央
+  const links = S.events.map(e => {
+    const ys = e.p.map(p => row.get(LINES[p].id)), long = e.to && String(e.to).slice(0, 4) !== String(e.from).slice(0, 4);
+    const lo = Math.max(...e.p.map(p => X(D(LINES[p].start)))) + 2, hi = Math.min(...e.p.map(p => X(D(LINES[p].end)))) - 2;
+    const x = Math.max(lo, Math.min(hi, long ? X(D(e.from)) : at(e.from)));
+    return { e, ys, y0: Math.min(...ys), y1: Math.max(...ys), x, lo, hi, xe: long ? Math.min(hi, X(D(e.to) + (String(e.to).length === 4 ? 1 : 0))) : null };
+  }).sort((a, b) => a.x - b.x || a.y0 - b.y0);
+  // 縦線どうしが重ならないように、近い位置へ左右にずらす（参加者が存命の範囲の中で）
+  const done = [];
+  for (const m of links) {
+    const yr = +String(m.e.from).slice(0, 4), a = Math.max(m.lo, X(yr) + 2), b = Math.min(m.hi, X(yr + 1) - 2), x0 = m.x;
+    const hit = (x, g) => done.some(q => Math.abs(q.x - x) < g && q.y0 < m.y1 + 6 && m.y0 < q.y1 + 6);
+    // 本来の位置に近い順に探す。その年の中で空きがなければ間隔を詰める（ほかの年へは動かさない）
+    let set = false;
+    for (const g of [GAPC, 5, 3.5, 2]) { for (let k = 0; k < 300 && !set; k += .5) for (const c of [x0 + k, x0 - k]) if (c >= a - .01 && c <= b + .01 && !hit(c, g)) { m.x = c; m.moved = k; m.gap = g; set = true; break; } if (set) break; }
+    if (!set) m.stuck = true;
+    done.push(m);
+  }
+  L.links = links; L.linkCross = S.cross; L.lanes = []; L.sessions = []; L.branches = []; L.inRel = new Set(L.shown.map(l => l.id));
+  L.groups = [[S.title, L.shown], ['', []]]; L.groupTop = [OFF, OFF];
+  L.AXIS_Y = OFF + (S.rows.length - 1) * ROWC + 40; L.H = L.AXIS_Y + 44; L.crossings = 0;
   return L;
 }
 function layout(relKey, opt = {}) { return applyLanes(layout0(relKey, opt)); }
@@ -524,6 +564,25 @@ const pathFrom = (l, g, x) => { const i0 = Math.max(0, Math.ceil(x - g.xi)); if 
   return d + `L${l.x1.toFixed(1)} ${g.yb.toFixed(1)}`; };
 const leadOf = (l, ye, home) => `M${l.x1} ${ye}C${l.x1 + LEAD / 2} ${ye} ${LX - LEAD / 2} ${home} ${LX} ${home}`;
 
+// 縦線＝1 件の交流（対面は実線、書簡・紙上は破線）、点＝参加者。場所の名前は、ほかの文字・線・縦線に重ならないものだけを出す
+function drawLinks(L) {
+  if (!L.links) return '';
+  let o = '', hit = '';
+  const boxes = L.shown.flatMap(l => { const g = L.geo.get(l.id); return [[l.x0 - 14 - textW(l.first), g.ya - 9, l.x0, g.ya + 9], [l.x1, g.yb - 9, l.x1 + 12 + textW(l.last), g.yb + 9]]; });
+  const clear = b => !boxes.some(q => b[0] < q[2] + 2 && q[0] < b[2] + 2 && b[1] < q[3] && q[1] < b[3]) && !L.links.some(q => q.x > b[0] - 5 && q.x < b[2] + 5 && q.y0 - 5 < b[3] && q.y1 + 5 > b[1]);
+  L.links.forEach((m, i) => {
+    const w = m.e.in_person === false;
+    o += `<g class="lk" data-m="${i}">`
+      + m.e.p.map(p => { const l = LINES[p], y = L.geo.get(l.id).ya; return `<circle cx="${m.x}" cy="${y}" r="4.4" fill="${w ? '#fff' : l.c}" stroke="${w ? l.c : '#fff'}" stroke-width="${w ? 2 : 1.3}"/>`; }).join('') + '</g>';
+    hit += `<rect class="meet" data-m="${i}" x="${m.x - GAPC / 2}" y="${m.y0 - 6}" width="${GAPC}" height="${m.y1 - m.y0 + 12}"/>`;
+    const nm = (m.e.place || '').split(/[ 　（(／、→]/)[0], tw = textW(nm) * .78;
+    if (nm) for (const [x, y] of [[m.x + 6, m.y0 - 8], [m.x + 6, m.y1 + 15], [m.x - 6 - tw, m.y0 - 8], [m.x - 6 - tw, m.y1 + 15]]) {
+      const b = [x, y - 10, x + tw, y + 1]; if (!clear(b)) continue;
+      boxes.push(b); o += `<text class="lab place halo" x="${x}" y="${y}" fill="${SUB}">${esc(nm)}</text>`; break;
+    }
+  });
+  return `<g class="fade links">${o}</g><g class="meets">${hit}</g>`;
+}
 function draw(L) {
   const { AXIS_Y, H, isBase } = L;
   let out = '', evs = '';
@@ -596,7 +655,12 @@ function draw(L) {
     bands += `<rect x="${r.x0}" y="${r.y0}" width="${r.x1 - r.x0}" height="${r.y1 - r.y0}" rx="5" fill="${BAND}"/>`;
     if (r.name) names += `<text class="lab band halo" x="${r.x0 + 4}" y="${r.y0 - 3}" fill="${INK}">${esc(r.name)}</text>`;
   }
-  out += `<g class="fade">${bands}</g>`;
+  // 交流：期間のあるものは、参加者の線の後ろに帯を敷く
+  for (const m of L.links || []) if (m.xe && m.xe - m.x > 6) for (const y of m.ys)
+    bands += `<rect x="${m.x}" y="${y - 8}" width="${m.xe - m.x}" height="16" rx="8" fill="${BAND}"/>`;
+  // 縦線は人物の線の背面に描く（無関係な線の下を通ることが分かるように）
+  const stems = (L.links || []).map((m, i) => `<path class="lk" data-m="${i}" d="M${m.x} ${m.y0}V${m.y1}" stroke="#4A515A" stroke-width="1.6" fill="none"${m.e.in_person === false ? ' stroke-dasharray="3 3"' : ''}/>`).join('');
+  out += `<g class="fade">${bands}${stems}</g>`;
   // 見出し・注釈・情勢の段
   let heads = '';
   L.groups.forEach(([name, lines], i) => {
@@ -644,10 +708,10 @@ function draw(L) {
     if (!l.end) out += `<path class="lead" d="${leadOf(l, g.yb, g.home)}" stroke="${l.c}"/>`
                      + (l.logo ? `<image href="logos/${esc(l.logo)}.svg" x="${LX + 6}" y="${g.home - 11}" width="72" height="22" preserveAspectRatio="xMinYMid meet"/>` : '')
                      + `<text class="lab now" x="${LX + (l.logo ? 86 : 6)}" y="${g.home + 4.5}" fill="${labelColor(l)}">${esc(l.last)}</text>`;
-    else if (l.last && !l.ren) out += `<text class="lab last" x="${l.labelAt ? X(l.labelAt) : l.x1 - 12}" y="${g.yb - 9}" text-anchor="end" fill="${INK}">${esc(l.last)}</text>`;
+    else if (l.last && !l.ren) out += `<text class="lab last" x="${L.links ? l.x1 + 9 : l.labelAt ? X(l.labelAt) : l.x1 - 12}" y="${L.links ? g.yb + 4 : g.yb - 9}" text-anchor="${L.links ? 'start' : 'end'}" fill="${INK}">${esc(l.last)}</text>`;
     out += '</g>';
   }
-  svg.innerHTML = out + `<g class="fade">${names}</g><g class="evs">${evs}</g>`;
+  svg.innerHTML = out + `<g class="fade">${names}</g><g class="evs">${evs}</g>${drawLinks(L)}`;
 }
 
 // 切り替え：線を旧配置から新配置へ連続的に動かす。背景帯・名前・見出しは、線が動いたあとに現れる。
@@ -692,9 +756,10 @@ function show(relKey, opt = {}) {
   $('hue').hidden = relKey !== 'E'; if (relKey === 'E' && !$('hue').innerHTML) drawHueWheel();
   // 交差の数は、図を表示したあとで数える（表示を待たせないため）
   const moved = old && old.relKey !== relKey ? orderDist(rankOf(old), rankOf(L)) : null;   // 前の図と上下の順が逆になる線の組の割合
-  $('stat').innerHTML = `セッションに入る線 <b>${pct(METRICS[relKey].cover)}</b>　交差 <b id="ncross">…</b> 回`
+  for (const x of document.querySelectorAll('#legend .lkonly')) x.hidden = !L.links; for (const x of document.querySelectorAll('#legend .laneonly')) x.hidden = !!L.links;
+  $('stat').innerHTML = (L.links ? `交流 <b>${L.links.length}</b> 件　縦線がまたぐ無関係な線 <b>${L.linkCross}</b> 本` : `セッションに入る線 <b>${pct(METRICS[relKey].cover)}</b>　交差 <b id="ncross">…</b> 回`)
     + (moved !== null ? `　前の図から順が入れ替わる組 <b>${pct(moved)}</b>` : '');
-  crossT = setTimeout(() => { L.crossings = countCrossings(L); if (cur === L) $('ncross').textContent = L.crossings.toLocaleString(); }, 1000);
+  crossT = setTimeout(() => { L.crossings = countCrossings(L); if (cur === L && $('ncross')) $('ncross').textContent = L.crossings.toLocaleString(); }, 1000);
 }
 
 // ---- セッションの定義ごとの指標（表3） ---------------------------------------
@@ -723,7 +788,7 @@ function fillCrossings(keys) {
   if (!keys.length) return;
   const k = keys[0];
   setTimeout(() => {
-    $('mc-' + k).textContent = countCrossings(layout(k)).toLocaleString();
+    { const L = layout(k); $('mc-' + k).textContent = L.links ? '—' : countCrossings(L).toLocaleString(); }
     fillCrossings(keys.slice(1));
   }, 300);
 }
@@ -761,12 +826,16 @@ let pinned = null;
 function mates(l) {   // 同じセッションに属したことがある線
   const ids = new Set([l.id]);
   for (const s of cur.sessions) if (s.slots.some(m => m.id === l.id)) for (const m of s.slots) ids.add(m.id);
+  const S = typeof LANES !== 'undefined' && LANES.scales[cur.relKey], c = +l.id.slice(1), id = p => LINES[p].id;
+  if (S && S.events) { for (const e of S.events) if (e.p.includes(c)) e.p.forEach(p => ids.add(id(p))); }
+  else if (S) for (const f of S.loc) if (f[c] !== undefined && !String((S.names || LANES.names)[f[c]]).startsWith('個人:')) for (const p in f) if (f[p] === f[c]) ids.add(id(+p));
   return ids;
 }
 function focusLine(l, pin) {
   if (pin) pinned = l;
   const ids = mates(l);
   svg.classList.add('hl');
+  for (const x of svg.querySelectorAll('.lk')) x.classList.toggle('on', cur.links[+x.dataset.m].e.p.includes(+l.id.slice(1)));   // その人物の交流のみを濃くする
   // 2 社の組からできる関係（直通運転・上下分離）では、直接の相手を濃く、同じ束にいるだけの線を中間の濃さにする
   const direct = cur.rel.direct ? new Set([l.id, ...(cur.rel.direct[l.id] || [])]) : null;
   for (const el of svg.querySelectorAll('.ln')) {
@@ -776,18 +845,40 @@ function focusLine(l, pin) {
   }
 }
 function clearFocus() { pinned = null; svg.classList.remove('hl'); $('tip').hidden = true; }
+// 交流：人物ごとの相手と件数、出来事の説明
+function meetsOf(l) {
+  const S = typeof LANES !== 'undefined' && LANES.scales[cur.relKey]; if (!S || !S.events) return '';
+  const c = +l.id.slice(1), n = {}; let k = 0;
+  for (const e of S.events) if (e.p.includes(c)) { k++; for (const p of e.p) if (p !== c) n[p] = (n[p] || 0) + 1; }
+  return `<div class="d">交流 ${k}件：${Object.entries(n).sort((a, b) => b[1] - a[1]).map(([p, v]) => `${esc(LINES[p].last)} ${v}`).join('、')}</div>`;
+}
+const jdate = d => { const [y, m, dd] = String(d).split('-'); return y + '年' + (m ? +m + '月' : '') + (dd ? +dd + '日' : ''); };
+function meetTip(e) {
+  return `<b>${esc(e.kind)}：${e.p.map(p => esc(LINES[p].last)).join('・')}</b><div>${jdate(e.from)}${e.to && e.to !== e.from ? '〜' + jdate(e.to) : ''}${e.place ? '　' + esc(e.place) : ''}</div>`
+    + (e.detail ? `<div class="d">${esc(e.detail)}</div>` : '') + `<div class="s">出典：${esc(e.source_title || e.url || '')}</div>`;
+}
+const placeTip = e => { const tip = $('tip'); tip.hidden = false;
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + 'px'; tip.style.top = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8) + 'px'; };
 const ym = d => { const [y, m] = String(d).split('-'); return y + '年' + (m ? Number(m) + '月' : ''); };
 function tipFor(l) {
   const ss = cur.sessions.filter(s => s.slots.some(m => m.id === l.id));
   return `<b>${esc(l.last || l.first)}</b>`
     + `<div>${l.first && l.first !== l.last ? esc(l.first) + '　' : ''}${ym(l.start)}〜${l.end ? ym(l.end) : '現在'}</div>`
-    + `<div class="s">色：${l.colorSrc === 'official' ? '公式のロゴ・サイトから調べた色' : l.colorSrc === 'commons' ? 'Wikimedia Commons のロゴの色（公式の出典は未確認）' : l.end ? '現存しない会社' : '未確認'}</div>`
+    + meetsOf(l)
     + (l.ren || []).map(([dt, nm]) => `<div class="s">${ym(dt)}　${esc(nm)}に改称</div>`).join('')
     + ss.map(s => { const m = s.slots.find(m => m.id === l.id); return `<div class="s">${esc(s.name)}：${ym(m.from)}〜${m.to ? ym(m.to) : '現在'}</div>`; }).join('')
     + ((cur.rel.detail || {})[l.id] || []).map(t => `<div class="d">${esc(t)}</div>`).join('')
     + (mode === 'map' && mapGeo.get(l.id) ? `<div class="d">路線（${mapGeo.get(l.id).routes}本）：${esc(mapGeo.get(l.id).names.slice(0, 8).join('、'))}${mapGeo.get(l.id).routes > 8 ? ' ほか' : ''}</div>` : '');
 }
 svg.addEventListener('pointermove', e => {
+  const mt = e.target.closest && e.target.closest('.meet');
+  if (mt) {
+    const m = cur.links[+mt.dataset.m];
+    svg.classList.add('hl'); const on = new Set(m.e.p.map(p => LINES[p].id));
+    for (const x of svg.querySelectorAll('.ln')) { x.classList.toggle('on', on.has(x.dataset.id)); x.classList.toggle('self', on.has(x.dataset.id)); }
+    for (const x of svg.querySelectorAll('.lk')) x.classList.toggle('on', x.dataset.m === mt.dataset.m);
+    $('tip').innerHTML = meetTip(m.e); placeTip(e); return;
+  }
   const el = e.target.closest && e.target.closest('.ln');
   if (!el) { if (!pinned) clearFocus(); else $('tip').hidden = true; return; }
   const l = byId[el.dataset.id];
@@ -990,10 +1081,13 @@ function drawHueWheel() {
 const sw = (body, w = 46) => `<svg width="${w}" height="22" viewBox="0 0 ${w} 22" fill="none" stroke="${SUB}" stroke-width="3" stroke-linecap="round">${body}</svg>`;
 $('legend').innerHTML = [
   [sw(`<path d="M8 11H38"/><circle cx="7" cy="11" r="4.2" fill="#fff" stroke-width="2.4"/><circle cx="39" cy="11" r="3.2" fill="#fff" stroke-width="2"/>`), '1人の人物（生年〜没年）'],
-  [sw(`<rect x="9" y="1" width="28" height="20" rx="5" fill="${BAND}" stroke="none"/><path d="M2 3C7 3 7 8 12 8H34C39 8 39 3 44 3M2 14H44"/>`), '集まり・場所の区間（y 軸の位置は全ての年で同じ）'],
+  [sw(`<rect x="9" y="1" width="28" height="20" rx="5" fill="${BAND}" stroke="none"/><path d="M2 3C7 3 7 8 12 8H34C39 8 39 3 44 3M2 14H44"/>`), '集まり・場所の区間（y 軸の位置は全ての年で同じ）', 'laneonly'],
+  [sw(`<path d="M2 3H44M2 19H44" stroke-width="2"/><path d="M23 3V19" stroke="${INK}" stroke-width="1.6"/><circle cx="23" cy="3" r="3" fill="${SUB}" stroke="none"/><circle cx="23" cy="19" r="3" fill="${SUB}" stroke="none"/>`), '対面の交流（点が参加者）', 'lkonly'],
+  [sw(`<path d="M2 3H44M2 19H44" stroke-width="2"/><path d="M23 3V19" stroke="${INK}" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="23" cy="3" r="2.6" fill="#fff" stroke-width="1.6"/><circle cx="23" cy="19" r="2.6" fill="#fff" stroke-width="1.6"/>`), '書簡・紙上の交流', 'lkonly'],
+  [sw(`<rect x="12" y="3" width="30" height="16" rx="8" fill="${BAND}" stroke="none"/><path d="M2 11H44" stroke-width="2"/><circle cx="12" cy="11" r="3" fill="${SUB}" stroke="none"/>`), '年をまたぐ交流の期間', 'lkonly'],
   [sw('<path d="M2 11H44" stroke-width="1"/><path d="M14 11H32" stroke-width="4" stroke-linecap="butt"/>'), '1年の幅を広げた年（出来事が多い年）'],
   ...TIERS.map(([, w, t]) => [sw(`<path d="M6 11H40" stroke-width="${w}"/>`), t]),
-].map(([s, t]) => `<span>${s}${t}</span>`).join('');
+].map(([s, t, c]) => `<span${c ? ` class="${c}"` : ''}>${s}${t}</span>`).join('');
 
 // 表1：線の始点・終点・合併期間と EXTRA から出来事を作る（同じ日付・同じ文は 1 行にまとめる）
 const ev = new Map();
