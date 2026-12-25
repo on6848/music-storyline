@@ -727,6 +727,8 @@ function show(relKey, opt = {}) {
   cancelAnimationFrame(raf); clearTimeout(crossT);
   draw(L);
   cur = L;
+  // 描き直した線には強調の class が無いため、固定した線が新しい図にあれば強調を付け直し、無ければ解除する
+  if (pinned && svg.querySelector(`.ln[data-id="${CSS.escape(pinned.id)}"]`)) focusLine(pinned, true); else clearFocus();
   const still = !old || matchMedia('(prefers-reduced-motion: reduce)').matches || opt.still;
   if (!still) {
     const els = [...svg.querySelectorAll('.ln')].map(el => {
